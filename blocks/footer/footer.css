@@ -12,7 +12,7 @@ footer {
 footer .footer-grid {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
-  grid-template-areas: "brand" "legal" "links";
+  grid-template-areas: "brand" "legal" "links" "social";
   gap: 0;
   box-sizing: content-box;
   max-width: var(--layout-container-max-width);
@@ -85,6 +85,37 @@ footer a:any-link:hover {
   color: var(--palette-link-hover-fg);
 }
 
+/* kit M2 social icon row */
+footer .footer-social {
+  grid-area: social;
+}
+
+footer .footer-social ul {
+  display: flex;
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+footer .footer-social a:any-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  color: var(--palette-body-fg);
+}
+
+footer .footer-social-label {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
 @media (width >= 641px) {
   footer .footer-links ul {
     columns: 2;
@@ -95,7 +126,7 @@ footer a:any-link:hover {
   footer .footer-grid {
     grid-template:
       "brand links" auto
-      "legal links" 1fr / minmax(0, 1fr) minmax(0, 2fr);
+      "legal social" 1fr / minmax(0, 1fr) minmax(0, 2fr);
     column-gap: 40px;
   }
 

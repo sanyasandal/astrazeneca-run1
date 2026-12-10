@@ -41,6 +41,10 @@
   text-decoration: underline;
 }
 
+.links .links-list ul ul a:any-link {
+  font-weight: var(--type-body-font-weight);
+}
+
 .links .links-list a:any-link:hover {
   color: var(--palette-link-hover-fg);
 }
@@ -54,5 +58,69 @@
   .links .links-list ul {
     flex-direction: row;
     align-items: center;
+  }
+}
+
+/* option — dropdowns: a nested list under an item, closed at rest, opened by its chevron */
+.links .links-list li.links-drop {
+  position: relative;
+}
+
+/* the chevron sits in the link's own right padding: the row keeps the top items' geometry */
+.links .links-toggle {
+  position: absolute;
+  top: 0;
+  right: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 16px;
+  height: 32px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--palette-link-fg);
+  cursor: pointer;
+}
+
+.links .links-toggle::after {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border: solid currentcolor;
+  border-width: 0 2px 2px 0;
+  transform: translateY(-2px) rotate(45deg);
+}
+
+.links .links-drop.is-open .links-toggle::after {
+  transform: translateY(2px) rotate(-135deg);
+}
+
+.links .links-toggle:focus-visible {
+  outline: 2px solid var(--palette-focus-ring);
+  outline-offset: 2px;
+}
+
+.links .links-list ul ul {
+  display: none;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 8px 0;
+  background-color: var(--palette-page-bg);
+}
+
+.links .links-list .links-drop.is-open ul {
+  display: flex;
+}
+
+@media (width >= 900px) {
+  .links .links-list ul ul {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    z-index: 3;
+    min-width: 280px;
+    box-shadow: var(--shadows-dropdown);
   }
 }

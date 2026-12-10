@@ -1,6 +1,8 @@
 /* header — kit M1 Header (logo left, centred nav, actions right; 1px bottom rule) and the
    M1b Header Disclaimer strip above it */
 header .nav-wrapper {
+  position: relative;
+  z-index: 10;
   width: 100%;
   background-color: var(--palette-page-bg);
   color: var(--palette-body-fg);
@@ -82,6 +84,8 @@ header nav .nav-sections {
 
 header nav[aria-expanded="true"] .nav-sections {
   display: block;
+  max-height: calc(100dvh - var(--nav-height));
+  overflow-y: auto;
 }
 
 header nav .nav-list {
@@ -98,6 +102,11 @@ header nav .nav-list li {
   position: relative;
   margin: 0;
   padding: 0;
+}
+
+header nav .nav-panel a:any-link {
+  font-size: var(--type-small-font-size);
+  line-height: var(--type-small-line-height);
 }
 
 header nav .nav-list a:any-link {
@@ -131,17 +140,86 @@ header nav .nav-menu::after {
   transform: translateY(-2px) rotate(45deg);
 }
 
-header nav .nav-drop > ul {
+/* stardust-module: M1c header nav .nav-drop — kit M1c Megamenu: group columns of a parent
+   label (Lexia 16px) over child links on the platinum surface; mobile drill-down */
+header nav .nav-panel {
   display: none;
   margin: 0;
-  padding: 16px;
+  padding: 16px 0 8px;
   list-style: none;
-  background-color: var(--palette-light-band-bg);
-  box-shadow: var(--shadows-dropdown);
 }
 
-header nav .nav-drop > button[aria-expanded="true"] + ul {
+header nav .nav-drop.is-open > .nav-panel {
   display: block;
+}
+
+header nav .nav-panel ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+header nav .nav-panel li {
+  margin: 0 0 8px;
+}
+
+header nav .nav-group-title {
+  display: block;
+  margin: 0 0 12px;
+  font-family: var(--type-heading-family);
+  font-size: var(--type-body-font-size);
+  line-height: var(--type-body-line-height);
+  color: var(--palette-heading-fg);
+}
+
+header nav .nav-panel > li {
+  margin: 0 0 24px;
+}
+
+header nav .nav-subgroup-title {
+  display: block;
+  margin: 0 0 4px;
+  font-size: var(--type-small-font-size);
+  font-weight: var(--buttons-primary-font-weight);
+  line-height: var(--type-small-line-height);
+}
+
+header nav .nav-subgroup-title + ul {
+  padding-left: 12px;
+}
+
+header nav .nav-back {
+  display: none;
+  width: 40px;
+  height: 40px;
+  margin: 0 0 8px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  cursor: pointer;
+}
+
+header nav .nav-back::before {
+  content: "";
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border: solid currentcolor;
+  border-width: 0 0 2px 2px;
+  transform: rotate(45deg);
+}
+
+header nav .nav-list.is-drilled > li:not(.is-open) {
+  display: none;
+}
+
+header nav .nav-list.is-drilled .nav-drop.is-open > .nav-back {
+  display: block;
+}
+
+header nav .nav-drop.is-open > .nav-menu::after {
+  transform: translateY(2px) rotate(-135deg);
 }
 
 /* actions: buttons, then the menu toggle (mobile only) */
@@ -184,6 +262,7 @@ header nav[aria-expanded="true"] .nav-hamburger-icon {
 
 @media (width >= 900px) {
   header nav .nav-row {
+    position: relative;
     display: grid;
     grid-template-columns: 1fr auto 1fr;
     min-height: 80px;
@@ -214,12 +293,26 @@ header nav[aria-expanded="true"] .nav-hamburger-icon {
     padding: 0;
   }
 
-  header nav .nav-drop > ul {
+  header nav .nav-list li.nav-drop {
+    position: static;
+  }
+
+  header nav .nav-drop.is-open > .nav-panel {
     position: absolute;
     top: 100%;
     left: 0;
+    right: 0;
     z-index: 2;
-    min-width: 240px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 0 40px;
+    padding: 32px;
+    background-color: var(--palette-light-band-bg);
+    box-shadow: var(--shadows-dropdown);
+  }
+
+  header nav .nav-panel > li {
+    margin: 0;
   }
 
   header nav .nav-tools {

@@ -1,0 +1,10 @@
+{"t":"2026-12-10T10:09:48.667Z","path":"/fragments/hcp-gate","step":"verify","ok":true}
+{"t":"2026-12-10T10:09:48.669Z","path":"/fluenz/nav","step":"verify","ok":true}
+{"t":"2026-12-10T10:09:48.690Z","path":"/fluenz/footer","step":"verify","ok":true}
+{"t":"2026-12-10T10:09:49.262Z","path":"/fluenz","step":"verify","ok":true}
+{"t":"2026-12-10T10:09:52.220Z","path":"/imfinzi/gastrointestinal-cancer/footer","step":"verify","ok":true}
+{"t":"2026-12-10T10:09:53.124Z","path":"/imfinzi/footer","step":"verify","ok":true}
+{"t":"2026-12-10T10:09:53.675Z","path":"/imfinzi/bladder-cancer","step":"verify","ok":true}
+{"t":"2026-12-10T10:09:55.779Z","path":"/imfinzi/gastrointestinal-cancer/imfinzi-hcc-why-stride","step":"verify","ok":true}
+{"t":"2026-12-10T10:09:56.714Z","path":"/imfinzi/gastrointestinal-cancer/nav","step":"verify","ok":true}
+{"t":"2026-12-10T10:09:57.405Z","path":"/imfinzi/nav","step":"verify","ok":true}

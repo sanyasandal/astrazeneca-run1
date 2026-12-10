@@ -1,0 +1,20 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "overused-font",
+        "value": "inter",
+        "createdAt": "2026-12-10T10:18:58.667Z",
+        "reason": "agent: OneAZ Figma donor (zxQQTIE6G89gdm9c2gFgCd) mandates Inter as body/UI face; reskin keeps donor tokens verbatim"
+      },
+      {
+        "rule": "overused-font",
+        "value": "roboto",
+        "createdAt": "2026-12-10T10:18:58.733Z",
+        "reason": "agent: Roboto Slab substitutes the donor's licensed Lexia per stardust reskin gates.md § (d) font substitution; evidence curation-rules.json familyEquivalence"
+      }
+    ]
+  }
+}

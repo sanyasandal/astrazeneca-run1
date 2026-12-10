@@ -20,9 +20,11 @@ const isDesktop = window.matchMedia('(width >= 900px)');
 
 function toggleAllNavSections(sections, expanded = false) {
   if (!sections) return;
-  sections.querySelectorAll('.nav-drop > button').forEach((button) => {
+  sections.querySelectorAll('.nav-drop > .nav-menu').forEach((button) => {
     button.setAttribute('aria-expanded', expanded);
+    button.closest('.nav-drop').classList.toggle('is-open', expanded === true || expanded === 'true');
   });
+  sections.querySelector('.nav-list')?.classList.remove('is-drilled');
 }
 
 function toggleMenu(nav, navSections, forceExpanded = null) {
@@ -60,9 +62,38 @@ function closeOnFocusLost(e) {
   else if (nav.getAttribute('aria-expanded') === 'true') toggleMenu(nav, navSections, false);
 }
 
-// the delivered nav wraps an item's trigger link in a <p> (#98): unwrap it
+// the delivered nav wraps an item's label or trigger link in a <p> (#98): unwrap it
 function unwrapItemParagraphs(list) {
-  list.querySelectorAll(':scope > li > p').forEach((p) => p.replaceWith(...p.childNodes));
+  list.querySelectorAll('li > p').forEach((p) => p.replaceWith(...p.childNodes));
+}
+
+// MOVE an item's own nodes (everything but its nested list) into a new element
+function takeLabel(li, subList, el) {
+  [...li.childNodes].forEach((node) => { if (node !== subList) el.append(node); });
+  li.prepend(el);
+  return el;
+}
+
+/*
+ * stardust-module: M1c header nav .nav-drop
+ * Megamenu (kit M1c): a top item with a nested list opens a panel — desktop: columns, each
+ * a group title (Lexia 16px) over its child links (or sub-group labels over theirs), on the
+ * platinum surface with the dropdown shadow; mobile: a drill-down (the opened item replaces
+ * the list, a back control returns). Closed at rest; click / Enter / Space toggle, Escape,
+ * focus-out and an outside click close. Labels and links are the nav document's, moved.
+ */
+let panelSeq = 0;
+function decoratePanel(panel) {
+  panelSeq += 1;
+  panel.classList.add('nav-panel');
+  panel.id = `nav-panel-${panelSeq}`;
+  panel.querySelectorAll('li').forEach((li) => {
+    const sub = li.querySelector(':scope > ul');
+    if (!sub) return;
+    const label = document.createElement('span');
+    label.className = li.parentElement === panel ? 'nav-group-title' : 'nav-subgroup-title';
+    takeLabel(li, sub, label);
+  });
 }
 
 function decorateSections(navSections) {
@@ -77,16 +108,33 @@ function decorateSections(navSections) {
     const button = document.createElement('button');
     button.type = 'button';
     button.className = 'nav-menu';
-    [...li.childNodes].forEach((node) => { if (node !== subList) button.append(node); });
-    li.prepend(button);
-    if (!subList) return; // a menu label whose panel the source serves at runtime
+    takeLabel(li, subList, button);
+    if (!subList) return; // a menu label with no panel
     li.classList.add('nav-drop');
+    decoratePanel(subList);
     button.setAttribute('aria-expanded', 'false');
+    button.setAttribute('aria-controls', subList.id);
+    const back = document.createElement('button');
+    back.type = 'button';
+    back.className = 'nav-back';
+    back.setAttribute('aria-label', 'Back');
+    li.prepend(back);
+    back.addEventListener('click', () => {
+      toggleAllNavSections(navSections, false);
+      button.focus();
+    });
     button.addEventListener('click', () => {
       const expanded = button.getAttribute('aria-expanded') === 'true';
       toggleAllNavSections(navSections, false);
-      button.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      if (expanded) return;
+      button.setAttribute('aria-expanded', 'true');
+      li.classList.add('is-open');
+      if (!isDesktop.matches) list.classList.add('is-drilled');
     });
+  });
+  document.addEventListener('click', (e) => {
+    if (!isDesktop.matches || navSections.contains(e.target)) return;
+    toggleAllNavSections(navSections, false);
   });
 }
 

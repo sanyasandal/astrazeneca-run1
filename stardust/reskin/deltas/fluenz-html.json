@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "blocking": false,
+  "images": "count+alt+width",
+  "links": { "localize": { "sourceHost": "www.myastrazeneca.co.uk" } }
+}
