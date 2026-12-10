@@ -12,7 +12,44 @@
   },
   "pages": {
     "imfinzi-bladder-cancer-html": {
-      "residuals": [],
+      "residuals": [
+        {
+          "gate": "deployed.tokens",
+          "class": "deployed.tokens",
+          "cause": "theme.palette: the page renders its product mode (imfinzi, user decision) while the gate asserts the AstraZeneca-mode sheet; themed sheet probe PASS (stardust/reskin/reports/themes/imfinzi-bladder-cancer-html-themed-probe.md)",
+          "verdict": "needs-owner",
+          "by": null,
+          "note": null,
+          "at": "2026-12-10T11:18:27Z"
+        },
+        {
+          "gate": "figma.ramp",
+          "class": "figma.ramp",
+          "cause": "theme.palette: every remaining preview ramp failure is a colour that the imfinzi Semantic Tokens mode sets (user decision); geometry and all non-colour type pass",
+          "verdict": "needs-owner",
+          "by": null,
+          "note": null,
+          "at": "2026-12-10T11:18:27Z"
+        },
+        {
+          "gate": "deployed.parity",
+          "class": "deployed.parity",
+          "cause": "behaviour.hcp-gate + theme.palette: the kept HCP self-certification modal (D3) opens in the fresh capture and its backdrop dims the page; with the gate answered and the theme class removed the preview is 0.04-2.13% at 1440 and 0.15-0.26% at 360 (stardust/reskin/reports/parity-nogate/summary.txt)",
+          "verdict": "needs-owner",
+          "by": null,
+          "note": null,
+          "at": "2026-12-10T11:18:27Z"
+        },
+        {
+          "gate": "deployed.inherited",
+          "class": "deployed.inherited",
+          "cause": "source.h1: the source hero carries an empty <h1 class=cmp-teaser__title> beside the real h1; the empty heading holds no content and is not reproduced (1 h1 delivered)",
+          "verdict": "accepted",
+          "by": null,
+          "note": null,
+          "at": "2026-12-10T11:18:27Z"
+        }
+      ],
       "flags": [
         "donor-tokens coverage.absent type.eyebrow: the kit has no eyebrow (probe SKIP)",
         "donor-tokens coverage.absent cards.primary.height: sample-frame height, content-driven (probe SKIP)",
@@ -49,17 +86,57 @@
           "geometry": "PASS 40/40",
           "ramp": "PASS 241/241",
           "pixel": "s01 n/a: frame content differs, s02 n/a: frame content differs, s03 n/a: frame content differs, s04 n/a: frame content differs, s05 n/a: frame content differs, s06 n/a: frame content differs, s07 n/a: frame content differs, s08 n/a: frame content differs, s09 n/a: frame content differs, s10 n/a: frame content differs, s11 n/a: frame content differs, s12 n/a: frame content differs",
-          "register": "mandated 12 · waived 0 · unmandated 0 · out-of-kit 0 · conflict 2 · pre-existing 0",
+          "register": "mandated 12 · waived 0 · unmandated 0 · out-of-kit 0 · conflict 2 · pre-existing 7",
           "coverage": "text styles 31/31 · image sizes 1/1 · widths 375,720,1440 · waived 0",
           "coverageExcused": 0,
           "literals": 0,
           "invocation": "figma-gate.mjs all --page imfinzi-bladder-cancer-html --url stardust/reskin/pages/imfinzi-bladder-cancer-html.html --dir stardust"
+        },
+        "deployed": {
+          "regime": "preview",
+          "url": "https://stardust-reskin-oneaz--astrazeneca-run1--sanyasandal.aem.page/imfinzi/bladder-cancer",
+          "content": "PASS",
+          "tokens": "FAIL 1/64",
+          "parity": "FAIL 6/12",
+          "chrome": {
+            "navDepth": "PASS"
+          },
+          "sanity": {
+            "verdict": "PASS",
+            "hard": true
+          },
+          "inherited": "FAIL 2/4",
+          "figma": {
+            "regime": "preview",
+            "figmaVersion": "2430910641206695077",
+            "join": "PASS",
+            "geometry": "PASS 40/40",
+            "ramp": "FAIL 8/241",
+            "pixel": "s01 n/a: frame content differs, s02 n/a: frame content differs, s03 n/a: frame content differs, s04 n/a: frame content differs, s05 n/a: frame content differs, s06 n/a: frame content differs, s07 n/a: frame content differs, s08 n/a: frame content differs, s09 n/a: frame content differs, s10 n/a: frame content differs, s11 n/a: frame content differs, s12 n/a: frame content differs",
+            "register": "mandated 8 · waived 0 · unmandated 8 · out-of-kit 0 · conflict 2 · pre-existing 8",
+            "coverage": "text styles 31/31 · image sizes 1/1 · widths 375,720,1440 · waived 0",
+            "coverageExcused": 0,
+            "literals": 0,
+            "invocation": "figma-gate.mjs all --page imfinzi-bladder-cancer-html --url https://stardust-reskin-oneaz--astrazeneca-run1--sanyasandal.aem.page/imfinzi/bladder-cancer --target preview --reskin stardust/reskin/pages/imfinzi-bladder-cancer-html.html --dir stardust"
+          },
+          "codeStamp": "9d8bd78e126c3a67",
+          "invocation": "deployed-gate.mjs all --page imfinzi-bladder-cancer-html"
+        },
+        "step10": {
+          "eyeball": "pass",
+          "cls": "0.0000",
+          "header": "pass",
+          "verdict": "PASS",
+          "attempts": 1,
+          "note": "preview desktop 1440 + mobile 390 eyeballed (Imfinzi theme, gate answered): reads as OneAZ Product Details; CLS 0.0000/0.0000 over load+6s incl. fonts, nav and the HCP gate; megamenu opens on click and closes on Escape, hamburger toggles (stardust/.work/header-behave.mjs)",
+          "by": null,
+          "at": "2026-12-10T11:20:45Z"
         }
       },
-      "status": "gated",
-      "prototypeSha": "53b58b423248",
+      "status": "failing",
+      "prototypeSha": "8468fb8e1936",
       "prototypePath": "stardust/reskin/pages/imfinzi-bladder-cancer-html.html",
-      "recordedAt": "2026-12-10T09:25:07Z",
+      "recordedAt": "2026-12-10T11:20:45Z",
       "eyeball": {
         "verdict": "pass",
         "note": "1440 and 375 vs OneAZ Product Details (1554:16825): platinum branded hero with product logo, mulberry Text Container bands, platinum light band for the NIAGARA infographic, icon list rows, accordion references, bordered AE banner, kit header/footer. Mobile stacks image > logo > copy as the kit mobile hero. Long h3 statements set large at the kit mobile H3 (30px), faithful to the ramp.",
@@ -67,7 +144,44 @@
       }
     },
     "imfinzi-gastrointestinal-cancer-imfinzi-hcc-why-stride-html": {
-      "residuals": [],
+      "residuals": [
+        {
+          "gate": "deployed.tokens",
+          "class": "deployed.tokens",
+          "cause": "theme.palette: the page renders its product mode (imfinzi, user decision) while the gate asserts the AstraZeneca-mode sheet; themed sheet probe PASS (stardust/reskin/reports/themes/imfinzi-gastrointestinal-cancer-imfinzi-hcc-why-stride-html-themed-probe.md)",
+          "verdict": "needs-owner",
+          "by": null,
+          "note": null,
+          "at": "2026-12-10T11:18:27Z"
+        },
+        {
+          "gate": "figma.ramp",
+          "class": "figma.ramp",
+          "cause": "theme.palette: every remaining preview ramp failure is a colour that the imfinzi Semantic Tokens mode sets (user decision); geometry and all non-colour type pass",
+          "verdict": "needs-owner",
+          "by": null,
+          "note": null,
+          "at": "2026-12-10T11:18:27Z"
+        },
+        {
+          "gate": "deployed.parity",
+          "class": "deployed.parity",
+          "cause": "behaviour.hcp-gate + theme.palette: the kept HCP self-certification modal (D3) opens in the fresh capture and its backdrop dims the page; with the gate answered and the theme class removed the preview is 0.04-2.13% at 1440 and 0.15-0.26% at 360 (stardust/reskin/reports/parity-nogate/summary.txt)",
+          "verdict": "needs-owner",
+          "by": null,
+          "note": null,
+          "at": "2026-12-10T11:18:27Z"
+        },
+        {
+          "gate": "deployed.content",
+          "class": "deployed.content",
+          "cause": "source.link: sub-nav 'Gastric or gastro-oesophageal junction adenocarcinoma' links to a bare '#' (source garbage); delivered as the page's own path + '#', advisory slot-coverage only",
+          "verdict": "accepted",
+          "by": null,
+          "note": null,
+          "at": "2026-12-10T11:18:27Z"
+        }
+      ],
       "flags": [
         "donor-tokens coverage.absent type.eyebrow: the kit has no eyebrow (probe SKIP)",
         "donor-tokens coverage.absent cards.primary.height: sample-frame height, content-driven (probe SKIP)",
@@ -105,17 +219,57 @@
           "geometry": "PASS 34/34",
           "ramp": "PASS 217/217",
           "pixel": "s01 n/a: frame content differs, s02 n/a: frame content differs, s03 n/a: frame content differs, s04 n/a: frame content differs, s05 n/a: frame content differs, s06 n/a: frame content differs, s07 n/a: frame content differs, s08 n/a: frame content differs, s09 n/a: frame content differs",
-          "register": "mandated 9 · waived 0 · unmandated 0 · out-of-kit 0 · conflict 2 · pre-existing 0",
+          "register": "mandated 9 · waived 0 · unmandated 0 · out-of-kit 0 · conflict 2 · pre-existing 8",
           "coverage": "text styles 27/27 · image sizes 1/1 · widths 375,720,1440 · waived 0",
           "coverageExcused": 0,
           "literals": 0,
           "invocation": "figma-gate.mjs all --page imfinzi-gastrointestinal-cancer-imfinzi-hcc-why-stride-html --url stardust/reskin/pages/imfinzi-gastrointestinal-cancer-imfinzi-hcc-why-stride-html.html --dir stardust"
+        },
+        "deployed": {
+          "regime": "preview",
+          "url": "https://stardust-reskin-oneaz--astrazeneca-run1--sanyasandal.aem.page/imfinzi/gastrointestinal-cancer/imfinzi-hcc-why-stride",
+          "content": "ADVISORY slot-coverage (deltas.blocking false)",
+          "tokens": "FAIL 1/60",
+          "parity": "FAIL 6/12",
+          "chrome": {
+            "navDepth": "PASS"
+          },
+          "sanity": {
+            "verdict": "PASS",
+            "hard": true
+          },
+          "inherited": "PASS",
+          "figma": {
+            "regime": "preview",
+            "figmaVersion": "2430910641206695077",
+            "join": "PASS",
+            "geometry": "PASS 34/34",
+            "ramp": "FAIL 8/217",
+            "pixel": "s01 n/a: frame content differs, s02 n/a: frame content differs, s03 n/a: frame content differs, s04 n/a: frame content differs, s05 n/a: frame content differs, s06 n/a: frame content differs, s07 n/a: frame content differs, s08 n/a: frame content differs, s09 n/a: frame content differs",
+            "register": "mandated 5 · waived 0 · unmandated 8 · out-of-kit 0 · conflict 2 · pre-existing 9",
+            "coverage": "text styles 27/27 · image sizes 1/1 · widths 375,720,1440 · waived 0",
+            "coverageExcused": 0,
+            "literals": 0,
+            "invocation": "figma-gate.mjs all --page imfinzi-gastrointestinal-cancer-imfinzi-hcc-why-stride-html --url https://stardust-reskin-oneaz--astrazeneca-run1--sanyasandal.aem.page/imfinzi/gastrointestinal-cancer/imfinzi-hcc-why-stride --target preview --reskin stardust/reskin/pages/imfinzi-gastrointestinal-cancer-imfinzi-hcc-why-stride-html.html --dir stardust"
+          },
+          "codeStamp": "9d8bd78e126c3a67",
+          "invocation": "deployed-gate.mjs all --page imfinzi-gastrointestinal-cancer-imfinzi-hcc-why-stride-html"
+        },
+        "step10": {
+          "eyeball": "pass",
+          "cls": "0.0001",
+          "header": "pass",
+          "verdict": "PASS",
+          "attempts": 1,
+          "note": "preview 1440 + 390 eyeballed (Imfinzi theme): icon rows 64px on mobile as the reskin page; CLS 0.0001/0.0000; megamenu and sub-nav dropdowns closed at rest, open/close verified",
+          "by": null,
+          "at": "2026-12-10T11:20:45Z"
         }
       },
-      "status": "gated",
-      "prototypeSha": "660492e972c3",
+      "status": "failing",
+      "prototypeSha": "bc41fd5b1601",
       "prototypePath": "stardust/reskin/pages/imfinzi-gastrointestinal-cancer-imfinzi-hcc-why-stride-html.html",
-      "recordedAt": "2026-12-10T09:25:08Z",
+      "recordedAt": "2026-12-10T11:20:46Z",
       "eyeball": {
         "verdict": "pass",
         "note": "1440 and 375 vs Product Details: branded hero with Imfinzi + Imjudo logos, 5 icon list rows, mulberry SmPC band, references accordion, AE banner.",
@@ -123,7 +277,35 @@
       }
     },
     "fluenz-html": {
-      "residuals": [],
+      "residuals": [
+        {
+          "gate": "deployed.tokens",
+          "class": "deployed.tokens",
+          "cause": "theme.palette: the page renders its product mode (fluenz, user decision) while the gate asserts the AstraZeneca-mode sheet; themed sheet probe PASS (stardust/reskin/reports/themes/fluenz-html-themed-probe.md)",
+          "verdict": "needs-owner",
+          "by": null,
+          "note": null,
+          "at": "2026-12-10T11:18:27Z"
+        },
+        {
+          "gate": "figma.ramp",
+          "class": "figma.ramp",
+          "cause": "theme.palette: every remaining preview ramp failure is a colour that the fluenz Semantic Tokens mode sets (user decision); geometry and all non-colour type pass",
+          "verdict": "needs-owner",
+          "by": null,
+          "note": null,
+          "at": "2026-12-10T11:18:27Z"
+        },
+        {
+          "gate": "deployed.parity",
+          "class": "deployed.parity",
+          "cause": "behaviour.hcp-gate + theme.palette: the kept HCP self-certification modal (D3) opens in the fresh capture and its backdrop dims the page; with the gate answered and the theme class removed the preview is 0.04-2.13% at 1440 and 0.15-0.26% at 360 (stardust/reskin/reports/parity-nogate/summary.txt)",
+          "verdict": "needs-owner",
+          "by": null,
+          "note": null,
+          "at": "2026-12-10T11:18:27Z"
+        }
+      ],
       "flags": [
         "donor-tokens coverage.absent type.eyebrow: the kit has no eyebrow (probe SKIP)",
         "donor-tokens coverage.absent cards.primary.height: sample-frame height, content-driven (probe SKIP)",
@@ -161,17 +343,57 @@
           "geometry": "PASS 41/41",
           "ramp": "PASS 343/343",
           "pixel": "s01 n/a: frame content differs, s02 n/a: frame content differs, s03 n/a: frame content differs, s04 n/a: frame content differs, s05 n/a: frame content differs, s06 n/a: frame content differs, s07 n/a: frame content differs, s08 n/a: frame content differs, s09 n/a: frame content differs, s10 n/a: frame content differs, s11 n/a: frame content differs",
-          "register": "mandated 11 · waived 0 · unmandated 0 · out-of-kit 0 · conflict 2 · pre-existing 0",
+          "register": "mandated 11 · waived 0 · unmandated 0 · out-of-kit 0 · conflict 2 · pre-existing 8",
           "coverage": "text styles 48/48 · image sizes 4/4 · widths 375,391,1440 · waived 0",
           "coverageExcused": 0,
           "literals": 0,
           "invocation": "figma-gate.mjs all --page fluenz-html --url stardust/reskin/pages/fluenz-html.html --dir stardust"
+        },
+        "deployed": {
+          "regime": "preview",
+          "url": "https://stardust-reskin-oneaz--astrazeneca-run1--sanyasandal.aem.page/fluenz",
+          "content": "PASS",
+          "tokens": "FAIL 2/65",
+          "parity": "FAIL 6/12",
+          "chrome": {
+            "navDepth": "PASS"
+          },
+          "sanity": {
+            "verdict": "PASS",
+            "hard": true
+          },
+          "inherited": "PASS",
+          "figma": {
+            "regime": "preview",
+            "figmaVersion": "2430910641206695077",
+            "join": "PASS",
+            "geometry": "PASS 41/41",
+            "ramp": "FAIL 16/343",
+            "pixel": "s01 n/a: frame content differs, s02 n/a: frame content differs, s03 n/a: frame content differs, s04 n/a: frame content differs, s05 n/a: frame content differs, s06 n/a: frame content differs, s07 n/a: frame content differs, s08 n/a: frame content differs, s09 n/a: frame content differs, s10 n/a: frame content differs, s11 n/a: frame content differs",
+            "register": "mandated 3 · waived 0 · unmandated 16 · out-of-kit 0 · conflict 2 · pre-existing 9",
+            "coverage": "text styles 48/48 · image sizes 4/4 · widths 375,391,1440 · waived 0",
+            "coverageExcused": 0,
+            "literals": 0,
+            "invocation": "figma-gate.mjs all --page fluenz-html --url https://stardust-reskin-oneaz--astrazeneca-run1--sanyasandal.aem.page/fluenz --target preview --reskin stardust/reskin/pages/fluenz-html.html --dir stardust"
+          },
+          "codeStamp": "9d8bd78e126c3a67",
+          "invocation": "deployed-gate.mjs all --page fluenz-html"
+        },
+        "step10": {
+          "eyeball": "pass",
+          "cls": "0.0000",
+          "header": "pass",
+          "verdict": "PASS",
+          "attempts": 1,
+          "note": "preview 1440 + 390 eyeballed (Fluenz theme): cards 2-up/3-up, teaser, tiles, accordion, banner; CLS 0.0000/0.0000; megamenu: 0 open at rest, opens on click, Escape closes; hamburger aria-expanded true",
+          "by": null,
+          "at": "2026-12-10T11:20:45Z"
         }
       },
-      "status": "gated",
-      "prototypeSha": "8b00283a4f6b",
+      "status": "failing",
+      "prototypeSha": "687a09942059",
       "prototypePath": "stardust/reskin/pages/fluenz-html.html",
-      "recordedAt": "2026-12-10T09:25:09Z",
+      "recordedAt": "2026-12-10T11:20:47Z",
       "eyeball": {
         "verdict": "pass",
         "note": "1440 and 375 vs Product Details / Cards Container: branded hero, Text Container with button, 2-up and 3-up card grids (carousel paging dropped with a why), Teaser Text+Image, text-only tiles, accordion, AE banner.",
