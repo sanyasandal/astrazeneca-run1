@@ -1,0 +1,94 @@
+/* accordion — kit M10: title (36px / 700, 24px / 400 mobile) with trailing chevron, header
+   40px top / 20px bottom, panel 20px top and bottom, 16px body */
+.accordion .accordion-item {
+  border-bottom: 1px solid var(--palette-light-band-bg);
+}
+
+.accordion .accordion-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 40px 0 20px;
+  cursor: pointer;
+}
+
+.accordion .accordion-title :is(h1, h2, h3, h4, h5, h6) {
+  margin: 0;
+  font-family: var(--type-heading-family);
+  font-size: var(--type-h4-font-size);
+  font-weight: var(--type-h4-font-weight);
+  line-height: var(--type-h4-line-height);
+  color: var(--palette-heading-fg);
+}
+
+.accordion .accordion-toggle {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--palette-body-fg);
+  cursor: pointer;
+}
+
+.accordion .accordion-toggle::after {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border: solid currentcolor;
+  border-width: 0 2px 2px 0;
+  transform: translateY(-2px) rotate(45deg);
+}
+
+.accordion .accordion-item.is-open .accordion-toggle::after {
+  transform: translateY(2px) rotate(-135deg);
+}
+
+.accordion .accordion-toggle:focus-visible {
+  outline: 2px solid var(--palette-focus-ring);
+  outline-offset: 2px;
+}
+
+.accordion .accordion-panel {
+  padding: 20px 0;
+}
+
+.accordion .accordion-panel[hidden] {
+  display: none;
+}
+
+.accordion .accordion-panel :is(p, li) {
+  font-family: var(--type-family);
+  font-size: var(--type-body-font-size);
+  font-weight: var(--type-body-font-weight);
+  line-height: var(--type-body-line-height);
+  color: var(--palette-body-fg);
+}
+
+.accordion .accordion-panel p {
+  margin: 0 0 16px;
+}
+
+.accordion .accordion-panel :is(ul, ol) {
+  padding-left: 1.2em;
+}
+
+@media (width >= 547px) {
+  .accordion .accordion-title :is(h1, h2, h3, h4, h5, h6) {
+    font-size: var(--type-h3-font-size);
+    font-weight: var(--type-h3-font-weight);
+    line-height: var(--type-h3-line-height);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .accordion .accordion-toggle::after {
+    transition: transform 0.2s ease;
+  }
+}

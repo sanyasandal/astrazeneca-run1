@@ -1,0 +1,1298 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:reskin/capture-content.mjs",
+    "capturedAt": "2026-12-10T07:52:20.854Z",
+    "url": "https://www.myastrazeneca.co.uk/imfinzi/bladder-cancer.html",
+    "viewport": "1440x900",
+    "scope": "#top-tagrisso-wrap!,#bread-crumb-container!,.container--customMenu!,#imfinzi-bladder > .aem-Grid,#container-1d84e934c5!",
+    "normalize": {
+      "source": "/Users/ssandal/repos/dummy_repos/astrazeneca-run1/stardust/reskin/normalize/imfinzi-bladder-cancer-html.mjs",
+      "ledger": [
+        {
+          "id": "N-D1",
+          "what": "remove cookie/consent chrome (OneTrust, Cookiebot, Usercentrics, generic cookie-banner ids/classes, any cookie/consent/gdpr-named element inside a fixed/sticky/high-z overlay)",
+          "why": "overlay chrome injected by a CMP, not page content; re-added at deploy time"
+        },
+        {
+          "id": "N-D2",
+          "what": "de-carousel slick/swiper/splide/glide: remove clone slides, force real slides visible+static, drop dots/arrows",
+          "why": "hidden slides are absent from innerText and clones duplicate it — rotating carousels break byte determinism; the reskin renders all slides statically in DOM order"
+        },
+        {
+          "id": "N2",
+          "what": "remove the CookieReports consent panel (#CookieReportsPanel)",
+          "why": "CMP chrome; N-D1 matches it only by pattern, the exact id keeps it deterministic"
+        },
+        {
+          "id": "N3",
+          "what": "remove the popup survey modal (#popup-survey and its .modal wrapper)",
+          "why": "timed marketing survey overlay (\"Enhance your knowledge, stay informed\"), not page content"
+        }
+      ]
+    },
+    "nav": {
+      "live": true,
+      "waitUntil": "domcontentloaded",
+      "headed": false
+    }
+  },
+  "metadata": {
+    "title": "IMFINZI (durvalumab) MIBC | Home",
+    "description": "For UK Healthcare Professionals only. Information on the perioperative IMFINZI (durvalumab) NIAGARA regimen in muscle-invasive bladder cancer",
+    "canonical": "https://www.myastrazeneca.co.uk/imfinzi/bladder-cancer.html",
+    "ogTags": {
+      "og:url": "https://www.myastrazeneca.co.uk/imfinzi/bladder-cancer.html",
+      "og:image": "https://www.myastrazeneca.co.uk/"
+    },
+    "twitterTags": {},
+    "jsonLd": [],
+    "lang": "en",
+    "favicon": "https://www.myastrazeneca.co.uk/content/dam/intelligentcontent/portals/hcp/gb/en/images/home-page/icon-favicon.ico"
+  },
+  "scope": [
+    {
+      "sel": "#top-tagrisso-wrap",
+      "whole": true
+    },
+    {
+      "sel": "#bread-crumb-container",
+      "whole": true
+    },
+    {
+      "sel": ".container--customMenu",
+      "whole": true
+    },
+    {
+      "sel": "#imfinzi-bladder > .aem-Grid",
+      "whole": false
+    },
+    {
+      "sel": "#container-1d84e934c5",
+      "whole": true
+    }
+  ],
+  "visibleTextNormalized": "IMFINZI (durvalumab) UK Prescribing Information Adverse Event Reporting AstraZeneca UK IMFINZI (durvalumab) MIBC Home NIAGARA trial Dosing Resources Redefining MIBC care together Offer more eligible patients the potential of improved outcomes with the FIRST IO approved in the UK to achieve statistically significant EFS and OS improvement in MIBC vs neoadjuvant gem-cis.1,2 Indication: IMFINZI in combination with gemcitabine and cisplatin as neoadjuvant treatment, followed by IMFINZI as monotherapy adjuvant treatment after radical cystectomy, is indicated for the treatment of adults with resectable MIBC1 Despite current MIBC treatment options, survival and recurrence outcomes remain limited,3-5 and most current treatments are restricted to selected patients post radical cystectomy6 of patients who received neoadjuvant gem-cis + RC experienced recurrence within 3 years3,5,† of patients who received neoadjuvant gem-cis + RC died within 5 years3,5,‡ Most currently available IO therapies are restricted to the adjuvant setting in PD-L1 positive patients at high risk of recurrence post-RC who are not suitable for adjuvant platinum chemotherapy6 †In a comparison of clinical outcomes in patients with localised or locally advanced UC treated with neoadjuvant gem-cis (n=176) and high dose-intensity MVAC (n=41), the 3-year DFS was 54.9% in the gem-cis arm vs 63.2% in the high dose-intensity MVAC arm (P=0.21). Additionally, in a randomised Phase III study of ddMVAC vs gem-cis in patients with MIBC, progression was observed during the first 3 years of follow-up in 96 patients (44%) who received neoadjuvant (n=219) or adjuvant (n=26) gem-cis vs 69 patients (36%) who received ddMVAC (n=248) (HR=0.77; 95% CI, 0.57 to 1.02; P=0.066).3-5 ‡In a 5-year analysis of neoadjuvant ddMVAC vs gem-cis, 5-year OS (secondary endpoint) was 57% in the gem-cis arm vs 66% in the ddMVAC arm (HR=0.71; 95% CI, 0.52-0.97).5 Redefine treatment in MIBC with the perioperative IMFINZI NIAGARA regimen*: the FIRST perioperative IO regimen approved in the UK for your cisplatin-eligible, resectable MIBC patients1,2 Unrestricted by PD-L1, the perioperative IMFINZI NIAGARA regimen* offers the joint uro-oncology team an opportunity to potentially overcome the limitations of current treatment options2 Explore key efficacy and safety data from the NIAGARA trial *The perioperative IMFINZI NIAGARA regimen is defined as neoadjuvant IMFINZI + gem-cis followed by adjuvant IMFINZI as a single agent after RC1,2 Abbreviations and References MIBC, muscle-invasive bladder cancer; IO, immuno-oncology; gem-cis, gemcitabine-cisplatin; PD-L1, programmed death-ligand 1; RC, radical cystectomy; UC, urothelial carcinoma; ddMVAC, dose-dense methotrexate, vinblastine, doxorubicin and cisplatin; HR, hazard ratio; CI, confidence interval. IMFINZI, Summary of Product Characteristics. Powles T, et al. N Engl J Med. 2024;391(19):1773-1786 (including Supplementary Appendix and Protocol). Lee Y et al. J Cancer Res Clin Oncol. 2021;147(11):3421-3429. Pfister C, Gravis G, Fléchon A, et al. J Clin Oncol. 2022;40(18):2013-2022. Pfister C, Gravis G, Fléchon A, et al. Lancet Oncol. 2024;25(2):255-264. NICE (2026) Durvalumab with gemcitabine and cisplatin for neoadjuvant treatment then alone for adjuvant treatment of muscle-invasive bladder cancer. Available at: https://www.nice.org.uk/guidance/ta1138 (Accessed: August 2026). Versluis JM, Long GV, Blank CU. Nat Med. 2020;26(4):475-484. Lao CD et al. Am Soc Clin Oncol Educ Book. 2022;42:738-744. Janjigian YY, Wolchok JD, Ariyan CE. Cancer Cell. 2021;39(6):738-742. Aaes TL, Vandenabeele P. Cell Death Differ. 2021;28(3):843-860. GB-77875 | August 2026 Adverse events should be reported. Reporting forms and information can be found at www.mhra.gov.uk/yellowcard or search for MHRA Yellow Card in the Google Play or Apple App Store. Adverse events should also be reported to AstraZeneca by visiting https://contactazmedical.astrazeneca.com/ or by calling ‌‌‌0‌‌‌8‌‌‌‌‌0‌‌‌‌0‌‌‌ ‌‌7‌‌‌‌‌‌8‌‌‌3‌‌‌ ‌‌0‌‌‌‌‌0‌‌‌‌3‌‌‌‌3‌‌‌.",
+  "coverage": {
+    "bodyTextLen": 5052,
+    "scopeTextLen": 4048,
+    "ratio": 0.801,
+    "h1Text": "",
+    "h1InScope": null
+  },
+  "sections": [
+    {
+      "slot": "s01",
+      "rootTag": "div",
+      "rootClass": "cmp-container",
+      "visibleText": "IMFINZI (durvalumab) UK Prescribing Information Adverse Event Reporting",
+      "headings": [],
+      "paragraphs": [],
+      "listItems": [],
+      "ctas": [
+        {
+          "text": "IMFINZI (durvalumab) UK Prescribing Information",
+          "href": "https://medicines.astrazeneca.co.uk/content/dam/multibrand/uk/en/prescribinginformation/IMFINZI_UK_PI.pdf",
+          "absHref": "https://medicines.astrazeneca.co.uk/content/dam/multibrand/uk/en/prescribinginformation/IMFINZI_UK_PI.pdf",
+          "classes": ""
+        },
+        {
+          "text": "Adverse Event Reporting",
+          "href": "#adverse-event",
+          "absHref": "https://www.myastrazeneca.co.uk/imfinzi/bladder-cancer.html#adverse-event",
+          "classes": ""
+        }
+      ],
+      "images": [],
+      "formControls": [],
+      "leftovers": [],
+      "ordered": [
+        {
+          "kind": "cta",
+          "text": "IMFINZI (durvalumab) UK Prescribing Information",
+          "display": "block",
+          "href": "https://medicines.astrazeneca.co.uk/content/dam/multibrand/uk/en/prescribinginformation/IMFINZI_UK_PI.pdf",
+          "absHref": "https://medicines.astrazeneca.co.uk/content/dam/multibrand/uk/en/prescribinginformation/IMFINZI_UK_PI.pdf",
+          "classes": "",
+          "sep": ""
+        },
+        {
+          "kind": "cta",
+          "text": "Adverse Event Reporting",
+          "display": "block",
+          "href": "#adverse-event",
+          "absHref": "https://www.myastrazeneca.co.uk/imfinzi/bladder-cancer.html#adverse-event",
+          "classes": "",
+          "sep": " "
+        }
+      ],
+      "orderedVerified": true,
+      "measure": 826
+    },
+    {
+      "slot": "s02",
+      "rootTag": "div",
+      "rootClass": "cmp-container",
+      "visibleText": "AstraZeneca UK IMFINZI (durvalumab) MIBC",
+      "headings": [],
+      "paragraphs": [],
+      "listItems": [
+        "AstraZeneca UK",
+        "IMFINZI (durvalumab) MIBC"
+      ],
+      "ctas": [
+        {
+          "text": "AstraZeneca UK",
+          "href": "/",
+          "absHref": "https://www.myastrazeneca.co.uk/",
+          "classes": "cmp-breadcrumb__item-link"
+        }
+      ],
+      "images": [],
+      "formControls": [],
+      "leftovers": [],
+      "ordered": [
+        {
+          "kind": "listItem",
+          "text": "AstraZeneca UK",
+          "display": "inline-block",
+          "list": 0,
+          "listTop": 156,
+          "listBottom": 184,
+          "children": [
+            {
+              "kind": "cta",
+              "text": "AstraZeneca UK",
+              "display": "inline",
+              "href": "/",
+              "absHref": "https://www.myastrazeneca.co.uk/",
+              "classes": "cmp-breadcrumb__item-link",
+              "sep": ""
+            }
+          ],
+          "sep": ""
+        },
+        {
+          "kind": "listItem",
+          "text": "IMFINZI (durvalumab) MIBC",
+          "display": "inline-block",
+          "list": 0,
+          "listTop": 156,
+          "listBottom": 184,
+          "sep": " "
+        }
+      ],
+      "orderedVerified": true,
+      "measure": 321
+    },
+    {
+      "slot": "s03",
+      "rootTag": "div",
+      "rootClass": "container responsivegrid container--fixed container--customMenu",
+      "visibleText": "Home NIAGARA trial Dosing Resources",
+      "headings": [],
+      "paragraphs": [],
+      "listItems": [
+        "Home",
+        "NIAGARA trial",
+        "Dosing",
+        "Resources"
+      ],
+      "ctas": [
+        {
+          "text": "Home",
+          "href": "/imfinzi/bladder-cancer.html",
+          "absHref": "https://www.myastrazeneca.co.uk/imfinzi/bladder-cancer.html",
+          "classes": "cmp-navigation__item-link"
+        },
+        {
+          "text": "NIAGARA trial",
+          "href": "/imfinzi/bladder-cancer/clinical-data.html",
+          "absHref": "https://www.myastrazeneca.co.uk/imfinzi/bladder-cancer/clinical-data.html",
+          "classes": "cmp-navigation__item-link"
+        },
+        {
+          "text": "Dosing",
+          "href": "/imfinzi/bladder-cancer/dosing.html",
+          "absHref": "https://www.myastrazeneca.co.uk/imfinzi/bladder-cancer/dosing.html",
+          "classes": "cmp-navigation__item-link"
+        },
+        {
+          "text": "Resources",
+          "href": "/imfinzi/bladder-cancer/resources.html",
+          "absHref": "https://www.myastrazeneca.co.uk/imfinzi/bladder-cancer/resources.html",
+          "classes": "cmp-navigation__item-link"
+        }
+      ],
+      "images": [],
+      "formControls": [],
+      "leftovers": [],
+      "ordered": [
+        {
+          "kind": "listItem",
+          "text": "Home",
+          "display": "list-item",
+          "list": 0,
+          "listTop": 196,
+          "listBottom": 253,
+          "children": [
+            {
+              "kind": "cta",
+              "text": "Home",
+              "display": "block",
+              "href": "/imfinzi/bladder-cancer.html",
+              "absHref": "https://www.myastrazeneca.co.uk/imfinzi/bladder-cancer.html",
+              "classes": "cmp-navigation__item-link",
+              "sep": ""
+            }
+          ],
+          "sep": ""
+        },
+        {
+          "kind": "listItem",
+          "text": "NIAGARA trial",
+          "display": "list-item",
+          "list": 0,
+          "listTop": 196,
+          "listBottom": 253,
+          "children": [
+            {
+              "kind": "cta",
+              "text": "NIAGARA trial",
+              "display": "block",
+              "href": "/imfinzi/bladder-cancer/clinical-data.html",
+              "absHref": "https://www.myastrazeneca.co.uk/imfinzi/bladder-cancer/clinical-data.html",
+              "classes": "cmp-navigation__item-link",
+              "sep": ""
+            }
+          ],
+          "sep": " "
+        },
+        {
+          "kind": "listItem",
+          "text": "Dosing",
+          "display": "list-item",
+          "list": 0,
+          "listTop": 196,
+          "listBottom": 253,
+          "children": [
+            {
+              "kind": "cta",
+              "text": "Dosing",
+              "display": "block",
+              "href": "/imfinzi/bladder-cancer/dosing.html",
+              "absHref": "https://www.myastrazeneca.co.uk/imfinzi/bladder-cancer/dosing.html",
+              "classes": "cmp-navigation__item-link",
+              "sep": ""
+            }
+          ],
+          "sep": " "
+        },
+        {
+          "kind": "listItem",
+          "text": "Resources",
+          "display": "list-item",
+          "list": 0,
+          "listTop": 196,
+          "listBottom": 253,
+          "children": [
+            {
+              "kind": "cta",
+              "text": "Resources",
+              "display": "block",
+              "href": "/imfinzi/bladder-cancer/resources.html",
+              "absHref": "https://www.myastrazeneca.co.uk/imfinzi/bladder-cancer/resources.html",
+              "classes": "cmp-navigation__item-link",
+              "sep": ""
+            }
+          ],
+          "sep": " "
+        }
+      ],
+      "orderedVerified": true,
+      "measure": 431
+    },
+    {
+      "slot": "s04",
+      "rootTag": "div",
+      "rootClass": "container responsivegrid aem-GridColumn aem-GridColumn--default--12",
+      "visibleText": "Redefining MIBC care together Offer more eligible patients the potential of improved outcomes with the FIRST IO approved in the UK to achieve statistically significant EFS and OS improvement in MIBC vs neoadjuvant gem-cis.1,2",
+      "headings": [
+        {
+          "level": "h1",
+          "text": "Redefining MIBC care together"
+        }
+      ],
+      "paragraphs": [
+        "Offer more eligible patients the potential of improved outcomes with the FIRST IO approved in the UK to achieve statistically significant",
+        "EFS and OS improvement in MIBC vs neoadjuvant gem-cis.1,2"
+      ],
+      "listItems": [],
+      "ctas": [],
+      "images": [
+        {
+          "currentSrc": "https://www.myastrazeneca.co.uk/content/intelligentcontent/portals/hcp/gb/en/home/imfinzi/bladder-cancer/_jcr_content/root/container/container_812666210_/container/teaser_copy_copy_cop.coreimg.jpeg/1782998595179/bladder-hero.jpeg",
+          "alt": "",
+          "w": 605,
+          "h": 453
+        },
+        {
+          "currentSrc": "https://www.myastrazeneca.co.uk/content/dam/intelligentcontent/portals/hcp/gb/en/images/imfinzi-bladder/imfinzi-logo.svg",
+          "alt": "",
+          "w": 271,
+          "h": 112
+        }
+      ],
+      "formControls": [],
+      "leftovers": [],
+      "ordered": [
+        {
+          "kind": "image",
+          "currentSrc": "https://www.myastrazeneca.co.uk/content/intelligentcontent/portals/hcp/gb/en/home/imfinzi/bladder-cancer/_jcr_content/root/container/container_812666210_/container/teaser_copy_copy_cop.coreimg.jpeg/1782998595179/bladder-hero.jpeg",
+          "alt": "",
+          "rw": 575,
+          "sep": "",
+          "side": "right"
+        },
+        {
+          "kind": "heading",
+          "text": "",
+          "display": "block",
+          "level": "h5",
+          "children": [
+            {
+              "kind": "paragraph",
+              "text": "",
+              "display": "block",
+              "children": [
+                {
+                  "kind": "cta",
+                  "text": "",
+                  "display": "inline",
+                  "href": "/imfinzi/bladder-cancer.html",
+                  "absHref": "https://www.myastrazeneca.co.uk/imfinzi/bladder-cancer.html",
+                  "classes": "",
+                  "children": [
+                    {
+                      "kind": "image",
+                      "currentSrc": "https://www.myastrazeneca.co.uk/content/dam/intelligentcontent/portals/hcp/gb/en/images/imfinzi-bladder/imfinzi-logo.svg",
+                      "alt": "",
+                      "rw": 271,
+                      "side": null
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "sep": ""
+        },
+        {
+          "kind": "heading",
+          "text": "Redefining MIBC care together",
+          "display": "block",
+          "level": "h1",
+          "children": [
+            {
+              "kind": "text",
+              "text": "Redefining MIBC",
+              "parentTag": "b",
+              "parentClass": "",
+              "marks": [
+                "strong"
+              ],
+              "sep": ""
+            },
+            {
+              "kind": "text",
+              "text": "care together",
+              "parentTag": "b",
+              "parentClass": "",
+              "marks": [
+                "strong"
+              ],
+              "sep": " "
+            }
+          ],
+          "sep": ""
+        },
+        {
+          "kind": "paragraph",
+          "text": "Offer more eligible patients the potential of improved outcomes with the FIRST IO approved in the UK to achieve statistically significant",
+          "display": "block",
+          "children": [
+            {
+              "kind": "text",
+              "text": "Offer more eligible patients the potential of improved outcomes with the FIRST IO approved in the UK to achieve statistically significant",
+              "parentTag": "b",
+              "parentClass": "",
+              "marks": [
+                "strong"
+              ],
+              "sep": ""
+            }
+          ],
+          "sep": " "
+        },
+        {
+          "kind": "paragraph",
+          "text": "EFS and OS improvement in MIBC vs neoadjuvant gem-cis.1,2",
+          "display": "block",
+          "children": [
+            {
+              "kind": "text",
+              "text": "EFS and OS improvement in MIBC vs neoadjuvant gem-cis.",
+              "parentTag": "b",
+              "parentClass": "",
+              "marks": [
+                "strong"
+              ],
+              "sep": ""
+            },
+            {
+              "kind": "text",
+              "text": "1,2",
+              "parentTag": "sup",
+              "parentClass": "",
+              "marks": [
+                "strong",
+                "sup"
+              ],
+              "sep": ""
+            }
+          ],
+          "sep": " "
+        }
+      ],
+      "orderedVerified": true,
+      "measure": 1180
+    },
+    {
+      "slot": "s05",
+      "rootTag": "div",
+      "rootClass": "container responsivegrid aem-GridColumn aem-GridColumn--default--12",
+      "visibleText": "Indication: IMFINZI in combination with gemcitabine and cisplatin as neoadjuvant treatment, followed by IMFINZI as monotherapy adjuvant treatment after radical cystectomy, is indicated for the treatment of adults with resectable MIBC1",
+      "headings": [],
+      "paragraphs": [
+        "Indication: IMFINZI in combination with gemcitabine and cisplatin as neoadjuvant treatment, followed by IMFINZI as monotherapy adjuvant treatment after radical cystectomy, is indicated for the treatment of adults with resectable MIBC1"
+      ],
+      "listItems": [],
+      "ctas": [],
+      "images": [],
+      "formControls": [],
+      "leftovers": [],
+      "ordered": [
+        {
+          "kind": "paragraph",
+          "text": "Indication: IMFINZI in combination with gemcitabine and cisplatin as neoadjuvant treatment, followed by IMFINZI as monotherapy adjuvant treatment after radical cystectomy, is indicated for the treatment of adults with resectable MIBC1",
+          "display": "block",
+          "children": [
+            {
+              "kind": "text",
+              "text": "Indication:",
+              "parentTag": "b",
+              "parentClass": "imfinzi-darkblue",
+              "marks": [
+                "strong"
+              ],
+              "sep": ""
+            },
+            {
+              "kind": "text",
+              "text": "IMFINZI in combination with gemcitabine and cisplatin as neoadjuvant treatment, followed by IMFINZI as monotherapy adjuvant treatment after radical cystectomy, is indicated for the treatment of adults with resectable MIBC",
+              "parentTag": "p",
+              "parentClass": "imfinzi-darkblue",
+              "sep": " "
+            },
+            {
+              "kind": "text",
+              "text": "1",
+              "parentTag": "sup",
+              "parentClass": "",
+              "marks": [
+                "sup"
+              ],
+              "sep": ""
+            }
+          ],
+          "sep": ""
+        }
+      ],
+      "orderedVerified": true,
+      "measure": 1167
+    },
+    {
+      "slot": "s06",
+      "rootTag": "div",
+      "rootClass": "container responsivegrid aem-GridColumn aem-GridColumn--default--12",
+      "visibleText": "Despite current MIBC treatment options, survival and recurrence outcomes remain limited,3-5 and most current treatments are restricted to selected patients post radical cystectomy6 of patients who received neoadjuvant gem-cis + RC experienced recurrence within 3 years3,5,† of patients who received neoadjuvant gem-cis + RC died within 5 years3,5,‡ Most currently available IO therapies are restricted to the adjuvant setting in PD-L1 positive patients at high risk of recurrence post-RC who are not suitable for adjuvant platinum chemotherapy6 †In a comparison of clinical outcomes in patients with localised or locally advanced UC treated with neoadjuvant gem-cis (n=176) and high dose-intensity MVAC (n=41), the 3-year DFS was 54.9% in the gem-cis arm vs 63.2% in the high dose-intensity MVAC arm (P=0.21). Additionally, in a randomised Phase III study of ddMVAC vs gem-cis in patients with MIBC, progression was observed during the first 3 years of follow-up in 96 patients (44%) who received neoadjuvant (n=219) or adjuvant (n=26) gem-cis vs 69 patients (36%) who received ddMVAC (n=248) (HR=0.77; 95% CI, 0.57 to 1.02; P=0.066).3-5 ‡In a 5-year analysis of neoadjuvant ddMVAC vs gem-cis, 5-year OS (secondary endpoint) was 57% in the gem-cis arm vs 66% in the ddMVAC arm (HR=0.71; 95% CI, 0.52-0.97).5",
+      "headings": [
+        {
+          "level": "h3",
+          "text": "Despite current MIBC treatment options, survival and recurrence outcomes remain limited,3-5 and most current treatments are restricted to selected patients post radical cystectomy6"
+        }
+      ],
+      "paragraphs": [
+        "of patients who received neoadjuvant gem-cis + RC experienced recurrence within 3 years3,5,†",
+        "of patients who received neoadjuvant gem-cis + RC died within 5 years3,5,‡",
+        "Most currently available IO therapies are restricted to the adjuvant setting in PD-L1 positive patients at high risk of recurrence post-RC who are not suitable for adjuvant platinum chemotherapy6",
+        "†In a comparison of clinical outcomes in patients with localised or locally advanced UC treated with neoadjuvant gem-cis (n=176) and high dose-intensity MVAC (n=41), the 3-year DFS was 54.9% in the gem-cis arm vs 63.2% in the high dose-intensity MVAC arm (P=0.21). Additionally, in a randomised Phase III study of ddMVAC vs gem-cis in patients with MIBC, progression was observed during the first 3 years of follow-up in 96 patients (44%) who received neoadjuvant (n=219) or adjuvant (n=26) gem-cis vs 69 patients (36%) who received ddMVAC (n=248) (HR=0.77; 95% CI, 0.57 to 1.02; P=0.066).3-5",
+        "‡In a 5-year analysis of neoadjuvant ddMVAC vs gem-cis, 5-year OS (secondary endpoint) was 57% in the gem-cis arm vs 66% in the ddMVAC arm (HR=0.71; 95% CI, 0.52-0.97).5"
+      ],
+      "listItems": [],
+      "ctas": [],
+      "images": [
+        {
+          "currentSrc": "https://www.myastrazeneca.co.uk/content/intelligentcontent/portals/hcp/gb/en/home/imfinzi/bladder-cancer/_jcr_content/root/container/container_490190465/container/container/columncontrol/par1/image.coreimg.svg/1758616970619/pie-chart-50.svg",
+          "alt": "",
+          "w": 118,
+          "h": 125
+        },
+        {
+          "currentSrc": "https://www.myastrazeneca.co.uk/content/intelligentcontent/portals/hcp/gb/en/home/imfinzi/bladder-cancer/_jcr_content/root/container/container_490190465/container/container/columncontrol_copy/par1/image.coreimg.svg/1758617829620/pie-chart-40.svg",
+          "alt": "",
+          "w": 119,
+          "h": 122
+        },
+        {
+          "currentSrc": "https://www.myastrazeneca.co.uk/content/intelligentcontent/portals/hcp/gb/en/home/imfinzi/bladder-cancer/_jcr_content/root/container/container_490190465/container/container/columncontrol_copy_c/par1/image.coreimg.svg/1758717590272/target-v2.svg",
+          "alt": "",
+          "w": 114,
+          "h": 113
+        }
+      ],
+      "formControls": [],
+      "leftovers": [],
+      "ordered": [
+        {
+          "kind": "heading",
+          "text": "Despite current MIBC treatment options, survival and recurrence outcomes remain limited,3-5 and most current treatments are restricted to selected patients post radical cystectomy6",
+          "display": "block",
+          "level": "h3",
+          "children": [
+            {
+              "kind": "text",
+              "text": "Despite current MIBC treatment options, survival and recurrence outcomes remain limited,",
+              "parentTag": "span",
+              "parentClass": "imfinzi-darkblue",
+              "sep": ""
+            },
+            {
+              "kind": "text",
+              "text": "3-5",
+              "parentTag": "sup",
+              "parentClass": "",
+              "marks": [
+                "sup"
+              ],
+              "sep": ""
+            },
+            {
+              "kind": "text",
+              "text": "and most current treatments are restricted to selected patients post radical cystectomy",
+              "parentTag": "span",
+              "parentClass": "imfinzi-darkblue",
+              "sep": " "
+            },
+            {
+              "kind": "text",
+              "text": "6",
+              "parentTag": "sup",
+              "parentClass": "",
+              "marks": [
+                "sup"
+              ],
+              "sep": ""
+            }
+          ],
+          "sep": ""
+        },
+        {
+          "kind": "image",
+          "currentSrc": "https://www.myastrazeneca.co.uk/content/intelligentcontent/portals/hcp/gb/en/home/imfinzi/bladder-cancer/_jcr_content/root/container/container_490190465/container/container/columncontrol/par1/image.coreimg.svg/1758616970619/pie-chart-50.svg",
+          "alt": "",
+          "rw": 116,
+          "sep": "",
+          "side": "left"
+        },
+        {
+          "kind": "paragraph",
+          "text": "of patients who received neoadjuvant gem-cis + RC experienced recurrence within 3 years3,5,†",
+          "display": "block",
+          "children": [
+            {
+              "kind": "text",
+              "text": "of patients who received neoadjuvant gem-cis + RC experienced recurrence within 3 years",
+              "parentTag": "p",
+              "parentClass": "",
+              "sep": ""
+            },
+            {
+              "kind": "text",
+              "text": "3,5,†",
+              "parentTag": "sup",
+              "parentClass": "",
+              "marks": [
+                "sup"
+              ],
+              "sep": ""
+            }
+          ],
+          "sep": " "
+        },
+        {
+          "kind": "image",
+          "currentSrc": "https://www.myastrazeneca.co.uk/content/intelligentcontent/portals/hcp/gb/en/home/imfinzi/bladder-cancer/_jcr_content/root/container/container_490190465/container/container/columncontrol_copy/par1/image.coreimg.svg/1758617829620/pie-chart-40.svg",
+          "alt": "",
+          "rw": 116,
+          "sep": "",
+          "side": "left"
+        },
+        {
+          "kind": "paragraph",
+          "text": "of patients who received neoadjuvant gem-cis + RC died within 5 years3,5,‡",
+          "display": "block",
+          "children": [
+            {
+              "kind": "text",
+              "text": "of patients who received neoadjuvant gem-cis + RC died within 5 years",
+              "parentTag": "p",
+              "parentClass": "",
+              "sep": ""
+            },
+            {
+              "kind": "text",
+              "text": "3,5,‡",
+              "parentTag": "sup",
+              "parentClass": "",
+              "marks": [
+                "sup"
+              ],
+              "sep": ""
+            }
+          ],
+          "sep": " "
+        },
+        {
+          "kind": "image",
+          "currentSrc": "https://www.myastrazeneca.co.uk/content/intelligentcontent/portals/hcp/gb/en/home/imfinzi/bladder-cancer/_jcr_content/root/container/container_490190465/container/container/columncontrol_copy_c/par1/image.coreimg.svg/1758717590272/target-v2.svg",
+          "alt": "",
+          "rw": 116,
+          "sep": "",
+          "side": "left"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Most currently available IO therapies are restricted to the adjuvant setting in PD-L1 positive patients at high risk of recurrence post-RC who are not suitable for adjuvant platinum chemotherapy6",
+          "display": "block",
+          "children": [
+            {
+              "kind": "text",
+              "text": "Most currently available IO therapies are restricted to the adjuvant setting in PD-L1 positive patients at high risk of recurrence post-RC who are not suitable for adjuvant platinum chemotherapy",
+              "parentTag": "p",
+              "parentClass": "",
+              "sep": ""
+            },
+            {
+              "kind": "text",
+              "text": "6",
+              "parentTag": "sup",
+              "parentClass": "",
+              "marks": [
+                "sup"
+              ],
+              "sep": ""
+            }
+          ],
+          "sep": " "
+        },
+        {
+          "kind": "paragraph",
+          "text": "†In a comparison of clinical outcomes in patients with localised or locally advanced UC treated with neoadjuvant gem-cis (n=176) and high dose-intensity MVAC (n=41), the 3-year DFS was 54.9% in the gem-cis arm vs 63.2% in the high dose-intensity MVAC arm (P=0.21). Additionally, in a randomised Phase III study of ddMVAC vs gem-cis in patients with MIBC, progression was observed during the first 3 years of follow-up in 96 patients (44%) who received neoadjuvant (n=219) or adjuvant (n=26) gem-cis vs 69 patients (36%) who received ddMVAC (n=248) (HR=0.77; 95% CI, 0.57 to 1.02; P=0.066).3-5",
+          "display": "block",
+          "children": [
+            {
+              "kind": "text",
+              "text": "†In a comparison of clinical outcomes in patients with localised or locally advanced UC treated with neoadjuvant gem-cis (n=176) and high dose-intensity MVAC (n=41), the 3-year DFS was 54.9% in the gem-cis arm vs 63.2% in the high dose-intensity MVAC arm (P=0.21). Additionally, in a randomised Phase III study of ddMVAC vs gem-cis in patients with MIBC, progression was observed during the first 3 years of follow-up in 96 patients (44%) who received neoadjuvant (n=219) or adjuvant (n=26) gem-cis vs 69 patients (36%) who received ddMVAC (n=248) (HR=0.77; 95% CI, 0.57 to 1.02; P=0.066).",
+              "parentTag": "p",
+              "parentClass": "",
+              "sep": ""
+            },
+            {
+              "kind": "text",
+              "text": "3-5",
+              "parentTag": "sup",
+              "parentClass": "",
+              "marks": [
+                "sup"
+              ],
+              "sep": ""
+            }
+          ],
+          "sep": " "
+        },
+        {
+          "kind": "paragraph",
+          "text": "‡In a 5-year analysis of neoadjuvant ddMVAC vs gem-cis, 5-year OS (secondary endpoint) was 57% in the gem-cis arm vs 66% in the ddMVAC arm (HR=0.71; 95% CI, 0.52-0.97).5",
+          "display": "block",
+          "children": [
+            {
+              "kind": "text",
+              "text": "‡In a 5-year analysis of neoadjuvant ddMVAC vs gem-cis, 5-year OS (secondary endpoint) was 57% in the gem-cis arm vs 66% in the ddMVAC arm (HR=0.71; 95% CI, 0.52-0.97).",
+              "parentTag": "p",
+              "parentClass": "",
+              "sep": ""
+            },
+            {
+              "kind": "text",
+              "text": "5",
+              "parentTag": "sup",
+              "parentClass": "",
+              "marks": [
+                "sup"
+              ],
+              "sep": ""
+            }
+          ],
+          "sep": " "
+        }
+      ],
+      "orderedVerified": true,
+      "measure": 1168,
+      "parts": [
+        {
+          "kind": "flow",
+          "range": [
+            0,
+            1
+          ]
+        },
+        {
+          "kind": "media",
+          "range": [
+            1,
+            9
+          ]
+        }
+      ]
+    },
+    {
+      "slot": "s07",
+      "rootTag": "div",
+      "rootClass": "container responsivegrid container--fixed aem-GridColumn aem-GridColumn--default--12",
+      "visibleText": "Redefine treatment in MIBC with the perioperative IMFINZI NIAGARA regimen*: the FIRST perioperative IO regimen approved in the UK for your cisplatin-eligible, resectable MIBC patients1,2",
+      "headings": [
+        {
+          "level": "h3",
+          "text": "Redefine treatment in MIBC with the perioperative IMFINZI NIAGARA regimen*: the FIRST perioperative IO regimen approved in the UK for your cisplatin-eligible, resectable MIBC patients1,2"
+        }
+      ],
+      "paragraphs": [],
+      "listItems": [],
+      "ctas": [],
+      "images": [
+        {
+          "currentSrc": "https://www.myastrazeneca.co.uk/content/intelligentcontent/portals/hcp/gb/en/home/imfinzi/bladder-cancer/_jcr_content/root/container/container_1736365044/container/image.coreimg.png/1760013699811/graph-1.png",
+          "alt": "",
+          "w": 1280,
+          "h": 615
+        }
+      ],
+      "formControls": [],
+      "leftovers": [],
+      "ordered": [
+        {
+          "kind": "heading",
+          "text": "Redefine treatment in MIBC with the perioperative IMFINZI NIAGARA regimen*: the FIRST perioperative IO regimen approved in the UK for your cisplatin-eligible, resectable MIBC patients1,2",
+          "display": "block",
+          "level": "h3",
+          "children": [
+            {
+              "kind": "text",
+              "text": "Redefine treatment in MIBC with the perioperative IMFINZI NIAGARA regimen*: the FIRST perioperative IO regimen approved in the UK for your cisplatin-eligible, resectable MIBC patients",
+              "parentTag": "span",
+              "parentClass": "imfinzi-darkblue",
+              "sep": ""
+            },
+            {
+              "kind": "text",
+              "text": "1,2",
+              "parentTag": "sup",
+              "parentClass": "",
+              "marks": [
+                "sup"
+              ],
+              "sep": ""
+            }
+          ],
+          "sep": ""
+        },
+        {
+          "kind": "image",
+          "currentSrc": "https://www.myastrazeneca.co.uk/content/intelligentcontent/portals/hcp/gb/en/home/imfinzi/bladder-cancer/_jcr_content/root/container/container_1736365044/container/image.coreimg.png/1760013699811/graph-1.png",
+          "alt": "",
+          "rw": 1180,
+          "sep": "",
+          "side": null
+        }
+      ],
+      "orderedVerified": true,
+      "measure": 1180
+    },
+    {
+      "slot": "s08",
+      "rootTag": "div",
+      "rootClass": "container responsivegrid aem-GridColumn aem-GridColumn--default--12",
+      "visibleText": "Unrestricted by PD-L1, the perioperative IMFINZI NIAGARA regimen* offers the joint uro-oncology team an opportunity to potentially overcome the limitations of current treatment options2",
+      "headings": [
+        {
+          "level": "h3",
+          "text": "Unrestricted by PD-L1, the perioperative IMFINZI NIAGARA regimen* offers the joint uro-oncology team an opportunity to potentially overcome the limitations of current treatment options2"
+        }
+      ],
+      "paragraphs": [],
+      "listItems": [],
+      "ctas": [],
+      "images": [],
+      "formControls": [],
+      "leftovers": [],
+      "ordered": [
+        {
+          "kind": "heading",
+          "text": "Unrestricted by PD-L1, the perioperative IMFINZI NIAGARA regimen* offers the joint uro-oncology team an opportunity to potentially overcome the limitations of current treatment options2",
+          "display": "block",
+          "level": "h3",
+          "children": [
+            {
+              "kind": "text",
+              "text": "Unrestricted by PD-L1",
+              "parentTag": "b",
+              "parentClass": "",
+              "marks": [
+                "strong"
+              ],
+              "sep": ""
+            },
+            {
+              "kind": "text",
+              "text": ", the",
+              "parentTag": "span",
+              "parentClass": "imfinzi-darkblue",
+              "sep": ""
+            },
+            {
+              "kind": "text",
+              "text": "perioperative IMFINZI NIAGARA regimen*",
+              "parentTag": "b",
+              "parentClass": "",
+              "marks": [
+                "strong"
+              ],
+              "sep": " "
+            },
+            {
+              "kind": "text",
+              "text": "offers the joint uro-oncology team an opportunity to",
+              "parentTag": "span",
+              "parentClass": "imfinzi-darkblue",
+              "sep": " "
+            },
+            {
+              "kind": "text",
+              "text": "potentially overcome the limitations of current treatment options",
+              "parentTag": "b",
+              "parentClass": "",
+              "marks": [
+                "strong"
+              ],
+              "sep": " "
+            },
+            {
+              "kind": "text",
+              "text": "2",
+              "parentTag": "sup",
+              "parentClass": "",
+              "marks": [
+                "strong",
+                "sup"
+              ],
+              "sep": ""
+            }
+          ],
+          "sep": ""
+        }
+      ],
+      "orderedVerified": true,
+      "align": "center",
+      "measure": 1177
+    },
+    {
+      "slot": "s09",
+      "rootTag": "div",
+      "rootClass": "container responsivegrid container--fixed container--tb-space-md aem-GridColumn aem-GridColumn--default--12",
+      "visibleText": "Explore key efficacy and safety data from the NIAGARA trial",
+      "headings": [],
+      "paragraphs": [],
+      "listItems": [],
+      "ctas": [
+        {
+          "text": "Explore key efficacy and safety data from the NIAGARA trial",
+          "href": "/imfinzi/bladder-cancer/clinical-data.html",
+          "absHref": "https://www.myastrazeneca.co.uk/imfinzi/bladder-cancer/clinical-data.html",
+          "classes": "cmp-button"
+        }
+      ],
+      "images": [],
+      "formControls": [],
+      "leftovers": [],
+      "ordered": [
+        {
+          "kind": "cta",
+          "text": "Explore key efficacy and safety data from the NIAGARA trial",
+          "display": "inline-block",
+          "href": "/imfinzi/bladder-cancer/clinical-data.html",
+          "absHref": "https://www.myastrazeneca.co.uk/imfinzi/bladder-cancer/clinical-data.html",
+          "classes": "cmp-button",
+          "buttonLike": true,
+          "sep": ""
+        }
+      ],
+      "orderedVerified": true,
+      "measure": 465
+    },
+    {
+      "slot": "s10",
+      "rootTag": "div",
+      "rootClass": "container responsivegrid container--fixed aem-GridColumn aem-GridColumn--default--12",
+      "visibleText": "*The perioperative IMFINZI NIAGARA regimen is defined as neoadjuvant IMFINZI + gem-cis followed by adjuvant IMFINZI as a single agent after RC1,2",
+      "headings": [],
+      "paragraphs": [
+        "*The perioperative IMFINZI NIAGARA regimen is defined as neoadjuvant IMFINZI + gem-cis followed by adjuvant IMFINZI as a single agent after RC1,2"
+      ],
+      "listItems": [],
+      "ctas": [],
+      "images": [],
+      "formControls": [],
+      "leftovers": [],
+      "ordered": [
+        {
+          "kind": "paragraph",
+          "text": "*The perioperative IMFINZI NIAGARA regimen is defined as neoadjuvant IMFINZI + gem-cis followed by adjuvant IMFINZI as a single agent after RC1,2",
+          "display": "block",
+          "children": [
+            {
+              "kind": "text",
+              "text": "*The perioperative IMFINZI NIAGARA regimen is defined as neoadjuvant IMFINZI + gem-cis followed by adjuvant IMFINZI as a single agent after RC",
+              "parentTag": "p",
+              "parentClass": "",
+              "sep": ""
+            },
+            {
+              "kind": "text",
+              "text": "1,2",
+              "parentTag": "sup",
+              "parentClass": "",
+              "marks": [
+                "sup"
+              ],
+              "sep": ""
+            }
+          ],
+          "sep": ""
+        }
+      ],
+      "orderedVerified": true,
+      "measure": 1119
+    },
+    {
+      "slot": "s11",
+      "rootTag": "div",
+      "rootClass": "container responsivegrid container--fixed container--tb-space aem-GridColumn aem-GridColumn--default--12",
+      "visibleText": "Abbreviations and References MIBC, muscle-invasive bladder cancer; IO, immuno-oncology; gem-cis, gemcitabine-cisplatin; PD-L1, programmed death-ligand 1; RC, radical cystectomy; UC, urothelial carcinoma; ddMVAC, dose-dense methotrexate, vinblastine, doxorubicin and cisplatin; HR, hazard ratio; CI, confidence interval. IMFINZI, Summary of Product Characteristics. Powles T, et al. N Engl J Med. 2024;391(19):1773-1786 (including Supplementary Appendix and Protocol). Lee Y et al. J Cancer Res Clin Oncol. 2021;147(11):3421-3429. Pfister C, Gravis G, Fléchon A, et al. J Clin Oncol. 2022;40(18):2013-2022. Pfister C, Gravis G, Fléchon A, et al. Lancet Oncol. 2024;25(2):255-264. NICE (2026) Durvalumab with gemcitabine and cisplatin for neoadjuvant treatment then alone for adjuvant treatment of muscle-invasive bladder cancer. Available at: https://www.nice.org.uk/guidance/ta1138 (Accessed: August 2026). Versluis JM, Long GV, Blank CU. Nat Med. 2020;26(4):475-484. Lao CD et al. Am Soc Clin Oncol Educ Book. 2022;42:738-744. Janjigian YY, Wolchok JD, Ariyan CE. Cancer Cell. 2021;39(6):738-742. Aaes TL, Vandenabeele P. Cell Death Differ. 2021;28(3):843-860. GB-77875 | August 2026",
+      "headings": [
+        {
+          "level": "h4",
+          "text": "Abbreviations and References"
+        }
+      ],
+      "paragraphs": [
+        "MIBC, muscle-invasive bladder cancer; IO, immuno-oncology; gem-cis, gemcitabine-cisplatin; PD-L1, programmed death-ligand 1; RC, radical cystectomy; UC, urothelial carcinoma; ddMVAC, dose-dense methotrexate, vinblastine, doxorubicin and cisplatin; HR, hazard ratio; CI, confidence interval.",
+        "GB-77875 | August 2026"
+      ],
+      "listItems": [
+        "IMFINZI, Summary of Product Characteristics.",
+        "Powles T, et al. N Engl J Med. 2024;391(19):1773-1786 (including Supplementary Appendix and Protocol).",
+        "Lee Y et al. J Cancer Res Clin Oncol. 2021;147(11):3421-3429.",
+        "Pfister C, Gravis G, Fléchon A, et al. J Clin Oncol. 2022;40(18):2013-2022.",
+        "Pfister C, Gravis G, Fléchon A, et al. Lancet Oncol. 2024;25(2):255-264.",
+        "NICE (2026) Durvalumab with gemcitabine and cisplatin for neoadjuvant treatment then alone for adjuvant treatment of muscle-invasive bladder cancer. Available at: https://www.nice.org.uk/guidance/ta1138 (Accessed: August 2026).",
+        "Versluis JM, Long GV, Blank CU. Nat Med. 2020;26(4):475-484.",
+        "Lao CD et al. Am Soc Clin Oncol Educ Book. 2022;42:738-744.",
+        "Janjigian YY, Wolchok JD, Ariyan CE. Cancer Cell. 2021;39(6):738-742.",
+        "Aaes TL, Vandenabeele P. Cell Death Differ. 2021;28(3):843-860."
+      ],
+      "ctas": [
+        {
+          "text": "https://www.nice.org.uk/guidance/ta1138",
+          "href": "https://www.nice.org.uk/guidance/ta1138",
+          "absHref": "https://www.nice.org.uk/guidance/ta1138",
+          "classes": ""
+        }
+      ],
+      "images": [],
+      "formControls": [],
+      "leftovers": [],
+      "ordered": [
+        {
+          "kind": "heading",
+          "text": "Abbreviations and References",
+          "display": "block",
+          "level": "h4",
+          "sep": ""
+        },
+        {
+          "kind": "paragraph",
+          "text": "MIBC, muscle-invasive bladder cancer; IO, immuno-oncology; gem-cis, gemcitabine-cisplatin; PD-L1, programmed death-ligand 1; RC, radical cystectomy; UC, urothelial carcinoma; ddMVAC, dose-dense methotrexate, vinblastine, doxorubicin and cisplatin; HR, hazard ratio; CI, confidence interval.",
+          "display": "block",
+          "sep": " "
+        },
+        {
+          "kind": "listItem",
+          "text": "IMFINZI, Summary of Product Characteristics.",
+          "display": "list-item",
+          "list": 0,
+          "listTop": 2861,
+          "listBottom": 3097,
+          "sep": " "
+        },
+        {
+          "kind": "listItem",
+          "text": "Powles T, et al. N Engl J Med. 2024;391(19):1773-1786 (including Supplementary Appendix and Protocol).",
+          "display": "list-item",
+          "list": 0,
+          "listTop": 2861,
+          "listBottom": 3097,
+          "sep": " "
+        },
+        {
+          "kind": "listItem",
+          "text": "Lee Y et al. J Cancer Res Clin Oncol. 2021;147(11):3421-3429.",
+          "display": "list-item",
+          "list": 0,
+          "listTop": 2861,
+          "listBottom": 3097,
+          "sep": " "
+        },
+        {
+          "kind": "listItem",
+          "text": "Pfister C, Gravis G, Fléchon A, et al. J Clin Oncol. 2022;40(18):2013-2022.",
+          "display": "list-item",
+          "list": 0,
+          "listTop": 2861,
+          "listBottom": 3097,
+          "sep": " "
+        },
+        {
+          "kind": "listItem",
+          "text": "Pfister C, Gravis G, Fléchon A, et al. Lancet Oncol. 2024;25(2):255-264.",
+          "display": "list-item",
+          "list": 0,
+          "listTop": 2861,
+          "listBottom": 3097,
+          "sep": " "
+        },
+        {
+          "kind": "listItem",
+          "text": "NICE (2026) Durvalumab with gemcitabine and cisplatin for neoadjuvant treatment then alone for adjuvant treatment of muscle-invasive bladder cancer. Available at: https://www.nice.org.uk/guidance/ta1138 (Accessed: August 2026).",
+          "display": "list-item",
+          "list": 0,
+          "listTop": 2861,
+          "listBottom": 3097,
+          "children": [
+            {
+              "kind": "text",
+              "text": "NICE (2026) Durvalumab with gemcitabine and cisplatin for neoadjuvant treatment then alone for adjuvant treatment of muscle-invasive bladder cancer. Available at:",
+              "parentTag": "li",
+              "parentClass": "",
+              "sep": ""
+            },
+            {
+              "kind": "cta",
+              "text": "https://www.nice.org.uk/guidance/ta1138",
+              "display": "inline",
+              "href": "https://www.nice.org.uk/guidance/ta1138",
+              "absHref": "https://www.nice.org.uk/guidance/ta1138",
+              "classes": "",
+              "sep": " "
+            },
+            {
+              "kind": "text",
+              "text": "(Accessed: August 2026).",
+              "parentTag": "li",
+              "parentClass": "",
+              "sep": " "
+            }
+          ],
+          "sep": " "
+        },
+        {
+          "kind": "listItem",
+          "text": "Versluis JM, Long GV, Blank CU. Nat Med. 2020;26(4):475-484.",
+          "display": "list-item",
+          "list": 0,
+          "listTop": 2861,
+          "listBottom": 3097,
+          "sep": " "
+        },
+        {
+          "kind": "listItem",
+          "text": "Lao CD et al. Am Soc Clin Oncol Educ Book. 2022;42:738-744.",
+          "display": "list-item",
+          "list": 0,
+          "listTop": 2861,
+          "listBottom": 3097,
+          "sep": " "
+        },
+        {
+          "kind": "listItem",
+          "text": "Janjigian YY, Wolchok JD, Ariyan CE. Cancer Cell. 2021;39(6):738-742.",
+          "display": "list-item",
+          "list": 0,
+          "listTop": 2861,
+          "listBottom": 3097,
+          "sep": " "
+        },
+        {
+          "kind": "listItem",
+          "text": "Aaes TL, Vandenabeele P. Cell Death Differ. 2021;28(3):843-860.",
+          "display": "list-item",
+          "list": 0,
+          "listTop": 2861,
+          "listBottom": 3097,
+          "sep": " "
+        },
+        {
+          "kind": "paragraph",
+          "text": "GB-77875 | August 2026",
+          "display": "block",
+          "sep": " "
+        }
+      ],
+      "orderedVerified": true,
+      "measure": 1180,
+      "behaviour": {
+        "accordion": {
+          "items": [
+            {
+              "head": [
+                0,
+                1
+              ],
+              "panel": [
+                1,
+                12
+              ]
+            }
+          ],
+          "one": true
+        }
+      }
+    },
+    {
+      "slot": "s12",
+      "rootTag": "div",
+      "rootClass": "cmp-container",
+      "visibleText": "Adverse events should be reported. Reporting forms and information can be found at www.mhra.gov.uk/yellowcard or search for MHRA Yellow Card in the Google Play or Apple App Store. Adverse events should also be reported to AstraZeneca by visiting https://contactazmedical.astrazeneca.com/ or by calling ‌‌‌0‌‌‌8‌‌‌‌‌0‌‌‌‌0‌‌‌ ‌‌7‌‌‌‌‌‌8‌‌‌3‌‌‌ ‌‌0‌‌‌‌‌0‌‌‌‌3‌‌‌‌3‌‌‌.",
+      "headings": [],
+      "paragraphs": [
+        "Adverse events should be reported. Reporting forms and information can be found at www.mhra.gov.uk/yellowcard or search for MHRA Yellow Card in the Google Play or Apple App Store. Adverse events should also be reported to AstraZeneca by visiting https://contactazmedical.astrazeneca.com/ or by calling ‌‌‌0‌‌‌8‌‌‌‌‌0‌‌‌‌0‌‌‌ ‌‌7‌‌‌‌‌‌8‌‌‌3‌‌‌ ‌‌0‌‌‌‌‌0‌‌‌‌3‌‌‌‌3‌‌‌."
+      ],
+      "listItems": [],
+      "ctas": [
+        {
+          "text": "www.mhra.gov.uk/yellowcard",
+          "href": "https://yellowcard.mhra.gov.uk/",
+          "absHref": "https://yellowcard.mhra.gov.uk/",
+          "classes": ""
+        },
+        {
+          "text": "https://contactazmedical.astrazeneca.com/",
+          "href": "https://contactazmedical.astrazeneca.com/",
+          "absHref": "https://contactazmedical.astrazeneca.com/",
+          "classes": ""
+        }
+      ],
+      "images": [],
+      "formControls": [],
+      "leftovers": [],
+      "ordered": [
+        {
+          "kind": "paragraph",
+          "text": "Adverse events should be reported. Reporting forms and information can be found at www.mhra.gov.uk/yellowcard or search for MHRA Yellow Card in the Google Play or Apple App Store. Adverse events should also be reported to AstraZeneca by visiting https://contactazmedical.astrazeneca.com/ or by calling ‌‌‌0‌‌‌8‌‌‌‌‌0‌‌‌‌0‌‌‌ ‌‌7‌‌‌‌‌‌8‌‌‌3‌‌‌ ‌‌0‌‌‌‌‌0‌‌‌‌3‌‌‌‌3‌‌‌.",
+          "display": "block",
+          "children": [
+            {
+              "kind": "text",
+              "text": "Adverse events should be reported. Reporting forms and information can be found at",
+              "parentTag": "p",
+              "parentClass": "",
+              "sep": ""
+            },
+            {
+              "kind": "cta",
+              "text": "www.mhra.gov.uk/yellowcard",
+              "display": "inline",
+              "href": "https://yellowcard.mhra.gov.uk/",
+              "absHref": "https://yellowcard.mhra.gov.uk/",
+              "classes": "",
+              "sep": " "
+            },
+            {
+              "kind": "text",
+              "text": "or search for MHRA Yellow Card in the Google Play or Apple App Store. Adverse events should also be reported to AstraZeneca by visiting",
+              "parentTag": "p",
+              "parentClass": "",
+              "sep": " "
+            },
+            {
+              "kind": "cta",
+              "text": "https://contactazmedical.astrazeneca.com/",
+              "display": "inline",
+              "href": "https://contactazmedical.astrazeneca.com/",
+              "absHref": "https://contactazmedical.astrazeneca.com/",
+              "classes": "",
+              "sep": " "
+            },
+            {
+              "kind": "text",
+              "text": "or by calling ‌‌",
+              "parentTag": "p",
+              "parentClass": "",
+              "sep": " "
+            },
+            {
+              "kind": "text",
+              "text": "‌0‌‌‌8‌‌‌‌‌0‌‌‌‌0‌‌‌ ‌‌7‌‌‌‌‌‌8‌‌‌3‌‌‌ ‌‌0‌‌‌‌‌0‌‌‌‌3‌‌‌‌3‌‌‌",
+              "parentTag": "span",
+              "parentClass": "nowrap",
+              "sep": ""
+            },
+            {
+              "kind": "text",
+              "text": ".",
+              "parentTag": "span",
+              "parentClass": "",
+              "sep": ""
+            }
+          ],
+          "sep": "",
+          "anchor": "adverse-event"
+        }
+      ],
+      "orderedVerified": true,
+      "align": "center",
+      "measure": 888
+    }
+  ],
+  "embeds": [],
+  "altFlags": []
+}

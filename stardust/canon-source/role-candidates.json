@@ -1,0 +1,1018 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:reskin/figma-donor.mjs",
+    "writtenAt": "2026-12-10T07:55:05Z",
+    "readArtifacts": [
+      "stardust/.work/reskin/figma/zxQQTIE6G89gdm9c2gFgCd/2430910641206695077/nodes.json"
+    ],
+    "synthesizedInputs": [],
+    "note": "candidates only: the agent authors reskin/curation-rules.json roles from these"
+  },
+  "palette.pageBg": [
+    {
+      "from": "colors/rgb-255-255-255",
+      "count": 51,
+      "evidence": [
+        "232:1172",
+        "232:1735",
+        "30:422",
+        "208:75",
+        "210:303"
+      ]
+    },
+    {
+      "from": "colors/rgb-213-213-213",
+      "count": 6,
+      "evidence": [
+        "1794:17832",
+        "1372:23389",
+        "1372:27148",
+        "1421:4053",
+        "1421:11398"
+      ]
+    },
+    {
+      "from": "colors/rgb-249-251-250",
+      "count": 2,
+      "evidence": [
+        "624:9372",
+        "339:1879"
+      ]
+    },
+    {
+      "from": "colors/rgb-242-242-242",
+      "count": 2,
+      "evidence": [
+        "155:9122",
+        "155:11195"
+      ]
+    },
+    {
+      "from": "colors/rgb-235-239-238",
+      "count": 1,
+      "evidence": [
+        "1601:27533"
+      ]
+    }
+  ],
+  "palette.bodyFg": [
+    {
+      "from": "colors/rgb-79-85-85",
+      "count": 995,
+      "chars": 34580,
+      "evidence": [
+        "I208:76;439:4300",
+        "I210:304;439:4300",
+        "210:349",
+        "I1825:20797;439:4300",
+        "1825:20835"
+      ]
+    },
+    {
+      "from": "colors/rgb-98-106-106",
+      "count": 110,
+      "chars": 6159,
+      "evidence": [
+        "I208:76;439:4301",
+        "I210:304;439:4301",
+        "210:347",
+        "210:353",
+        "210:359"
+      ]
+    },
+    {
+      "from": "colors/rgb-131-0-81",
+      "count": 137,
+      "chars": 2331,
+      "evidence": [
+        "I354:2967;155:8920;155:8888;155:8660;155:8307",
+        "I721:86259;721:86180;721:86091",
+        "I767:19093;721:86180;721:86091",
+        "I721:86281;721:86180;721:86091",
+        "I767:19095;721:86180;721:86091"
+      ]
+    },
+    {
+      "from": "colors/rgb-255-255-255",
+      "count": 149,
+      "chars": 2315,
+      "evidence": [
+        "I438:4290;1:220",
+        "I438:4298;1:220",
+        "I438:4392;1:216",
+        "I438:4416;1:220",
+        "I438:4439;1:216"
+      ]
+    },
+    {
+      "from": "colors/rgb-0-0-0",
+      "count": 56,
+      "chars": 1510,
+      "evidence": [
+        "2296:27841",
+        "2296:27844",
+        "2296:27846",
+        "2296:27851",
+        "2296:27853"
+      ]
+    }
+  ],
+  "palette.headingFg": [
+    {
+      "from": "colors/rgb-131-0-81",
+      "count": 96,
+      "evidence": [
+        "118:549",
+        "1097:12532",
+        "118:689",
+        "118:570",
+        "1097:12537"
+      ]
+    },
+    {
+      "from": "colors/rgb-60-66-66",
+      "count": 62,
+      "evidence": [
+        "I232:1173;11974:36427",
+        "I232:1736;11974:36427",
+        "I30:423;11974:36427",
+        "30:425",
+        "30:546"
+      ]
+    },
+    {
+      "from": "colors/rgb-208-0-111",
+      "count": 62,
+      "evidence": [
+        "367:4359",
+        "I367:4047;367:4359",
+        "I367:4064;367:4359",
+        "I367:4081;367:4359",
+        "I768:13643;367:4047;367:4359"
+      ]
+    },
+    {
+      "from": "colors/rgb-79-85-85",
+      "count": 50,
+      "evidence": [
+        "438:4282",
+        "438:4306",
+        "438:4342",
+        "438:4434",
+        "434:1199"
+      ]
+    },
+    {
+      "from": "colors/rgb-255-255-255",
+      "count": 26,
+      "evidence": [
+        "239:2231",
+        "124:2131",
+        "215:1143",
+        "239:2044",
+        "239:1912"
+      ]
+    }
+  ],
+  "type.family": [
+    {
+      "from": "typography/text-base-font-normal",
+      "count": 2913,
+      "chars": 103477,
+      "evidence": [
+        "I232:1173;11974:36428",
+        "I232:1173;11974:36429",
+        "I232:1173;11974:36467",
+        "I232:1173;11974:36684",
+        "232:1471"
+      ]
+    },
+    {
+      "from": "typography/text-base-font-normal-title",
+      "count": 1387,
+      "chars": 23392,
+      "evidence": [
+        "I232:1173;11974:36427",
+        "I232:1736;11974:36427",
+        "I30:423;11974:36427",
+        "30:425",
+        "30:546"
+      ]
+    }
+  ],
+  "type.body.fontSize": [
+    {
+      "from": "typography/text-base-font-normal",
+      "count": 475,
+      "chars": 32163,
+      "evidence": [
+        "I208:76;439:4295",
+        "I208:76;439:4301",
+        "I210:304;439:4295",
+        "I210:304;439:4301",
+        "210:347"
+      ]
+    },
+    {
+      "from": "typography/text-sm-font-normal",
+      "count": 790,
+      "chars": 30727,
+      "evidence": [
+        "I208:76;439:4303",
+        "I210:304;439:4303",
+        "1596:27532",
+        "I1825:20797;439:4303",
+        "1825:20715"
+      ]
+    },
+    {
+      "from": "typography/text-lg-font-normal",
+      "count": 86,
+      "chars": 9592,
+      "evidence": [
+        "210:355",
+        "124:2243",
+        "I367:4047;124:2243",
+        "I367:4064;124:2243",
+        "I367:4081;124:2243"
+      ]
+    },
+    {
+      "from": "typography/text-base-font-normal-title",
+      "count": 524,
+      "chars": 8897,
+      "evidence": [
+        "I767:13110;721:86691;721:86180;721:86089",
+        "I767:13111;721:86691;721:86180;721:86089",
+        "I767:13112;721:86691;721:86180;721:86089",
+        "I767:13113;721:86691;721:86180;721:86089",
+        "I767:13114;721:86691;721:86180;721:86089"
+      ]
+    },
+    {
+      "from": "typography/text-xs-font-normal",
+      "count": 180,
+      "chars": 7509,
+      "evidence": [
+        "210:361",
+        "I768:13691;367:4047;124:2246;1:278",
+        "471:12353",
+        "471:12368",
+        "471:12383"
+      ]
+    }
+  ],
+  "type.display.fontWeight": [
+    {
+      "from": "typography/headings-h1",
+      "count": 16,
+      "evidence": [
+        "208:83",
+        "1267:28191",
+        "1267:28304",
+        "239:2231",
+        "215:1143"
+      ]
+    },
+    {
+      "from": "typography/text-5xl-font-bold-title",
+      "count": 45,
+      "evidence": [
+        "I208:76;439:4296",
+        "208:89",
+        "1267:28197",
+        "1267:28310",
+        "I210:304;439:4296"
+      ]
+    },
+    {
+      "from": "typography/lexia-48-700",
+      "count": 8,
+      "evidence": [
+        "471:12334",
+        "537:5162",
+        "471:10355",
+        "471:9767",
+        "767:17932"
+      ]
+    },
+    {
+      "from": "typography/text-5xl-font-bold-title-2",
+      "count": 2,
+      "evidence": [
+        "I1562:25846;439:4296",
+        "I1562:26148;439:4296"
+      ]
+    },
+    {
+      "from": "typography/headings-h2",
+      "count": 3,
+      "evidence": [
+        "I232:1173;11974:36427",
+        "I232:1736;11974:36427",
+        "I30:423;11974:36427"
+      ]
+    }
+  ],
+  "buttons.primary.background": [
+    {
+      "from": "components/button-medium-primary-with-text-default",
+      "count": 103,
+      "evidence": [
+        "438:4392",
+        "438:4439",
+        "1:214",
+        "I502:3744;340:1059",
+        "I502:3747;340:1069"
+      ]
+    },
+    {
+      "from": "components/button-large-primary-with-text-default",
+      "count": 32,
+      "evidence": [
+        "438:4290",
+        "438:4298",
+        "438:4416",
+        "1:218",
+        "340:1059"
+      ]
+    },
+    {
+      "from": "components/button-small-primary-with-text-default",
+      "count": 5,
+      "evidence": [
+        "438:4368",
+        "1:222",
+        "I768:13691;367:4047;124:2245",
+        "1601:28105",
+        "1601:28089"
+      ]
+    },
+    {
+      "from": "components/button-small-primary-icon-only-default",
+      "count": 2,
+      "evidence": [
+        "438:4380",
+        "1:230"
+      ]
+    },
+    {
+      "from": "components/button-medium-primary-icon-only-default",
+      "count": 2,
+      "evidence": [
+        "438:4404",
+        "1:226"
+      ]
+    }
+  ],
+  "buttons.primary.color": [
+    {
+      "from": "components/button-medium-primary-with-text-default",
+      "count": 103,
+      "evidence": [
+        "438:4392",
+        "438:4439",
+        "1:214",
+        "I502:3744;340:1059",
+        "I502:3747;340:1069"
+      ]
+    },
+    {
+      "from": "components/button-large-primary-with-text-default",
+      "count": 32,
+      "evidence": [
+        "438:4290",
+        "438:4298",
+        "438:4416",
+        "1:218",
+        "340:1059"
+      ]
+    },
+    {
+      "from": "components/button-small-primary-with-text-default",
+      "count": 5,
+      "evidence": [
+        "438:4368",
+        "1:222",
+        "I768:13691;367:4047;124:2245",
+        "1601:28105",
+        "1601:28089"
+      ]
+    },
+    {
+      "from": "components/button-small-primary-icon-only-default",
+      "count": 2,
+      "evidence": [
+        "438:4380",
+        "1:230"
+      ]
+    },
+    {
+      "from": "components/button-medium-primary-icon-only-default",
+      "count": 2,
+      "evidence": [
+        "438:4404",
+        "1:226"
+      ]
+    }
+  ],
+  "buttons.primary.borderRadius": [
+    {
+      "from": "components/button-medium-primary-with-text-default",
+      "count": 103,
+      "evidence": [
+        "438:4392",
+        "438:4439",
+        "1:214",
+        "I502:3744;340:1059",
+        "I502:3747;340:1069"
+      ]
+    },
+    {
+      "from": "components/button-large-primary-with-text-default",
+      "count": 32,
+      "evidence": [
+        "438:4290",
+        "438:4298",
+        "438:4416",
+        "1:218",
+        "340:1059"
+      ]
+    },
+    {
+      "from": "components/button-small-primary-with-text-default",
+      "count": 5,
+      "evidence": [
+        "438:4368",
+        "1:222",
+        "I768:13691;367:4047;124:2245",
+        "1601:28105",
+        "1601:28089"
+      ]
+    },
+    {
+      "from": "components/button-small-primary-icon-only-default",
+      "count": 2,
+      "evidence": [
+        "438:4380",
+        "1:230"
+      ]
+    },
+    {
+      "from": "components/button-medium-primary-icon-only-default",
+      "count": 2,
+      "evidence": [
+        "438:4404",
+        "1:226"
+      ]
+    }
+  ],
+  "buttons.primary.padding": [
+    {
+      "from": "components/button-medium-primary-with-text-default",
+      "count": 103,
+      "evidence": [
+        "438:4392",
+        "438:4439",
+        "1:214",
+        "I502:3744;340:1059",
+        "I502:3747;340:1069"
+      ]
+    },
+    {
+      "from": "components/button-large-primary-with-text-default",
+      "count": 32,
+      "evidence": [
+        "438:4290",
+        "438:4298",
+        "438:4416",
+        "1:218",
+        "340:1059"
+      ]
+    },
+    {
+      "from": "components/button-small-primary-with-text-default",
+      "count": 5,
+      "evidence": [
+        "438:4368",
+        "1:222",
+        "I768:13691;367:4047;124:2245",
+        "1601:28105",
+        "1601:28089"
+      ]
+    },
+    {
+      "from": "components/button-small-primary-icon-only-default",
+      "count": 2,
+      "evidence": [
+        "438:4380",
+        "1:230"
+      ]
+    },
+    {
+      "from": "components/button-medium-primary-icon-only-default",
+      "count": 2,
+      "evidence": [
+        "438:4404",
+        "1:226"
+      ]
+    }
+  ],
+  "buttons.primary.fontSize": [
+    {
+      "from": "components/button-medium-primary-with-text-default",
+      "count": 103,
+      "evidence": [
+        "438:4392",
+        "438:4439",
+        "1:214",
+        "I502:3744;340:1059",
+        "I502:3747;340:1069"
+      ]
+    },
+    {
+      "from": "components/button-large-primary-with-text-default",
+      "count": 32,
+      "evidence": [
+        "438:4290",
+        "438:4298",
+        "438:4416",
+        "1:218",
+        "340:1059"
+      ]
+    },
+    {
+      "from": "components/button-small-primary-with-text-default",
+      "count": 5,
+      "evidence": [
+        "438:4368",
+        "1:222",
+        "I768:13691;367:4047;124:2245",
+        "1601:28105",
+        "1601:28089"
+      ]
+    },
+    {
+      "from": "components/button-small-primary-icon-only-default",
+      "count": 2,
+      "evidence": [
+        "438:4380",
+        "1:230"
+      ]
+    },
+    {
+      "from": "components/button-medium-primary-icon-only-default",
+      "count": 2,
+      "evidence": [
+        "438:4404",
+        "1:226"
+      ]
+    }
+  ],
+  "layout.containerMaxWidth": [
+    {
+      "from": "spacing/max-width-1180",
+      "count": 124,
+      "evidence": [
+        "118:548",
+        "1097:12531",
+        "118:688",
+        "118:569",
+        "567:1613"
+      ]
+    },
+    {
+      "from": "spacing/width-1440",
+      "count": 51,
+      "evidence": [
+        "118:568",
+        "118:573",
+        "1233:4401",
+        "1233:4966",
+        "1794:17835"
+      ]
+    },
+    {
+      "from": "spacing/width-1184",
+      "count": 50,
+      "evidence": [
+        "354:2384",
+        "339:2018",
+        "339:2019",
+        "315:2759",
+        "315:2763"
+      ]
+    },
+    {
+      "from": "spacing/width-1180",
+      "count": 45,
+      "evidence": [
+        "239:2230",
+        "215:1142",
+        "239:1911",
+        "239:1923",
+        "1554:16589"
+      ]
+    },
+    {
+      "from": "spacing/width-1328",
+      "count": 3,
+      "evidence": [
+        "I210:304;439:4293",
+        "I307:3062;439:4293",
+        "I528:6311;439:4293"
+      ]
+    }
+  ],
+  "layout.sectionPaddingY": [
+    {
+      "from": "spacing/pad-32",
+      "count": 30,
+      "evidence": [
+        "208:76",
+        "210:304",
+        "1825:20797",
+        "2296:27662",
+        "2296:27901"
+      ]
+    },
+    {
+      "from": "spacing/pad-24",
+      "count": 15,
+      "evidence": [
+        "438:4281",
+        "124:2239",
+        "768:13639",
+        "I1601:27533;367:4047",
+        "471:12329"
+      ]
+    },
+    {
+      "from": "spacing/pad-16",
+      "count": 9,
+      "evidence": [
+        "752:11063",
+        "752:9416",
+        "155:13127",
+        "155:13129",
+        "155:13130"
+      ]
+    },
+    {
+      "from": "spacing/pad-40",
+      "count": 7,
+      "evidence": [
+        "232:1173",
+        "232:1736",
+        "30:423",
+        "502:3738",
+        "339:2056"
+      ]
+    },
+    {
+      "from": "spacing/pad-8",
+      "count": 5,
+      "evidence": [
+        "315:2757",
+        "315:2758",
+        "315:3172",
+        "315:3175",
+        "315:3178"
+      ]
+    }
+  ],
+  "cards.primary.background": [
+    {
+      "from": "components/card-desktop",
+      "count": 75,
+      "evidence": [
+        "124:2287",
+        "768:13640",
+        "768:13641",
+        "768:13642",
+        "768:13643"
+      ]
+    },
+    {
+      "from": "components/teaser-card-content",
+      "count": 74,
+      "evidence": [
+        "124:2239",
+        "367:4047",
+        "367:4064",
+        "367:4081",
+        "I768:13640;367:4047"
+      ]
+    },
+    {
+      "from": "components/cards-container-false",
+      "count": 13,
+      "evidence": [
+        "768:14134",
+        "1233:4401",
+        "1233:4517",
+        "1233:4966",
+        "1233:4970"
+      ]
+    },
+    {
+      "from": "components/cards-container-true",
+      "count": 11,
+      "evidence": [
+        "772:14573",
+        "1233:4881",
+        "1233:4974",
+        "1794:18363",
+        "1372:26747"
+      ]
+    },
+    {
+      "from": "components/teaser-card-tag-event",
+      "count": 3,
+      "evidence": [
+        "124:2241",
+        "124:2265",
+        "I768:13684;367:4047;124:2241"
+      ]
+    }
+  ],
+  "cards.primary.borderRadius": [
+    {
+      "from": "components/card-desktop",
+      "count": 75,
+      "evidence": [
+        "124:2287",
+        "768:13640",
+        "768:13641",
+        "768:13642",
+        "768:13643"
+      ]
+    },
+    {
+      "from": "components/teaser-card-content",
+      "count": 74,
+      "evidence": [
+        "124:2239",
+        "367:4047",
+        "367:4064",
+        "367:4081",
+        "I768:13640;367:4047"
+      ]
+    },
+    {
+      "from": "components/cards-container-false",
+      "count": 13,
+      "evidence": [
+        "768:14134",
+        "1233:4401",
+        "1233:4517",
+        "1233:4966",
+        "1233:4970"
+      ]
+    },
+    {
+      "from": "components/cards-container-true",
+      "count": 11,
+      "evidence": [
+        "772:14573",
+        "1233:4881",
+        "1233:4974",
+        "1794:18363",
+        "1372:26747"
+      ]
+    },
+    {
+      "from": "components/teaser-card-tag-event",
+      "count": 3,
+      "evidence": [
+        "124:2241",
+        "124:2265",
+        "I768:13684;367:4047;124:2241"
+      ]
+    }
+  ],
+  "cards.primary.padding": [
+    {
+      "from": "components/card-desktop",
+      "count": 75,
+      "evidence": [
+        "124:2287",
+        "768:13640",
+        "768:13641",
+        "768:13642",
+        "768:13643"
+      ]
+    },
+    {
+      "from": "components/teaser-card-content",
+      "count": 74,
+      "evidence": [
+        "124:2239",
+        "367:4047",
+        "367:4064",
+        "367:4081",
+        "I768:13640;367:4047"
+      ]
+    },
+    {
+      "from": "components/cards-container-false",
+      "count": 13,
+      "evidence": [
+        "768:14134",
+        "1233:4401",
+        "1233:4517",
+        "1233:4966",
+        "1233:4970"
+      ]
+    },
+    {
+      "from": "components/cards-container-true",
+      "count": 11,
+      "evidence": [
+        "772:14573",
+        "1233:4881",
+        "1233:4974",
+        "1794:18363",
+        "1372:26747"
+      ]
+    },
+    {
+      "from": "components/teaser-card-tag-event",
+      "count": 3,
+      "evidence": [
+        "124:2241",
+        "124:2265",
+        "I768:13684;367:4047;124:2241"
+      ]
+    }
+  ],
+  "cards.primary.titleColor": [
+    {
+      "from": "components/card-desktop",
+      "count": 75,
+      "evidence": [
+        "124:2287",
+        "768:13640",
+        "768:13641",
+        "768:13642",
+        "768:13643"
+      ]
+    },
+    {
+      "from": "components/teaser-card-content",
+      "count": 74,
+      "evidence": [
+        "124:2239",
+        "367:4047",
+        "367:4064",
+        "367:4081",
+        "I768:13640;367:4047"
+      ]
+    },
+    {
+      "from": "components/cards-container-false",
+      "count": 13,
+      "evidence": [
+        "768:14134",
+        "1233:4401",
+        "1233:4517",
+        "1233:4966",
+        "1233:4970"
+      ]
+    },
+    {
+      "from": "components/cards-container-true",
+      "count": 11,
+      "evidence": [
+        "772:14573",
+        "1233:4881",
+        "1233:4974",
+        "1794:18363",
+        "1372:26747"
+      ]
+    },
+    {
+      "from": "components/teaser-card-tag-event",
+      "count": 3,
+      "evidence": [
+        "124:2241",
+        "124:2265",
+        "I768:13684;367:4047;124:2241"
+      ]
+    }
+  ],
+  "buttons.primary.height": [
+    {
+      "from": "components/button-medium-primary-with-text-default",
+      "count": 103,
+      "evidence": [
+        "438:4392",
+        "438:4439",
+        "1:214",
+        "I502:3744;340:1059",
+        "I502:3747;340:1069"
+      ]
+    },
+    {
+      "from": "components/button-large-primary-with-text-default",
+      "count": 32,
+      "evidence": [
+        "438:4290",
+        "438:4298",
+        "438:4416",
+        "1:218",
+        "340:1059"
+      ]
+    },
+    {
+      "from": "components/button-small-primary-with-text-default",
+      "count": 5,
+      "evidence": [
+        "438:4368",
+        "1:222",
+        "I768:13691;367:4047;124:2245",
+        "1601:28105",
+        "1601:28089"
+      ]
+    },
+    {
+      "from": "components/button-small-primary-icon-only-default",
+      "count": 2,
+      "evidence": [
+        "438:4380",
+        "1:230"
+      ]
+    },
+    {
+      "from": "components/button-medium-primary-icon-only-default",
+      "count": 2,
+      "evidence": [
+        "438:4404",
+        "1:226"
+      ]
+    }
+  ],
+  "layout.mobile.sectionPaddingY": [
+    {
+      "from": "spacing/pad-2",
+      "count": 2,
+      "evidence": [
+        "537:2279",
+        "576:1168"
+      ]
+    },
+    {
+      "from": "spacing/pad-16",
+      "count": 2,
+      "evidence": [
+        "752:11063",
+        "752:9416"
+      ]
+    },
+    {
+      "from": "spacing/pad-24",
+      "count": 1,
+      "evidence": [
+        "I1601:27533;367:4047"
+      ]
+    }
+  ],
+  "layout.mobile.gutter": [
+    {
+      "from": "spacing/pad-4",
+      "count": 33,
+      "evidence": [
+        "756:11128",
+        "756:11129",
+        "756:11130",
+        "796:2912",
+        "796:2953"
+      ]
+    },
+    {
+      "from": "spacing/pad-16",
+      "count": 7,
+      "evidence": [
+        "752:11063",
+        "752:9416",
+        "157:13381",
+        "155:12734",
+        "155:12860"
+      ]
+    },
+    {
+      "from": "spacing/pad-24",
+      "count": 1,
+      "evidence": [
+        "I1601:27533;367:4047"
+      ]
+    },
+    {
+      "from": "spacing/pad-2",
+      "count": 1,
+      "evidence": [
+        "537:2279"
+      ]
+    }
+  ]
+}

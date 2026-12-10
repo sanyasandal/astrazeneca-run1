@@ -1,0 +1,50 @@
+{
+  "pass": true,
+  "checks": {
+    "added": {
+      "pass": true,
+      "findings": []
+    },
+    "lang": {
+      "pass": true,
+      "findings": []
+    },
+    "tables": {
+      "pass": true,
+      "findings": []
+    },
+    "footnotes": {
+      "pass": true,
+      "findings": []
+    },
+    "split": {
+      "pass": true,
+      "findings": []
+    },
+    "beside": {
+      "pass": true,
+      "findings": []
+    },
+    "accordion": {
+      "pass": true,
+      "findings": []
+    },
+    "tabs": {
+      "pass": true,
+      "findings": []
+    },
+    "hyphens": {
+      "pass": true,
+      "findings": []
+    },
+    "empty-cells": {
+      "pass": true,
+      "findings": []
+    },
+    "clipped-media": {
+      "pass": true,
+      "findings": []
+    }
+  },
+  "advisories": []
+}

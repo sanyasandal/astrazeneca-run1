@@ -1,0 +1,455 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:reskin/capture-content.mjs",
+    "capturedAt": "2026-12-10T07:53:25.065Z",
+    "url": "https://www.myastrazeneca.co.uk/imfinzi/gastrointestinal-cancer/imfinzi-hcc-why-stride.html",
+    "viewport": "1440x900",
+    "scope": "#grey-bg-header!,#one-az-hcp-uk-global-nav!,#container-41c8bb43aa!",
+    "normalize": {
+      "source": "/Users/ssandal/repos/dummy_repos/astrazeneca-run1/stardust/reskin/normalize/_chrome.mjs",
+      "ledger": [
+        {
+          "id": "N-D1",
+          "what": "remove cookie/consent chrome (OneTrust, Cookiebot, Usercentrics, generic cookie-banner ids/classes, any cookie/consent/gdpr-named element inside a fixed/sticky/high-z overlay)",
+          "why": "overlay chrome injected by a CMP, not page content; re-added at deploy time"
+        },
+        {
+          "id": "N-D2",
+          "what": "de-carousel slick/swiper/splide/glide: remove clone slides, force real slides visible+static, drop dots/arrows",
+          "why": "hidden slides are absent from innerText and clones duplicate it — rotating carousels break byte determinism; the reskin renders all slides statically in DOM order"
+        },
+        {
+          "id": "N2",
+          "what": "remove the CookieReports consent panel (#CookieReportsPanel)",
+          "why": "CMP chrome; N-D1 matches it only by pattern, the exact id keeps it deterministic"
+        },
+        {
+          "id": "N3",
+          "what": "remove the popup survey modal (#popup-survey and its .modal wrapper)",
+          "why": "timed marketing survey overlay (\"Enhance your knowledge, stay informed\"), not page content"
+        }
+      ]
+    },
+    "nav": {
+      "live": true,
+      "waitUntil": "domcontentloaded",
+      "headed": false
+    }
+  },
+  "metadata": {
+    "title": "IMFINZI (durvalumab) HCC | Gastrointestinal Cancer | AstraZeneca UK",
+    "description": "For UK HCPs Only. Learn about 5 key reasons to prescribe the STRIDE regimen in the treatment of advanced or unresectable hepatocellular carcinoma (uHCC)",
+    "canonical": "https://www.myastrazeneca.co.uk/imfinzi/gastrointestinal-cancer/imfinzi-hcc-why-stride.html",
+    "ogTags": {
+      "og:url": "https://www.myastrazeneca.co.uk/imfinzi/gastrointestinal-cancer/imfinzi-hcc-why-stride.html",
+      "og:image": "https://www.myastrazeneca.co.uk/"
+    },
+    "twitterTags": {},
+    "jsonLd": [],
+    "lang": "en",
+    "favicon": "https://www.myastrazeneca.co.uk/content/dam/intelligentcontent/portals/hcp/gb/en/images/home-page/icon-favicon.ico"
+  },
+  "scope": [
+    {
+      "sel": "#grey-bg-header",
+      "whole": true
+    },
+    {
+      "sel": "#one-az-hcp-uk-global-nav",
+      "whole": true
+    },
+    {
+      "sel": "#container-41c8bb43aa",
+      "whole": true
+    }
+  ],
+  "visibleTextNormalized": "This website is intended for UK Healthcare professionals only. Other UK residents please visit astrazeneca.co.uk Our Medicines Therapy Areas About us Contact us This website was created for UK HCPs and has been designed to provide information to educate, empower and enable them in the great work they are doing for patients across a range of therapy areas. This website is intended for doctors, nurses, and pharmacists in the UK. Other UK residents please visit astrazeneca.co.uk. Terms of use Privacy Policy Cookie Policy Contact Us ©2026 AstraZeneca. GB-77232 | June 2026",
+  "coverage": {
+    "bodyTextLen": 5541,
+    "scopeTextLen": 574,
+    "ratio": 0.104,
+    "h1Text": "Find your STRIDE",
+    "h1InScope": false
+  },
+  "sections": [
+    {
+      "slot": "s01",
+      "rootTag": "div",
+      "rootClass": "cmp-container",
+      "visibleText": "This website is intended for UK Healthcare professionals only. Other UK residents please visit astrazeneca.co.uk",
+      "headings": [],
+      "paragraphs": [
+        "This website is intended for UK Healthcare professionals only. Other UK residents please visit astrazeneca.co.uk"
+      ],
+      "listItems": [],
+      "ctas": [
+        {
+          "text": "astrazeneca.co.uk",
+          "href": "https://www.astrazeneca.co.uk/",
+          "absHref": "https://www.astrazeneca.co.uk/",
+          "classes": ""
+        }
+      ],
+      "images": [],
+      "formControls": [],
+      "leftovers": [],
+      "ordered": [
+        {
+          "kind": "paragraph",
+          "text": "This website is intended for UK Healthcare professionals only. Other UK residents please visit astrazeneca.co.uk",
+          "display": "block",
+          "small": true,
+          "children": [
+            {
+              "kind": "text",
+              "text": "This website is intended for UK Healthcare professionals only. Other UK residents please visit",
+              "parentTag": "p",
+              "parentClass": "",
+              "sep": ""
+            },
+            {
+              "kind": "cta",
+              "text": "astrazeneca.co.uk",
+              "display": "inline",
+              "href": "https://www.astrazeneca.co.uk/",
+              "absHref": "https://www.astrazeneca.co.uk/",
+              "classes": "",
+              "sep": " "
+            }
+          ],
+          "sep": ""
+        }
+      ],
+      "orderedVerified": true,
+      "align": "center",
+      "measure": 636
+    },
+    {
+      "slot": "s02",
+      "rootTag": "div",
+      "rootClass": "cmp-container",
+      "visibleText": "Our Medicines Therapy Areas About us Contact us",
+      "headings": [],
+      "paragraphs": [],
+      "listItems": [
+        "Our Medicines",
+        "Therapy Areas",
+        "About us",
+        "Contact us"
+      ],
+      "ctas": [
+        {
+          "text": "Contact us",
+          "href": "/contact-us.html",
+          "absHref": "https://www.myastrazeneca.co.uk/contact-us.html",
+          "classes": ""
+        }
+      ],
+      "images": [
+        {
+          "currentSrc": "https://www.myastrazeneca.co.uk/content/experience-fragments/intelligentcontent/portals/hcp/gb/en/Header6/master/_jcr_content/root/image.coreimg.png/1764166806704/global-header-image.png",
+          "alt": "AstraZeneca-logo",
+          "w": 216,
+          "h": 52
+        }
+      ],
+      "formControls": [],
+      "leftovers": [],
+      "ordered": [
+        {
+          "kind": "cta",
+          "text": "",
+          "display": "inline",
+          "href": "https://www.myastrazeneca.co.uk",
+          "absHref": "https://www.myastrazeneca.co.uk/",
+          "classes": "cmp-image__link",
+          "children": [
+            {
+              "kind": "image",
+              "currentSrc": "https://www.myastrazeneca.co.uk/content/experience-fragments/intelligentcontent/portals/hcp/gb/en/Header6/master/_jcr_content/root/image.coreimg.png/1764166806704/global-header-image.png",
+              "alt": "AstraZeneca-logo",
+              "rw": 98,
+              "side": "left"
+            }
+          ],
+          "sep": ""
+        },
+        {
+          "kind": "listItem",
+          "text": "Our Medicines",
+          "display": "list-item",
+          "small": true,
+          "list": 0,
+          "listTop": 89,
+          "listBottom": 122,
+          "sep": ""
+        },
+        {
+          "kind": "listItem",
+          "text": "Therapy Areas",
+          "display": "list-item",
+          "small": true,
+          "list": 0,
+          "listTop": 89,
+          "listBottom": 122,
+          "sep": " "
+        },
+        {
+          "kind": "listItem",
+          "text": "About us",
+          "display": "list-item",
+          "small": true,
+          "list": 0,
+          "listTop": 89,
+          "listBottom": 122,
+          "sep": " "
+        },
+        {
+          "kind": "listItem",
+          "text": "Contact us",
+          "display": "list-item",
+          "small": true,
+          "list": 0,
+          "listTop": 89,
+          "listBottom": 122,
+          "children": [
+            {
+              "kind": "cta",
+              "text": "Contact us",
+              "display": "inline",
+              "href": "/contact-us.html",
+              "absHref": "https://www.myastrazeneca.co.uk/contact-us.html",
+              "classes": "",
+              "sep": ""
+            }
+          ],
+          "sep": " "
+        }
+      ],
+      "orderedVerified": true,
+      "tiles": [
+        {
+          "range": [
+            0,
+            1
+          ],
+          "row": 1,
+          "width": 0.08
+        },
+        {
+          "range": [
+            1,
+            5
+          ],
+          "row": 0,
+          "width": 0.92
+        }
+      ],
+      "measure": 870
+    },
+    {
+      "slot": "s03",
+      "rootTag": "div",
+      "rootClass": "cmp-container",
+      "visibleText": "This website was created for UK HCPs and has been designed to provide information to educate, empower and enable them in the great work they are doing for patients across a range of therapy areas. This website is intended for doctors, nurses, and pharmacists in the UK. Other UK residents please visit astrazeneca.co.uk. Terms of use Privacy Policy Cookie Policy Contact Us ©2026 AstraZeneca. GB-77232 | June 2026",
+      "headings": [],
+      "paragraphs": [
+        "This website was created for UK HCPs and has been designed to provide information to educate, empower and enable them in the great work they are doing for patients across a range of therapy areas. This website is intended for doctors, nurses, and pharmacists in the UK. Other UK residents please visit astrazeneca.co.uk.",
+        "Terms of use",
+        "Privacy Policy",
+        "Cookie Policy",
+        "Contact Us",
+        "©2026 AstraZeneca. GB-77232 | June 2026"
+      ],
+      "listItems": [],
+      "ctas": [
+        {
+          "text": "astrazeneca.co.uk",
+          "href": "https://www.astrazeneca.co.uk/",
+          "absHref": "https://www.astrazeneca.co.uk/",
+          "classes": ""
+        },
+        {
+          "text": "Terms of use",
+          "href": "https://www.astrazeneca.co.uk/legal-notice-and-terms-of-use",
+          "absHref": "https://www.astrazeneca.co.uk/legal-notice-and-terms-of-use",
+          "classes": ""
+        },
+        {
+          "text": "Privacy Policy",
+          "href": "https://www.azprivacy.astrazeneca.com/europe/unitedkingdom/en/privacy-notices.html",
+          "absHref": "https://www.azprivacy.astrazeneca.com/europe/unitedkingdom/en/privacy-notices.html",
+          "classes": ""
+        },
+        {
+          "text": "Cookie Policy",
+          "href": "https://policy.cookiereports.com/39b006cb-en-gb.html",
+          "absHref": "https://policy.cookiereports.com/39b006cb-en-gb.html",
+          "classes": "CookieReportsLink"
+        },
+        {
+          "text": "Contact Us",
+          "href": "/contact-us.html",
+          "absHref": "https://www.myastrazeneca.co.uk/contact-us.html",
+          "classes": ""
+        }
+      ],
+      "images": [
+        {
+          "currentSrc": "https://www.myastrazeneca.co.uk/content/experience-fragments/intelligentcontent/portals/hcp/gb/en/Imfinzi-GI-Footer/footer/master/_jcr_content/root/container_copy_copy_/image.coreimg.png/1729525261261/logo-az.png",
+          "alt": "Connessiallasalute.it",
+          "w": 216,
+          "h": 52
+        }
+      ],
+      "formControls": [],
+      "leftovers": [],
+      "ordered": [
+        {
+          "kind": "image",
+          "currentSrc": "https://www.myastrazeneca.co.uk/content/experience-fragments/intelligentcontent/portals/hcp/gb/en/Imfinzi-GI-Footer/footer/master/_jcr_content/root/container_copy_copy_/image.coreimg.png/1729525261261/logo-az.png",
+          "alt": "Connessiallasalute.it",
+          "rw": 165,
+          "sep": "",
+          "side": null
+        },
+        {
+          "kind": "paragraph",
+          "text": "This website was created for UK HCPs and has been designed to provide information to educate, empower and enable them in the great work they are doing for patients across a range of therapy areas. This website is intended for doctors, nurses, and pharmacists in the UK. Other UK residents please visit astrazeneca.co.uk.",
+          "display": "block",
+          "children": [
+            {
+              "kind": "text",
+              "text": "This website was created for UK HCPs and has been designed to provide information to educate, empower and enable them in the great work they are doing for patients across a range of therapy areas. This website is intended for doctors, nurses, and pharmacists in the UK. Other UK residents please visit",
+              "parentTag": "p",
+              "parentClass": "",
+              "sep": ""
+            },
+            {
+              "kind": "cta",
+              "text": "astrazeneca.co.uk",
+              "display": "inline",
+              "href": "https://www.astrazeneca.co.uk/",
+              "absHref": "https://www.astrazeneca.co.uk/",
+              "classes": "",
+              "sep": " "
+            },
+            {
+              "kind": "text",
+              "text": ".",
+              "parentTag": "p",
+              "parentClass": "",
+              "sep": ""
+            }
+          ],
+          "sep": ""
+        },
+        {
+          "kind": "paragraph",
+          "text": "Terms of use",
+          "display": "block",
+          "children": [
+            {
+              "kind": "cta",
+              "text": "Terms of use",
+              "display": "inline",
+              "href": "https://www.astrazeneca.co.uk/legal-notice-and-terms-of-use",
+              "absHref": "https://www.astrazeneca.co.uk/legal-notice-and-terms-of-use",
+              "classes": "",
+              "sep": ""
+            }
+          ],
+          "sep": " "
+        },
+        {
+          "kind": "paragraph",
+          "text": "Privacy Policy",
+          "display": "block",
+          "children": [
+            {
+              "kind": "cta",
+              "text": "Privacy Policy",
+              "display": "inline",
+              "href": "https://www.azprivacy.astrazeneca.com/europe/unitedkingdom/en/privacy-notices.html",
+              "absHref": "https://www.azprivacy.astrazeneca.com/europe/unitedkingdom/en/privacy-notices.html",
+              "classes": "",
+              "sep": ""
+            }
+          ],
+          "sep": " "
+        },
+        {
+          "kind": "paragraph",
+          "text": "Cookie Policy",
+          "display": "block",
+          "children": [
+            {
+              "kind": "cta",
+              "text": "Cookie Policy",
+              "display": "inline",
+              "href": "https://policy.cookiereports.com/39b006cb-en-gb.html",
+              "absHref": "https://policy.cookiereports.com/39b006cb-en-gb.html",
+              "classes": "CookieReportsLink",
+              "sep": ""
+            }
+          ],
+          "sep": " "
+        },
+        {
+          "kind": "paragraph",
+          "text": "Contact Us",
+          "display": "block",
+          "children": [
+            {
+              "kind": "cta",
+              "text": "Contact Us",
+              "display": "inline",
+              "href": "/contact-us.html",
+              "absHref": "https://www.myastrazeneca.co.uk/contact-us.html",
+              "classes": "",
+              "sep": ""
+            }
+          ],
+          "sep": " "
+        },
+        {
+          "kind": "paragraph",
+          "text": "©2026 AstraZeneca. GB-77232 | June 2026",
+          "display": "block",
+          "small": true,
+          "sep": " "
+        }
+      ],
+      "orderedVerified": true,
+      "tiles": [
+        {
+          "range": [
+            0,
+            2
+          ],
+          "row": 0,
+          "width": 0.37
+        },
+        {
+          "range": [
+            2,
+            6
+          ],
+          "row": 0,
+          "width": 0.63
+        },
+        {
+          "range": [
+            6,
+            7
+          ],
+          "row": 1,
+          "width": 1
+        }
+      ],
+      "measure": 1168
+    }
+  ],
+  "embeds": [],
+  "altFlags": []
+}

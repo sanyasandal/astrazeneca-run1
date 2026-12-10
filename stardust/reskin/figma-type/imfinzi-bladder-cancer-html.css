@@ -1,0 +1,98 @@
+/* stardust:figma-type imfinzi-bladder-cancer-html: written by figma-gate.mjs type-css from the Figma text node of each Type entry of the checks file. Do not edit: fix the checks file and re-run type-css. */
+/* s01 t1 (I541:10742;541:10717) */
+main section[data-slot="s01"] a:not(#figma-type) { font-size: 16px; font-weight: 700; line-height: 24px; letter-spacing: normal; font-family: var(--body-font-family); }
+main section[data-slot="s01"] a:not(#figma-type):not(:hover):not(:focus-visible):not(:active) { color: var(--color-fg); }
+/* s02 t1 (I354:2387;354:2370) */
+main section[data-slot="s02"] li:not(:last-child) a:not(#figma-type) { font-size: 14px; font-weight: 400; line-height: 16px; letter-spacing: normal; font-family: var(--body-font-family); }
+main section[data-slot="s02"] li:not(:last-child) a:not(#figma-type):not(:hover):not(:focus-visible):not(:active) { color: var(--color-fg); }
+/* s02 t2 (I354:2389;354:2378) */
+main section[data-slot="s02"] li:last-child:not(#figma-type) { font-size: 14px; font-weight: 400; line-height: 16px; letter-spacing: normal; font-family: var(--body-font-family); }
+main section[data-slot="s02"] li:last-child:not(#figma-type):not(:hover):not(:focus-visible):not(:active) { color: var(--color-accent); }
+/* s03 t1 (I541:10742;541:10717) */
+main section[data-slot="s03"] li:not(:first-child) a:not(#figma-type) { font-size: 16px; font-weight: 700; line-height: 24px; letter-spacing: normal; font-family: var(--body-font-family); }
+main section[data-slot="s03"] li:not(:first-child) a:not(#figma-type):not(:hover):not(:focus-visible):not(:active) { color: var(--color-fg); }
+/* s03 t3 (I541:10734;541:10719) */
+main section[data-slot="s03"] li:first-child a:not(#figma-type) { font-size: 16px; font-weight: 500; line-height: 24px; letter-spacing: normal; font-family: var(--body-font-family); }
+main section[data-slot="s03"] li:first-child a:not(#figma-type):not(:hover):not(:focus-visible):not(:active) { color: var(--color-fg); }
+/* s04 t1 (1554:16594) */
+main section[data-slot="s04"] h1:not(#figma-type) { font-size: 60px; font-weight: 400; line-height: 76.38px; letter-spacing: normal; font-family: var(--heading-font-family); }
+main section[data-slot="s04"] h1:not(#figma-type):not(:hover):not(:focus-visible):not(:active) { color: rgb(131, 0, 81); }
+/* s04 t2 (1554:16595) */
+main section[data-slot="s04"] .flow > p:not(#figma-type) { font-size: 16px; font-weight: 400; line-height: 24px; letter-spacing: normal; font-family: var(--body-font-family); }
+main section[data-slot="s04"] .flow > p:not(#figma-type):not(:hover):not(:focus-visible):not(:active) { color: var(--color-fg); }
+/* s05 t1 (768:12442) */
+main section[data-slot="s05"] p:not(#figma-type) { font-size: 16px; font-weight: 400; line-height: 24px; letter-spacing: normal; font-family: var(--body-font-family); }
+main section[data-slot="s05"] p:not(#figma-type):not(:hover):not(:focus-visible):not(:active) { color: var(--color-fg); }
+/* s07 t1 (I1554:23673;768:12441) */
+main section[data-slot="s07"] h3:not(#figma-type) { font-size: 36px; font-weight: 700; line-height: 43.2px; letter-spacing: normal; font-family: var(--heading-font-family); }
+main section[data-slot="s07"] h3:not(#figma-type):not(:hover):not(:focus-visible):not(:active) { color: rgb(131, 0, 81); }
+/* s08 t1 (I1554:24535;768:12441) */
+main section[data-slot="s08"] h3:not(#figma-type) { font-size: 36px; font-weight: 700; line-height: 43.2px; letter-spacing: normal; font-family: var(--heading-font-family); }
+main section[data-slot="s08"] h3:not(#figma-type):not(:hover):not(:focus-visible):not(:active) { color: var(--color-bg); }
+/* s09 t1 (I1554:24382;876:20753;340:1059;1:216) */
+main section[data-slot="s09"] .btn:not(#figma-type) { font-size: 16px; font-weight: 700; line-height: 24px; letter-spacing: normal; font-family: var(--body-font-family); }
+main section[data-slot="s09"] .btn:not(#figma-type):not(:hover):not(:focus-visible):not(:active) { color: var(--color-bg); }
+/* s10 t1 (768:12442) */
+main section[data-slot="s10"] p:not(#figma-type) { font-size: 16px; font-weight: 400; line-height: 24px; letter-spacing: normal; font-family: var(--body-font-family); }
+main section[data-slot="s10"] p:not(#figma-type):not(:hover):not(:focus-visible):not(:active) { color: var(--color-fg); }
+/* s11 t1 (118:570) */
+main section[data-slot="s11"] summary .heading:not(#figma-type) { font-size: 36px; font-weight: 700; line-height: 43.2px; letter-spacing: normal; font-family: var(--heading-font-family); }
+main section[data-slot="s11"] summary .heading:not(#figma-type):not(:hover):not(:focus-visible):not(:active) { color: rgb(131, 0, 81); }
+/* s11 t2 (567:3238) */
+main section[data-slot="s11"] .accordion-panel p:not(#figma-type), main section[data-slot="s11"] .accordion-panel li:not(#figma-type) { font-size: 16px; font-weight: 400; line-height: 24px; letter-spacing: normal; font-family: var(--body-font-family); }
+main section[data-slot="s11"] .accordion-panel p:not(#figma-type):not(:hover):not(:focus-visible):not(:active), main section[data-slot="s11"] .accordion-panel li:not(#figma-type):not(:hover):not(:focus-visible):not(:active) { color: var(--color-fg); }
+/* s12 t1 (340:1444) */
+main section[data-slot="s12"] .flow > p:not(#figma-type) { font-size: 16px; font-weight: 400; line-height: 24px; letter-spacing: normal; font-family: var(--body-font-family); }
+main section[data-slot="s12"] .flow > p:not(#figma-type):not(:hover):not(:focus-visible):not(:active) { color: var(--color-fg); }
+@media (max-width: 899px) {
+  /* s06 t1 (I721:89353;721:86182;721:86103) */
+  main section[data-slot="s06"] .card > p:not(#figma-type):not(#figma-type) { font-size: 14px; font-weight: 400; line-height: 21px; letter-spacing: normal; font-family: var(--body-font-family); }
+  main section[data-slot="s06"] .card > p:not(#figma-type):not(#figma-type):not(:hover):not(:focus-visible):not(:active) { color: rgb(98, 106, 106); }
+}
+@media (max-width: 546px) {
+  /* s01 t2 (I541:10785;541:10717) */
+  main section[data-slot="s01"] a:not(#figma-type):not(#figma-type):not(#figma-type) { font-size: 16px; font-weight: 700; line-height: 24px; letter-spacing: normal; font-family: var(--body-font-family); }
+  main section[data-slot="s01"] a:not(#figma-type):not(#figma-type):not(#figma-type):not(:hover):not(:focus-visible):not(:active) { color: var(--color-fg); }
+  /* s02 t3 (I354:2401;354:2372) */
+  main section[data-slot="s02"] li:not(:last-child) a:not(#figma-type):not(#figma-type):not(#figma-type) { font-size: 12px; font-weight: 400; line-height: 16px; letter-spacing: normal; font-family: var(--body-font-family); }
+  main section[data-slot="s02"] li:not(:last-child) a:not(#figma-type):not(#figma-type):not(#figma-type):not(:hover):not(:focus-visible):not(:active) { color: var(--color-fg); }
+  /* s02 t4 (I354:2403;354:2380) */
+  main section[data-slot="s02"] li:last-child:not(#figma-type):not(#figma-type):not(#figma-type) { font-size: 12px; font-weight: 400; line-height: 16px; letter-spacing: normal; font-family: var(--body-font-family); }
+  main section[data-slot="s02"] li:last-child:not(#figma-type):not(#figma-type):not(#figma-type):not(:hover):not(:focus-visible):not(:active) { color: var(--color-accent); }
+  /* s03 t2 (I541:10785;541:10717) */
+  main section[data-slot="s03"] li:not(:first-child) a:not(#figma-type):not(#figma-type):not(#figma-type) { font-size: 16px; font-weight: 700; line-height: 24px; letter-spacing: normal; font-family: var(--body-font-family); }
+  main section[data-slot="s03"] li:not(:first-child) a:not(#figma-type):not(#figma-type):not(#figma-type):not(:hover):not(:focus-visible):not(:active) { color: var(--color-fg); }
+  /* s03 t4 (I541:10776;541:10719) */
+  main section[data-slot="s03"] li:first-child a:not(#figma-type):not(#figma-type):not(#figma-type) { font-size: 16px; font-weight: 500; line-height: 24px; letter-spacing: normal; font-family: var(--body-font-family); }
+  main section[data-slot="s03"] li:first-child a:not(#figma-type):not(#figma-type):not(#figma-type):not(:hover):not(:focus-visible):not(:active) { color: var(--color-fg); }
+  /* s04 t3 (1554:16617) */
+  main section[data-slot="s04"] h1:not(#figma-type):not(#figma-type):not(#figma-type) { font-size: 60px; font-weight: 400; line-height: 76.38px; letter-spacing: normal; font-family: var(--heading-font-family); }
+  main section[data-slot="s04"] h1:not(#figma-type):not(#figma-type):not(#figma-type):not(:hover):not(:focus-visible):not(:active) { color: rgb(131, 0, 81); }
+  /* s04 t4 (1554:16618) */
+  main section[data-slot="s04"] .flow > p:not(#figma-type):not(#figma-type):not(#figma-type) { font-size: 16px; font-weight: 400; line-height: 24px; letter-spacing: normal; font-family: var(--body-font-family); }
+  main section[data-slot="s04"] .flow > p:not(#figma-type):not(#figma-type):not(#figma-type):not(:hover):not(:focus-visible):not(:active) { color: var(--color-fg); }
+  /* s05 t2 (928:6744) */
+  main section[data-slot="s05"] p:not(#figma-type):not(#figma-type):not(#figma-type) { font-size: 16px; font-weight: 400; line-height: 24px; letter-spacing: normal; font-family: var(--body-font-family); }
+  main section[data-slot="s05"] p:not(#figma-type):not(#figma-type):not(#figma-type):not(:hover):not(:focus-visible):not(:active) { color: var(--color-fg); }
+  /* s07 t2 (I1554:24616;928:6743) */
+  main section[data-slot="s07"] h3:not(#figma-type):not(#figma-type):not(#figma-type) { font-size: 36px; font-weight: 700; line-height: 43.2px; letter-spacing: normal; font-family: var(--heading-font-family); }
+  main section[data-slot="s07"] h3:not(#figma-type):not(#figma-type):not(#figma-type):not(:hover):not(:focus-visible):not(:active) { color: rgb(131, 0, 81); }
+  /* s08 t2 (I1554:24628;928:6743) */
+  main section[data-slot="s08"] h3:not(#figma-type):not(#figma-type):not(#figma-type) { font-size: 36px; font-weight: 700; line-height: 43.2px; letter-spacing: normal; font-family: var(--heading-font-family); }
+  main section[data-slot="s08"] h3:not(#figma-type):not(#figma-type):not(#figma-type):not(:hover):not(:focus-visible):not(:active) { color: var(--color-bg); }
+  /* s09 t2 (I1554:24623;928:6745;340:1071;1:216) */
+  main section[data-slot="s09"] .btn:not(#figma-type):not(#figma-type):not(#figma-type) { font-size: 16px; font-weight: 700; line-height: 24px; letter-spacing: normal; font-family: var(--body-font-family); }
+  main section[data-slot="s09"] .btn:not(#figma-type):not(#figma-type):not(#figma-type):not(:hover):not(:focus-visible):not(:active) { color: var(--color-bg); }
+  /* s10 t2 (928:6744) */
+  main section[data-slot="s10"] p:not(#figma-type):not(#figma-type):not(#figma-type) { font-size: 16px; font-weight: 400; line-height: 24px; letter-spacing: normal; font-family: var(--body-font-family); }
+  main section[data-slot="s10"] p:not(#figma-type):not(#figma-type):not(#figma-type):not(:hover):not(:focus-visible):not(:active) { color: var(--color-fg); }
+  /* s11 t3 (118:695) */
+  main section[data-slot="s11"] summary .heading:not(#figma-type):not(#figma-type):not(#figma-type) { font-size: 24px; font-weight: 400; line-height: 28.13px; letter-spacing: normal; font-family: var(--heading-font-family); }
+  main section[data-slot="s11"] summary .heading:not(#figma-type):not(#figma-type):not(#figma-type):not(:hover):not(:focus-visible):not(:active) { color: rgb(131, 0, 81); }
+  /* s11 t4 (567:3240) */
+  main section[data-slot="s11"] .accordion-panel p:not(#figma-type):not(#figma-type):not(#figma-type), main section[data-slot="s11"] .accordion-panel li:not(#figma-type):not(#figma-type):not(#figma-type) { font-size: 16px; font-weight: 400; line-height: 24px; letter-spacing: normal; font-family: var(--body-font-family); }
+  main section[data-slot="s11"] .accordion-panel p:not(#figma-type):not(#figma-type):not(#figma-type):not(:hover):not(:focus-visible):not(:active), main section[data-slot="s11"] .accordion-panel li:not(#figma-type):not(#figma-type):not(#figma-type):not(:hover):not(:focus-visible):not(:active) { color: var(--color-fg); }
+  /* s12 t2 (340:1440) */
+  main section[data-slot="s12"] .flow > p:not(#figma-type):not(#figma-type):not(#figma-type) { font-size: 16px; font-weight: 400; line-height: 24px; letter-spacing: normal; font-family: var(--body-font-family); }
+  main section[data-slot="s12"] .flow > p:not(#figma-type):not(#figma-type):not(#figma-type):not(:hover):not(:focus-visible):not(:active) { color: var(--color-fg); }
+}

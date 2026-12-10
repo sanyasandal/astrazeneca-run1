@@ -1,0 +1,12 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:reskin/figma-donor.mjs",
+    "writtenAt": "2026-12-10T07:55:05Z",
+    "readArtifacts": [
+      "stardust/.work/reskin/figma/zxQQTIE6G89gdm9c2gFgCd/2430910641206695077/nodes.json"
+    ],
+    "synthesizedInputs": [],
+    "note": "TEXT nodes whose characters parse as a JSON object"
+  },
+  "tables": []
+}

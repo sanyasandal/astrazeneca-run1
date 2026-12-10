@@ -1,20 +1,109 @@
+/* footer — kit M2 Footer: logo + 16px portal description left, two columns of links right,
+   the copyright / job-code line under the description; mobile stacks */
 footer {
-  background-color: var(--light-color);
-  font-size: var(--body-font-size-xs);
+  padding: 48px 0;
+  background-color: var(--palette-page-bg);
+  color: var(--palette-body-fg);
+  font-family: var(--type-family);
+  font-size: var(--type-body-font-size);
+  line-height: var(--type-body-line-height);
 }
 
-footer .footer > div {
-  margin: auto;
-  max-width: 1200px;
-  padding: 40px 24px 24px;
+footer .footer-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-areas: "brand" "legal" "links";
+  gap: 0;
+  box-sizing: content-box;
+  max-width: var(--layout-container-max-width);
+  margin: 0 auto;
+  padding: 0 var(--layout-gutter);
 }
 
-footer .footer p {
+footer .footer-grid .default-content-wrapper {
+  display: contents;
+}
+
+footer .footer-brand {
+  grid-area: brand;
+}
+
+footer .footer-legal {
+  grid-area: legal;
+}
+
+footer .footer-links {
+  grid-area: links;
+  margin-top: 40px;
+}
+
+footer .footer-grid p {
+  margin: 16px 0;
+}
+
+footer .footer-legal p {
+  margin-top: 0;
+}
+
+/* the logo sits on the first line box, as an inline image */
+footer .footer-brand picture {
+  display: contents;
+}
+
+footer .footer-brand img {
+  display: inline-block;
+  width: auto;
+  height: 32px;
+}
+
+footer .footer-brand p:has(img) {
   margin: 0;
 }
 
-@media (width >= 900px) {
-  footer .footer > div {
-    padding: 40px 32px 24px;
+footer .footer-links ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  columns: 1;
+}
+
+footer .footer-links li {
+  margin: 0 0 16px;
+}
+
+footer a:any-link {
+  color: inherit;
+  text-decoration: none;
+}
+
+footer .footer-brand a:any-link,
+footer .footer-legal a:any-link {
+  text-decoration: underline;
+}
+
+footer a:any-link:hover {
+  color: var(--palette-link-hover-fg);
+}
+
+@media (width >= 641px) {
+  footer .footer-links ul {
+    columns: 2;
+  }
+}
+
+@media (width >= 901px) {
+  footer .footer-grid {
+    grid-template:
+      "brand links" auto
+      "legal links" 1fr / minmax(0, 1fr) minmax(0, 2fr);
+    column-gap: 40px;
+  }
+
+  footer .footer-links {
+    margin-top: 0;
+  }
+
+  footer .footer-brand {
+    max-width: 380px;
   }
 }

@@ -1,0 +1,1486 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:reskin/capture-content.mjs",
+    "capturedAt": "2026-12-10T07:52:54.064Z",
+    "url": "https://www.myastrazeneca.co.uk/fluenz.html",
+    "viewport": "1440x900",
+    "scope": "#container-e158d33995!,#bread-crumb-container!,.container--customMenu!,#container-79773d4b84 > .aem-Grid,#container-7a9893008a!",
+    "normalize": {
+      "source": "/Users/ssandal/repos/dummy_repos/astrazeneca-run1/stardust/reskin/normalize/fluenz-html.mjs",
+      "ledger": [
+        {
+          "id": "N-D1",
+          "what": "remove cookie/consent chrome (OneTrust, Cookiebot, Usercentrics, generic cookie-banner ids/classes, any cookie/consent/gdpr-named element inside a fixed/sticky/high-z overlay)",
+          "why": "overlay chrome injected by a CMP, not page content; re-added at deploy time"
+        },
+        {
+          "id": "N-D2",
+          "what": "de-carousel slick/swiper/splide/glide: remove clone slides, force real slides visible+static, drop dots/arrows",
+          "why": "hidden slides are absent from innerText and clones duplicate it — rotating carousels break byte determinism; the reskin renders all slides statically in DOM order"
+        },
+        {
+          "id": "N2",
+          "what": "remove the CookieReports consent panel (#CookieReportsPanel)",
+          "why": "CMP chrome; N-D1 matches it only by pattern, the exact id keeps it deterministic"
+        },
+        {
+          "id": "N3",
+          "what": "remove the popup survey modal (#popup-survey and its .modal wrapper)",
+          "why": "timed marketing survey overlay (\"Enhance your knowledge, stay informed\"), not page content"
+        }
+      ]
+    },
+    "nav": {
+      "live": true,
+      "waitUntil": "domcontentloaded",
+      "headed": false
+    }
+  },
+  "metadata": {
+    "title": "FLUENZ® nasal spray suspension (influenza vaccine live attenuated nasal)",
+    "description": "Fluenz is licensed for prophylaxis in children and adolescents from 24 months to less than 18 years of age. For UK HCPs only.",
+    "canonical": "https://www.myastrazeneca.co.uk/fluenz.html",
+    "ogTags": {
+      "og:url": "https://www.myastrazeneca.co.uk/fluenz.html",
+      "og:image": "https://www.myastrazeneca.co.uk/"
+    },
+    "twitterTags": {},
+    "jsonLd": [],
+    "lang": "en",
+    "favicon": "https://www.myastrazeneca.co.uk/content/dam/intelligentcontent/portals/hcp/gb/en/images/home-page/icon-favicon.ico"
+  },
+  "scope": [
+    {
+      "sel": "#container-e158d33995",
+      "whole": true
+    },
+    {
+      "sel": "#bread-crumb-container",
+      "whole": true
+    },
+    {
+      "sel": ".container--customMenu",
+      "whole": true
+    },
+    {
+      "sel": "#container-79773d4b84 > .aem-Grid",
+      "whole": false
+    },
+    {
+      "sel": "#container-7a9893008a",
+      "whole": true
+    }
+  ],
+  "visibleTextNormalized": "Prescribing Information FLUENZ® nasal spray suspension (influenza vaccine, live attenuated, nasal) Adverse Event Reporting AstraZeneca UK Welcome to Fluenz Welcome to Fluenz About Fluenz The Importance of Vaccination Who is Eligible FAQs and Training Supportive Resources Flu protection without the injection Fluenz is the nasal spray flu vaccine within the UK Childhood Flu National Immunisation Programme. If the nasal spray is not suitable, an alternative injectable flu vaccine may be offered. Flu vaccination can help protect children Fluenz is indicated for active immunisation for the prevention of influenza disease in children and adolescents from 2 years to less than 18 years of age. Fluenz should be used in accordance with official recommendations.1 Discover Fluenz The importance of vaccination Find out more about how the childhood flu National Immunisation Programme can help protect children and how flu can impact the wider community. In data released each flu season, you can see how your community is affected and how successful uptake of the vaccine programme is. Read more Who is eligible for vaccination? Each year, the UK government and the devolved nations determine who is eligible to receive a free flu vaccine as part of the childhood flu National Immunisation Programme. This initiative supports the NHS and social care services during the winter season. Discover eligible cohorts Resources for you and those you care for Explore a suite of print and digital resources for the teams delivering the childhood flu National Immunisation Programme. These materials are designed to support you in administering the Fluenz nasal spray vaccine in schools and practices and help you provide more information for parents and carers. Access supportive resources below. For You For those you care for Website for parents and carers Discover this parent and carer website, which provides public facing information on the childhood flu National Immunisation Programme. Visit the website Administration video Watch a 5-minute video demonstrating how to administer the Fluenz nasal spray vaccine to children. Watch the video Fluenz administration resources Access and download resources covering the storage and administration of the Fluenz nasal spray vaccine. Access now first second Get in touch Request a call back from a member of the AZExchange team to access further immunisation support. Contact form Sign up for more information Stay up-to-date with the latest promotional and non-promotional service and product information. Consent to communication Abbreviations and References GB-68522 | June 2025 Adverse events should be reported. Reporting forms and information can be found at www.mhra.gov.uk/yellowcard or search for MHRA Yellow Card in the Google Play or Apple App Store. Adverse events should also be reported to AstraZeneca by visiting https://contactazmedical.astrazeneca.com/ or by calling ‌‌‌0‌‌‌8‌‌‌‌‌0‌‌‌‌0‌‌‌ ‌‌7‌‌‌‌‌‌8‌‌‌3‌‌‌ ‌‌0‌‌‌‌‌0‌‌‌‌3‌‌‌‌3‌‌‌.",
+  "coverage": {
+    "bodyTextLen": 3986,
+    "scopeTextLen": 2990,
+    "ratio": 0.75,
+    "h1Text": null,
+    "h1InScope": null
+  },
+  "sections": [
+    {
+      "slot": "s01",
+      "rootTag": "div",
+      "rootClass": "cmp-container",
+      "visibleText": "Prescribing Information FLUENZ® nasal spray suspension (influenza vaccine, live attenuated, nasal) Adverse Event Reporting",
+      "headings": [],
+      "paragraphs": [],
+      "listItems": [],
+      "ctas": [
+        {
+          "text": "Prescribing Information FLUENZ® nasal spray suspension (influenza vaccine, live attenuated, nasal)",
+          "href": "https://medicines.astrazeneca.co.uk/content/dam/multibrand/uk/en/prescribinginformation/Fluenz_UK.pdf",
+          "absHref": "https://medicines.astrazeneca.co.uk/content/dam/multibrand/uk/en/prescribinginformation/Fluenz_UK.pdf",
+          "classes": ""
+        },
+        {
+          "text": "Adverse Event Reporting",
+          "href": "#adverse-event",
+          "absHref": "https://www.myastrazeneca.co.uk/fluenz.html#adverse-event",
+          "classes": ""
+        }
+      ],
+      "images": [],
+      "formControls": [],
+      "leftovers": [],
+      "ordered": [
+        {
+          "kind": "cta",
+          "text": "Prescribing Information FLUENZ® nasal spray suspension (influenza vaccine, live attenuated, nasal)",
+          "display": "block",
+          "href": "https://medicines.astrazeneca.co.uk/content/dam/multibrand/uk/en/prescribinginformation/Fluenz_UK.pdf",
+          "absHref": "https://medicines.astrazeneca.co.uk/content/dam/multibrand/uk/en/prescribinginformation/Fluenz_UK.pdf",
+          "classes": "",
+          "sep": ""
+        },
+        {
+          "kind": "cta",
+          "text": "Adverse Event Reporting",
+          "display": "block",
+          "href": "#adverse-event",
+          "absHref": "https://www.myastrazeneca.co.uk/fluenz.html#adverse-event",
+          "classes": "",
+          "sep": " "
+        }
+      ],
+      "orderedVerified": true,
+      "measure": 944
+    },
+    {
+      "slot": "s02",
+      "rootTag": "div",
+      "rootClass": "cmp-container",
+      "visibleText": "AstraZeneca UK Welcome to Fluenz",
+      "headings": [],
+      "paragraphs": [],
+      "listItems": [
+        "AstraZeneca UK",
+        "Welcome to Fluenz"
+      ],
+      "ctas": [
+        {
+          "text": "AstraZeneca UK",
+          "href": "/",
+          "absHref": "https://www.myastrazeneca.co.uk/",
+          "classes": "cmp-breadcrumb__item-link"
+        }
+      ],
+      "images": [],
+      "formControls": [],
+      "leftovers": [],
+      "ordered": [
+        {
+          "kind": "listItem",
+          "text": "AstraZeneca UK",
+          "display": "inline-block",
+          "small": true,
+          "list": 0,
+          "listTop": 137,
+          "listBottom": 165,
+          "children": [
+            {
+              "kind": "cta",
+              "text": "AstraZeneca UK",
+              "display": "inline",
+              "href": "/",
+              "absHref": "https://www.myastrazeneca.co.uk/",
+              "classes": "cmp-breadcrumb__item-link",
+              "sep": ""
+            }
+          ],
+          "sep": ""
+        },
+        {
+          "kind": "listItem",
+          "text": "Welcome to Fluenz",
+          "display": "inline-block",
+          "small": true,
+          "list": 0,
+          "listTop": 137,
+          "listBottom": 165,
+          "sep": " "
+        }
+      ],
+      "orderedVerified": true,
+      "measure": 257
+    },
+    {
+      "slot": "s03",
+      "rootTag": "div",
+      "rootClass": "container responsivegrid container--fixed container--customMenu",
+      "visibleText": "Welcome to Fluenz About Fluenz The Importance of Vaccination Who is Eligible FAQs and Training Supportive Resources",
+      "headings": [],
+      "paragraphs": [],
+      "listItems": [
+        "Welcome to Fluenz",
+        "About Fluenz",
+        "The Importance of Vaccination",
+        "Who is Eligible",
+        "FAQs and Training",
+        "Supportive Resources"
+      ],
+      "ctas": [
+        {
+          "text": "Welcome to Fluenz",
+          "href": "/fluenz.html",
+          "absHref": "https://www.myastrazeneca.co.uk/fluenz.html",
+          "classes": "cmp-navigation__item-link"
+        },
+        {
+          "text": "About Fluenz",
+          "href": "/fluenz/about-fluenz.html",
+          "absHref": "https://www.myastrazeneca.co.uk/fluenz/about-fluenz.html",
+          "classes": "cmp-navigation__item-link"
+        },
+        {
+          "text": "The Importance of Vaccination",
+          "href": "/fluenz/the-importance-of-vaccination.html",
+          "absHref": "https://www.myastrazeneca.co.uk/fluenz/the-importance-of-vaccination.html",
+          "classes": "cmp-navigation__item-link"
+        },
+        {
+          "text": "Who is Eligible",
+          "href": "/fluenz/who-is-eligible.html",
+          "absHref": "https://www.myastrazeneca.co.uk/fluenz/who-is-eligible.html",
+          "classes": "cmp-navigation__item-link"
+        },
+        {
+          "text": "FAQs and Training",
+          "href": "/fluenz/faq-and-training.html",
+          "absHref": "https://www.myastrazeneca.co.uk/fluenz/faq-and-training.html",
+          "classes": "cmp-navigation__item-link"
+        },
+        {
+          "text": "Supportive Resources",
+          "href": "/fluenz/resources.html",
+          "absHref": "https://www.myastrazeneca.co.uk/fluenz/resources.html",
+          "classes": "cmp-navigation__item-link"
+        }
+      ],
+      "images": [],
+      "formControls": [],
+      "leftovers": [],
+      "ordered": [
+        {
+          "kind": "listItem",
+          "text": "Welcome to Fluenz",
+          "display": "list-item",
+          "small": true,
+          "list": 0,
+          "listTop": 177,
+          "listBottom": 234,
+          "children": [
+            {
+              "kind": "cta",
+              "text": "Welcome to Fluenz",
+              "display": "block",
+              "href": "/fluenz.html",
+              "absHref": "https://www.myastrazeneca.co.uk/fluenz.html",
+              "classes": "cmp-navigation__item-link",
+              "sep": ""
+            }
+          ],
+          "sep": ""
+        },
+        {
+          "kind": "listItem",
+          "text": "About Fluenz",
+          "display": "list-item",
+          "small": true,
+          "list": 0,
+          "listTop": 177,
+          "listBottom": 234,
+          "children": [
+            {
+              "kind": "cta",
+              "text": "About Fluenz",
+              "display": "block",
+              "href": "/fluenz/about-fluenz.html",
+              "absHref": "https://www.myastrazeneca.co.uk/fluenz/about-fluenz.html",
+              "classes": "cmp-navigation__item-link",
+              "sep": ""
+            }
+          ],
+          "sep": " "
+        },
+        {
+          "kind": "listItem",
+          "text": "The Importance of Vaccination",
+          "display": "list-item",
+          "small": true,
+          "list": 0,
+          "listTop": 177,
+          "listBottom": 234,
+          "children": [
+            {
+              "kind": "cta",
+              "text": "The Importance of Vaccination",
+              "display": "block",
+              "href": "/fluenz/the-importance-of-vaccination.html",
+              "absHref": "https://www.myastrazeneca.co.uk/fluenz/the-importance-of-vaccination.html",
+              "classes": "cmp-navigation__item-link",
+              "sep": ""
+            }
+          ],
+          "sep": " "
+        },
+        {
+          "kind": "listItem",
+          "text": "Who is Eligible",
+          "display": "list-item",
+          "small": true,
+          "list": 0,
+          "listTop": 177,
+          "listBottom": 234,
+          "children": [
+            {
+              "kind": "cta",
+              "text": "Who is Eligible",
+              "display": "block",
+              "href": "/fluenz/who-is-eligible.html",
+              "absHref": "https://www.myastrazeneca.co.uk/fluenz/who-is-eligible.html",
+              "classes": "cmp-navigation__item-link",
+              "sep": ""
+            }
+          ],
+          "sep": " "
+        },
+        {
+          "kind": "listItem",
+          "text": "FAQs and Training",
+          "display": "list-item",
+          "small": true,
+          "list": 0,
+          "listTop": 177,
+          "listBottom": 234,
+          "children": [
+            {
+              "kind": "cta",
+              "text": "FAQs and Training",
+              "display": "block",
+              "href": "/fluenz/faq-and-training.html",
+              "absHref": "https://www.myastrazeneca.co.uk/fluenz/faq-and-training.html",
+              "classes": "cmp-navigation__item-link",
+              "sep": ""
+            }
+          ],
+          "sep": " "
+        },
+        {
+          "kind": "listItem",
+          "text": "Supportive Resources",
+          "display": "list-item",
+          "small": true,
+          "list": 0,
+          "listTop": 177,
+          "listBottom": 234,
+          "children": [
+            {
+              "kind": "cta",
+              "text": "Supportive Resources",
+              "display": "block",
+              "href": "/fluenz/resources.html",
+              "absHref": "https://www.myastrazeneca.co.uk/fluenz/resources.html",
+              "classes": "cmp-navigation__item-link",
+              "sep": ""
+            }
+          ],
+          "sep": " "
+        }
+      ],
+      "orderedVerified": true,
+      "measure": 1047
+    },
+    {
+      "slot": "s04",
+      "rootTag": "div",
+      "rootClass": "container responsivegrid aem-GridColumn aem-GridColumn--default--12",
+      "visibleText": "Flu protection without the injection Fluenz is the nasal spray flu vaccine within the UK Childhood Flu National Immunisation Programme. If the nasal spray is not suitable, an alternative injectable flu vaccine may be offered.",
+      "headings": [
+        {
+          "level": "h2",
+          "text": "Flu protection without the injection"
+        },
+        {
+          "level": "h5",
+          "text": "Fluenz is the nasal spray flu vaccine within the UK Childhood Flu National Immunisation Programme."
+        }
+      ],
+      "paragraphs": [
+        "Flu protection without the injection",
+        "Fluenz is the nasal spray flu vaccine within the UK Childhood Flu National Immunisation Programme.",
+        "If the nasal spray is not suitable, an alternative injectable flu vaccine may be offered."
+      ],
+      "listItems": [],
+      "ctas": [],
+      "images": [
+        {
+          "currentSrc": "https://www.myastrazeneca.co.uk/content/intelligentcontent/portals/hcp/gb/en/home/fluenz/_jcr_content/root/container/container/container_1545338200/teaser.coreimg.jpeg/1748357345000/updated-hero-banner.jpeg",
+          "alt": "",
+          "w": 605,
+          "h": 453
+        },
+        {
+          "currentSrc": "https://www.myastrazeneca.co.uk/content/dam/intelligentcontent/portals/hcp/gb/en/images/fluenz/fluenz-logo.svg",
+          "alt": "",
+          "w": 138,
+          "h": 116
+        }
+      ],
+      "formControls": [],
+      "leftovers": [],
+      "ordered": [
+        {
+          "kind": "image",
+          "currentSrc": "https://www.myastrazeneca.co.uk/content/intelligentcontent/portals/hcp/gb/en/home/fluenz/_jcr_content/root/container/container/container_1545338200/teaser.coreimg.jpeg/1748357345000/updated-hero-banner.jpeg",
+          "alt": "",
+          "rw": 575,
+          "sep": "",
+          "side": "right"
+        },
+        {
+          "kind": "heading",
+          "text": "",
+          "display": "block",
+          "level": "h6",
+          "children": [
+            {
+              "kind": "paragraph",
+              "text": "",
+              "display": "block",
+              "small": true,
+              "children": [
+                {
+                  "kind": "image",
+                  "currentSrc": "https://www.myastrazeneca.co.uk/content/dam/intelligentcontent/portals/hcp/gb/en/images/fluenz/fluenz-logo.svg",
+                  "alt": "",
+                  "rw": 138,
+                  "side": null
+                }
+              ]
+            }
+          ],
+          "sep": ""
+        },
+        {
+          "kind": "heading",
+          "text": "Flu protection without the injection",
+          "display": "block",
+          "level": "h2",
+          "children": [
+            {
+              "kind": "paragraph",
+              "text": "Flu protection without the injection",
+              "display": "block",
+              "children": [
+                {
+                  "kind": "text",
+                  "text": "Flu protection",
+                  "parentTag": "p",
+                  "parentClass": "",
+                  "sep": ""
+                },
+                {
+                  "kind": "text",
+                  "text": "without the injection",
+                  "parentTag": "p",
+                  "parentClass": "",
+                  "br": true,
+                  "sep": " "
+                }
+              ],
+              "sep": ""
+            }
+          ],
+          "sep": ""
+        },
+        {
+          "kind": "heading",
+          "text": "Fluenz is the nasal spray flu vaccine within the UK Childhood Flu National Immunisation Programme.",
+          "display": "block",
+          "level": "h5",
+          "children": [
+            {
+              "kind": "paragraph",
+              "text": "Fluenz is the nasal spray flu vaccine within the UK Childhood Flu National Immunisation Programme.",
+              "display": "block",
+              "sep": ""
+            }
+          ],
+          "sep": " "
+        },
+        {
+          "kind": "paragraph",
+          "text": "If the nasal spray is not suitable, an alternative injectable flu vaccine may be offered.",
+          "display": "block",
+          "sep": " "
+        }
+      ],
+      "orderedVerified": true,
+      "measure": 1180
+    },
+    {
+      "slot": "s05",
+      "rootTag": "div",
+      "rootClass": "container responsivegrid aem-GridColumn aem-GridColumn--default--12",
+      "visibleText": "Flu vaccination can help protect children Fluenz is indicated for active immunisation for the prevention of influenza disease in children and adolescents from 2 years to less than 18 years of age. Fluenz should be used in accordance with official recommendations.1 Discover Fluenz",
+      "headings": [
+        {
+          "level": "h4",
+          "text": "Flu vaccination can help protect children"
+        }
+      ],
+      "paragraphs": [
+        "Fluenz is indicated for active immunisation for the prevention of influenza disease in children and adolescents from 2 years to less than 18 years of age. Fluenz should be used in accordance with official recommendations.1"
+      ],
+      "listItems": [],
+      "ctas": [
+        {
+          "text": "Discover Fluenz",
+          "href": "/fluenz/about-fluenz.html",
+          "absHref": "https://www.myastrazeneca.co.uk/fluenz/about-fluenz.html",
+          "classes": "cmp-button"
+        }
+      ],
+      "images": [],
+      "formControls": [],
+      "leftovers": [],
+      "ordered": [
+        {
+          "kind": "heading",
+          "text": "Flu vaccination can help protect children",
+          "display": "block",
+          "level": "h4",
+          "sep": ""
+        },
+        {
+          "kind": "paragraph",
+          "text": "Fluenz is indicated for active immunisation for the prevention of influenza disease in children and adolescents from 2 years to less than 18 years of age. Fluenz should be used in accordance with official recommendations.1",
+          "display": "block",
+          "children": [
+            {
+              "kind": "text",
+              "text": "Fluenz is indicated for active immunisation for the prevention of influenza disease in children and adolescents from 2 years to less than 18 years of age. Fluenz should be used in accordance with official recommendations.",
+              "parentTag": "p",
+              "parentClass": "",
+              "sep": ""
+            },
+            {
+              "kind": "text",
+              "text": "1",
+              "parentTag": "sup",
+              "parentClass": "",
+              "marks": [
+                "sup"
+              ],
+              "sep": ""
+            }
+          ],
+          "sep": " "
+        },
+        {
+          "kind": "cta",
+          "text": "Discover Fluenz",
+          "display": "inline-block",
+          "href": "/fluenz/about-fluenz.html",
+          "absHref": "https://www.myastrazeneca.co.uk/fluenz/about-fluenz.html",
+          "classes": "cmp-button",
+          "buttonLike": true,
+          "sep": " "
+        }
+      ],
+      "orderedVerified": true,
+      "measure": 1125
+    },
+    {
+      "slot": "s06",
+      "rootTag": "div",
+      "rootClass": "container responsivegrid container--fixed container--tb-space-md aem-GridColumn aem-GridColumn--default--12",
+      "visibleText": "The importance of vaccination Find out more about how the childhood flu National Immunisation Programme can help protect children and how flu can impact the wider community. In data released each flu season, you can see how your community is affected and how successful uptake of the vaccine programme is. Read more Who is eligible for vaccination? Each year, the UK government and the devolved nations determine who is eligible to receive a free flu vaccine as part of the childhood flu National Immunisation Programme. This initiative supports the NHS and social care services during the winter season. Discover eligible cohorts",
+      "headings": [
+        {
+          "level": "h4",
+          "text": "The importance of vaccination"
+        },
+        {
+          "level": "h4",
+          "text": "Who is eligible for vaccination?"
+        }
+      ],
+      "paragraphs": [
+        "Find out more about how the childhood flu National Immunisation Programme can help protect children and how flu can impact the wider community. In data released each flu season, you can see how your community is affected and how successful uptake of the vaccine programme is.",
+        "Each year, the UK government and the devolved nations determine who is eligible to receive a free flu vaccine as part of the childhood flu National Immunisation Programme. This initiative supports the NHS and social care services during the winter season."
+      ],
+      "listItems": [],
+      "ctas": [
+        {
+          "text": "Read more",
+          "href": "/fluenz/the-importance-of-vaccination.html",
+          "absHref": "https://www.myastrazeneca.co.uk/fluenz/the-importance-of-vaccination.html",
+          "classes": "cmp-masterlist__item-cta-link"
+        },
+        {
+          "text": "Discover eligible cohorts",
+          "href": "/fluenz/who-is-eligible.html",
+          "absHref": "https://www.myastrazeneca.co.uk/fluenz/who-is-eligible.html",
+          "classes": "cmp-masterlist__item-cta-link"
+        }
+      ],
+      "images": [
+        {
+          "currentSrc": "https://www.myastrazeneca.co.uk/content/dam/intelligentcontent/portals/hcp/gb/en/images/fluenz/homepage/child-banner.png",
+          "alt": "children",
+          "w": 582,
+          "h": 208,
+          "background": true
+        },
+        {
+          "currentSrc": "https://www.myastrazeneca.co.uk/content/dam/intelligentcontent/portals/hcp/gb/en/images/fluenz/homepage/women-banner.png",
+          "alt": "women-banner",
+          "w": 582,
+          "h": 208,
+          "background": true
+        }
+      ],
+      "formControls": [],
+      "leftovers": [],
+      "ordered": [
+        {
+          "kind": "heading",
+          "text": "The importance of vaccination",
+          "display": "block",
+          "level": "h4",
+          "sep": ""
+        },
+        {
+          "kind": "image",
+          "currentSrc": "https://www.myastrazeneca.co.uk/content/dam/intelligentcontent/portals/hcp/gb/en/images/fluenz/homepage/child-banner.png",
+          "alt": "children",
+          "background": true,
+          "sep": "",
+          "side": null
+        },
+        {
+          "kind": "paragraph",
+          "text": "Find out more about how the childhood flu National Immunisation Programme can help protect children and how flu can impact the wider community. In data released each flu season, you can see how your community is affected and how successful uptake of the vaccine programme is.",
+          "display": "block",
+          "sep": " "
+        },
+        {
+          "kind": "cta",
+          "text": "Read more",
+          "display": "flex",
+          "href": "/fluenz/the-importance-of-vaccination.html",
+          "absHref": "https://www.myastrazeneca.co.uk/fluenz/the-importance-of-vaccination.html",
+          "classes": "cmp-masterlist__item-cta-link",
+          "sep": " "
+        },
+        {
+          "kind": "heading",
+          "text": "Who is eligible for vaccination?",
+          "display": "block",
+          "level": "h4",
+          "sep": " "
+        },
+        {
+          "kind": "image",
+          "currentSrc": "https://www.myastrazeneca.co.uk/content/dam/intelligentcontent/portals/hcp/gb/en/images/fluenz/homepage/women-banner.png",
+          "alt": "women-banner",
+          "background": true,
+          "sep": "",
+          "side": null
+        },
+        {
+          "kind": "paragraph",
+          "text": "Each year, the UK government and the devolved nations determine who is eligible to receive a free flu vaccine as part of the childhood flu National Immunisation Programme. This initiative supports the NHS and social care services during the winter season.",
+          "display": "block",
+          "sep": " "
+        },
+        {
+          "kind": "cta",
+          "text": "Discover eligible cohorts",
+          "display": "flex",
+          "href": "/fluenz/who-is-eligible.html",
+          "absHref": "https://www.myastrazeneca.co.uk/fluenz/who-is-eligible.html",
+          "classes": "cmp-masterlist__item-cta-link",
+          "sep": " "
+        }
+      ],
+      "orderedVerified": true,
+      "align": "center",
+      "measure": 1176,
+      "row": 2
+    },
+    {
+      "slot": "s07",
+      "rootTag": "div",
+      "rootClass": "container responsivegrid aem-GridColumn aem-GridColumn--default--12",
+      "visibleText": "Resources for you and those you care for Explore a suite of print and digital resources for the teams delivering the childhood flu National Immunisation Programme. These materials are designed to support you in administering the Fluenz nasal spray vaccine in schools and practices and help you provide more information for parents and carers. Access supportive resources below. For You For those you care for",
+      "headings": [
+        {
+          "level": "h4",
+          "text": "Resources for you and those you care for"
+        },
+        {
+          "level": "h4",
+          "text": "Resources for you and those you care for"
+        }
+      ],
+      "paragraphs": [
+        "Explore a suite of print and digital resources for the teams delivering the childhood flu National Immunisation Programme. These materials are designed to support you in administering the Fluenz nasal spray vaccine in schools and practices and help you provide more information for parents and carers. Access supportive resources below."
+      ],
+      "listItems": [],
+      "ctas": [
+        {
+          "text": "Resources for you and those you care for",
+          "href": "/fluenz/resources.html#Support-resources-item-8a69880a4e-tab",
+          "absHref": "https://www.myastrazeneca.co.uk/fluenz/resources.html#Support-resources-item-8a69880a4e-tab",
+          "classes": "cmp-teaser__title-link"
+        },
+        {
+          "text": "For You",
+          "href": "/fluenz/resources.html#Support-resources-item-8a69880a4e-tab",
+          "absHref": "https://www.myastrazeneca.co.uk/fluenz/resources.html#Support-resources-item-8a69880a4e-tab",
+          "classes": "cmp-teaser__action-link"
+        },
+        {
+          "text": "For those you care for",
+          "href": "/fluenz/resources.html#Support-resources-item-c9b16fdb48-tab",
+          "absHref": "https://www.myastrazeneca.co.uk/fluenz/resources.html#Support-resources-item-c9b16fdb48-tab",
+          "classes": "cmp-teaser__action-link"
+        }
+      ],
+      "images": [
+        {
+          "currentSrc": "https://www.myastrazeneca.co.uk/content/intelligentcontent/portals/hcp/gb/en/home/fluenz/_jcr_content/root/container/container_927452195/container/container_1927135703/teaser.coreimg.png/1750258238000/children-playing-banner.png",
+          "alt": "",
+          "w": 452,
+          "h": 255
+        }
+      ],
+      "formControls": [],
+      "leftovers": [],
+      "ordered": [
+        {
+          "kind": "image",
+          "currentSrc": "https://www.myastrazeneca.co.uk/content/intelligentcontent/portals/hcp/gb/en/home/fluenz/_jcr_content/root/container/container_927452195/container/container_1927135703/teaser.coreimg.png/1750258238000/children-playing-banner.png",
+          "alt": "",
+          "rw": 575,
+          "sep": "",
+          "side": "left"
+        },
+        {
+          "kind": "heading",
+          "text": "Resources for you and those you care for",
+          "display": "block",
+          "level": "h4",
+          "children": [
+            {
+              "kind": "cta",
+              "text": "Resources for you and those you care for",
+              "display": "inline",
+              "href": "/fluenz/resources.html#Support-resources-item-8a69880a4e-tab",
+              "absHref": "https://www.myastrazeneca.co.uk/fluenz/resources.html#Support-resources-item-8a69880a4e-tab",
+              "classes": "cmp-teaser__title-link",
+              "children": [
+                {
+                  "kind": "heading",
+                  "text": "Resources for you and those you care for",
+                  "display": "block",
+                  "level": "h4",
+                  "sep": ""
+                }
+              ],
+              "sep": ""
+            }
+          ],
+          "sep": ""
+        },
+        {
+          "kind": "paragraph",
+          "text": "Explore a suite of print and digital resources for the teams delivering the childhood flu National Immunisation Programme. These materials are designed to support you in administering the Fluenz nasal spray vaccine in schools and practices and help you provide more information for parents and carers. Access supportive resources below.",
+          "display": "block",
+          "sep": " "
+        },
+        {
+          "kind": "cta",
+          "text": "For You",
+          "display": "inline-block",
+          "href": "/fluenz/resources.html#Support-resources-item-8a69880a4e-tab",
+          "absHref": "https://www.myastrazeneca.co.uk/fluenz/resources.html#Support-resources-item-8a69880a4e-tab",
+          "classes": "cmp-teaser__action-link",
+          "buttonLike": true,
+          "sep": " "
+        },
+        {
+          "kind": "cta",
+          "text": "For those you care for",
+          "display": "inline-block",
+          "href": "/fluenz/resources.html#Support-resources-item-c9b16fdb48-tab",
+          "absHref": "https://www.myastrazeneca.co.uk/fluenz/resources.html#Support-resources-item-c9b16fdb48-tab",
+          "classes": "cmp-teaser__action-link",
+          "buttonLike": true,
+          "sep": " "
+        }
+      ],
+      "orderedVerified": true,
+      "tiles": [
+        {
+          "range": [
+            0,
+            1
+          ],
+          "row": 0,
+          "width": 0.49
+        },
+        {
+          "range": [
+            1,
+            5
+          ],
+          "row": 0,
+          "width": 0.51
+        }
+      ],
+      "measure": 1153
+    },
+    {
+      "slot": "s08",
+      "rootTag": "div",
+      "rootClass": "container responsivegrid aem-GridColumn aem-GridColumn--default--12",
+      "visibleText": "Website for parents and carers Discover this parent and carer website, which provides public facing information on the childhood flu National Immunisation Programme. Visit the website Administration video Watch a 5-minute video demonstrating how to administer the Fluenz nasal spray vaccine to children. Watch the video Fluenz administration resources Access and download resources covering the storage and administration of the Fluenz nasal spray vaccine. Access now Stickers Order stickers which children can receive after they are vaccinated. Order materials Parent and carer leaflet Order informative leaflets in a range of languages for parents and carers on why the flu vaccine matters. Order now Get in touch to learn more The AZExchange team can support you in delivering the childhood flu National Immunisation Programme. Fill out our contact form to request a call back. Request a call back first second",
+      "headings": [
+        {
+          "level": "h4",
+          "text": "Website for parents and carers"
+        },
+        {
+          "level": "h4",
+          "text": "Administration video"
+        },
+        {
+          "level": "h4",
+          "text": "Fluenz administration resources"
+        },
+        {
+          "level": "h4",
+          "text": "Stickers"
+        },
+        {
+          "level": "h4",
+          "text": "Parent and carer leaflet"
+        },
+        {
+          "level": "h4",
+          "text": "Get in touch to learn more"
+        }
+      ],
+      "paragraphs": [
+        "Discover this parent and carer website, which provides public facing information on the childhood flu National Immunisation Programme.",
+        "Watch a 5-minute video demonstrating how to administer the Fluenz nasal spray vaccine to children.",
+        "Access and download resources covering the storage and administration of the Fluenz nasal spray vaccine.",
+        "Order stickers which children can receive after they are vaccinated.",
+        "Order informative leaflets in a range of languages for parents and carers on why the flu vaccine matters.",
+        "The AZExchange team can support you in delivering the childhood flu National Immunisation Programme. Fill out our contact form to request a call back."
+      ],
+      "listItems": [
+        "first",
+        "second"
+      ],
+      "ctas": [
+        {
+          "text": "Visit the website",
+          "href": "https://www.sharegoodtimesnotflu.co.uk",
+          "absHref": "https://www.sharegoodtimesnotflu.co.uk/",
+          "classes": "cmp-masterlist__item-cta-link"
+        },
+        {
+          "text": "Watch the video",
+          "href": "/fluenz/about-fluenz.html#fluenz-administration-video",
+          "absHref": "https://www.myastrazeneca.co.uk/fluenz/about-fluenz.html#fluenz-administration-video",
+          "classes": "cmp-masterlist__item-cta-link"
+        },
+        {
+          "text": "Access now",
+          "href": "/fluenz/resources.html#Support-resources-item-8a69880a4e-tab",
+          "absHref": "https://www.myastrazeneca.co.uk/fluenz/resources.html#Support-resources-item-8a69880a4e-tab",
+          "classes": "cmp-masterlist__item-cta-link"
+        },
+        {
+          "text": "Order materials",
+          "href": "/fluenz/resources.html#Support-resources-item-4feca7adb5-tab",
+          "absHref": "https://www.myastrazeneca.co.uk/fluenz/resources.html#Support-resources-item-4feca7adb5-tab",
+          "classes": "cmp-masterlist__item-cta-link"
+        },
+        {
+          "text": "Order now",
+          "href": "/fluenz/resources.html#Support-resources-item-4feca7adb5-tab",
+          "absHref": "https://www.myastrazeneca.co.uk/fluenz/resources.html#Support-resources-item-4feca7adb5-tab",
+          "classes": "cmp-masterlist__item-cta-link"
+        },
+        {
+          "text": "Request a call back",
+          "href": "mailto:azexchangeuk@astrazeneca.com",
+          "absHref": "mailto:azexchangeuk@astrazeneca.com",
+          "classes": "cmp-masterlist__item-cta-link"
+        }
+      ],
+      "images": [
+        {
+          "currentSrc": "https://www.myastrazeneca.co.uk/content/dam/intelligentcontent/portals/hcp/gb/en/images/fluenz/homepage/desktop-laptop-banner.png",
+          "alt": "Desktop",
+          "w": 386,
+          "h": 208,
+          "background": true
+        },
+        {
+          "currentSrc": "https://www.myastrazeneca.co.uk/content/dam/intelligentcontent/portals/hcp/gb/en/images/fluenz/homepage/women-meeting.png",
+          "alt": "Women",
+          "w": 386,
+          "h": 208,
+          "background": true
+        },
+        {
+          "currentSrc": "https://www.myastrazeneca.co.uk/content/dam/intelligentcontent/portals/hcp/gb/en/images/fluenz/homepage/implementation-pack.png",
+          "alt": "Implementation-pack",
+          "w": 386,
+          "h": 208,
+          "background": true
+        },
+        {
+          "currentSrc": "https://www.myastrazeneca.co.uk/content/dam/intelligentcontent/portals/hcp/gb/en/images/fluenz/supportive-resources/Photo_of_sticker_sheet.png",
+          "alt": "Stickers",
+          "w": 386,
+          "h": 208,
+          "background": true
+        },
+        {
+          "currentSrc": "https://www.myastrazeneca.co.uk/content/dam/intelligentcontent/portals/hcp/gb/en/images/fluenz/homepage/parent-and-carer.png",
+          "alt": "parent-and-carer",
+          "w": 386,
+          "h": 208,
+          "background": true
+        },
+        {
+          "currentSrc": "https://www.myastrazeneca.co.uk/content/dam/intelligentcontent/portals/hcp/gb/en/images/fluenz/homepage/get-into-touch.png",
+          "alt": "Get-in-Touch",
+          "w": 386,
+          "h": 208,
+          "background": true
+        }
+      ],
+      "formControls": [],
+      "leftovers": [],
+      "ordered": [
+        {
+          "kind": "heading",
+          "text": "Website for parents and carers",
+          "display": "block",
+          "level": "h4",
+          "sep": ""
+        },
+        {
+          "kind": "image",
+          "currentSrc": "https://www.myastrazeneca.co.uk/content/dam/intelligentcontent/portals/hcp/gb/en/images/fluenz/homepage/desktop-laptop-banner.png",
+          "alt": "Desktop",
+          "background": true,
+          "sep": "",
+          "side": null
+        },
+        {
+          "kind": "paragraph",
+          "text": "Discover this parent and carer website, which provides public facing information on the childhood flu National Immunisation Programme.",
+          "display": "block",
+          "sep": " "
+        },
+        {
+          "kind": "cta",
+          "text": "Visit the website",
+          "display": "flex",
+          "href": "https://www.sharegoodtimesnotflu.co.uk",
+          "absHref": "https://www.sharegoodtimesnotflu.co.uk/",
+          "classes": "cmp-masterlist__item-cta-link",
+          "sep": " "
+        },
+        {
+          "kind": "heading",
+          "text": "Administration video",
+          "display": "block",
+          "level": "h4",
+          "sep": " "
+        },
+        {
+          "kind": "image",
+          "currentSrc": "https://www.myastrazeneca.co.uk/content/dam/intelligentcontent/portals/hcp/gb/en/images/fluenz/homepage/women-meeting.png",
+          "alt": "Women",
+          "background": true,
+          "sep": "",
+          "side": null
+        },
+        {
+          "kind": "paragraph",
+          "text": "Watch a 5-minute video demonstrating how to administer the Fluenz nasal spray vaccine to children.",
+          "display": "block",
+          "sep": " "
+        },
+        {
+          "kind": "cta",
+          "text": "Watch the video",
+          "display": "flex",
+          "href": "/fluenz/about-fluenz.html#fluenz-administration-video",
+          "absHref": "https://www.myastrazeneca.co.uk/fluenz/about-fluenz.html#fluenz-administration-video",
+          "classes": "cmp-masterlist__item-cta-link",
+          "sep": " "
+        },
+        {
+          "kind": "heading",
+          "text": "Fluenz administration resources",
+          "display": "block",
+          "level": "h4",
+          "sep": " "
+        },
+        {
+          "kind": "image",
+          "currentSrc": "https://www.myastrazeneca.co.uk/content/dam/intelligentcontent/portals/hcp/gb/en/images/fluenz/homepage/implementation-pack.png",
+          "alt": "Implementation-pack",
+          "background": true,
+          "sep": "",
+          "side": null
+        },
+        {
+          "kind": "paragraph",
+          "text": "Access and download resources covering the storage and administration of the Fluenz nasal spray vaccine.",
+          "display": "block",
+          "sep": " "
+        },
+        {
+          "kind": "cta",
+          "text": "Access now",
+          "display": "flex",
+          "href": "/fluenz/resources.html#Support-resources-item-8a69880a4e-tab",
+          "absHref": "https://www.myastrazeneca.co.uk/fluenz/resources.html#Support-resources-item-8a69880a4e-tab",
+          "classes": "cmp-masterlist__item-cta-link",
+          "sep": " "
+        },
+        {
+          "kind": "heading",
+          "text": "Stickers",
+          "display": "block",
+          "level": "h4",
+          "sep": " "
+        },
+        {
+          "kind": "image",
+          "currentSrc": "https://www.myastrazeneca.co.uk/content/dam/intelligentcontent/portals/hcp/gb/en/images/fluenz/supportive-resources/Photo_of_sticker_sheet.png",
+          "alt": "Stickers",
+          "background": true,
+          "sep": "",
+          "side": null
+        },
+        {
+          "kind": "paragraph",
+          "text": "Order stickers which children can receive after they are vaccinated.",
+          "display": "block",
+          "sep": " "
+        },
+        {
+          "kind": "cta",
+          "text": "Order materials",
+          "display": "flex",
+          "href": "/fluenz/resources.html#Support-resources-item-4feca7adb5-tab",
+          "absHref": "https://www.myastrazeneca.co.uk/fluenz/resources.html#Support-resources-item-4feca7adb5-tab",
+          "classes": "cmp-masterlist__item-cta-link",
+          "sep": " "
+        },
+        {
+          "kind": "heading",
+          "text": "Parent and carer leaflet",
+          "display": "block",
+          "level": "h4",
+          "sep": " "
+        },
+        {
+          "kind": "image",
+          "currentSrc": "https://www.myastrazeneca.co.uk/content/dam/intelligentcontent/portals/hcp/gb/en/images/fluenz/homepage/parent-and-carer.png",
+          "alt": "parent-and-carer",
+          "background": true,
+          "sep": "",
+          "side": null
+        },
+        {
+          "kind": "paragraph",
+          "text": "Order informative leaflets in a range of languages for parents and carers on why the flu vaccine matters.",
+          "display": "block",
+          "sep": " "
+        },
+        {
+          "kind": "cta",
+          "text": "Order now",
+          "display": "flex",
+          "href": "/fluenz/resources.html#Support-resources-item-4feca7adb5-tab",
+          "absHref": "https://www.myastrazeneca.co.uk/fluenz/resources.html#Support-resources-item-4feca7adb5-tab",
+          "classes": "cmp-masterlist__item-cta-link",
+          "sep": " "
+        },
+        {
+          "kind": "heading",
+          "text": "Get in touch to learn more",
+          "display": "block",
+          "level": "h4",
+          "sep": " "
+        },
+        {
+          "kind": "image",
+          "currentSrc": "https://www.myastrazeneca.co.uk/content/dam/intelligentcontent/portals/hcp/gb/en/images/fluenz/homepage/get-into-touch.png",
+          "alt": "Get-in-Touch",
+          "background": true,
+          "sep": "",
+          "side": null
+        },
+        {
+          "kind": "paragraph",
+          "text": "The AZExchange team can support you in delivering the childhood flu National Immunisation Programme. Fill out our contact form to request a call back.",
+          "display": "block",
+          "sep": " "
+        },
+        {
+          "kind": "cta",
+          "text": "Request a call back",
+          "display": "flex",
+          "href": "mailto:azexchangeuk@astrazeneca.com",
+          "absHref": "mailto:azexchangeuk@astrazeneca.com",
+          "classes": "cmp-masterlist__item-cta-link",
+          "sep": " "
+        },
+        {
+          "kind": "listItem",
+          "text": "first",
+          "display": "flex",
+          "small": true,
+          "list": 0,
+          "listTop": 2842,
+          "listBottom": 2930,
+          "sep": " "
+        },
+        {
+          "kind": "listItem",
+          "text": "second",
+          "display": "flex",
+          "small": true,
+          "list": 0,
+          "listTop": 2842,
+          "listBottom": 2930,
+          "sep": " "
+        }
+      ],
+      "orderedVerified": true,
+      "measure": 1178,
+      "row": 3,
+      "behaviour": {
+        "tabs": {
+          "labels": [
+            "first",
+            "second"
+          ],
+          "visible": true,
+          "list": [
+            24,
+            26
+          ],
+          "panels": [
+            [
+              0,
+              12
+            ],
+            [
+              12,
+              24
+            ]
+          ],
+          "columns": 1
+        }
+      }
+    },
+    {
+      "slot": "s09",
+      "rootTag": "div",
+      "rootClass": "container responsivegrid aem-GridColumn aem-GridColumn--default--12",
+      "visibleText": "Get in touch Request a call back from a member of the AZExchange team to access further immunisation support. Contact form Sign up for more information Stay up-to-date with the latest promotional and non-promotional service and product information. Consent to communication",
+      "headings": [],
+      "paragraphs": [
+        "Get in touch",
+        "Request a call back from a member of the AZExchange team to access further immunisation support.",
+        "Sign up for more information",
+        "Stay up-to-date with the latest promotional and non-promotional service and product information."
+      ],
+      "listItems": [],
+      "ctas": [
+        {
+          "text": "Contact form",
+          "href": "/contact-us.html",
+          "absHref": "https://www.myastrazeneca.co.uk/contact-us.html",
+          "classes": "cmp-masterlist__item-cta-link"
+        },
+        {
+          "text": "Consent to communication",
+          "href": "/contact-us.html",
+          "absHref": "https://www.myastrazeneca.co.uk/contact-us.html",
+          "classes": "cmp-masterlist__item-cta-link"
+        }
+      ],
+      "images": [],
+      "formControls": [],
+      "leftovers": [],
+      "ordered": [
+        {
+          "kind": "paragraph",
+          "text": "Get in touch",
+          "display": "block",
+          "sep": ""
+        },
+        {
+          "kind": "paragraph",
+          "text": "Request a call back from a member of the AZExchange team to access further immunisation support.",
+          "display": "block",
+          "sep": " "
+        },
+        {
+          "kind": "cta",
+          "text": "Contact form",
+          "display": "flex",
+          "href": "/contact-us.html",
+          "absHref": "https://www.myastrazeneca.co.uk/contact-us.html",
+          "classes": "cmp-masterlist__item-cta-link",
+          "sep": " "
+        },
+        {
+          "kind": "paragraph",
+          "text": "Sign up for more information",
+          "display": "block",
+          "sep": " "
+        },
+        {
+          "kind": "paragraph",
+          "text": "Stay up-to-date with the latest promotional and non-promotional service and product information.",
+          "display": "block",
+          "sep": " "
+        },
+        {
+          "kind": "cta",
+          "text": "Consent to communication",
+          "display": "flex",
+          "href": "/contact-us.html",
+          "absHref": "https://www.myastrazeneca.co.uk/contact-us.html",
+          "classes": "cmp-masterlist__item-cta-link",
+          "sep": " "
+        }
+      ],
+      "orderedVerified": true,
+      "tiles": [
+        {
+          "range": [
+            0,
+            3
+          ],
+          "row": 0,
+          "width": 0.5
+        },
+        {
+          "range": [
+            3,
+            6
+          ],
+          "row": 0,
+          "width": 0.5
+        }
+      ],
+      "align": "center",
+      "measure": 1063
+    },
+    {
+      "slot": "s10",
+      "rootTag": "div",
+      "rootClass": "container responsivegrid container--fixed aem-GridColumn aem-GridColumn--default--12",
+      "visibleText": "Abbreviations and References Fluenz Trivalent nasal spray suspension Influenza vaccine (live, nasal). Summary of Product Characteristics. Accessed July 2025. Available at: https://www.medicines.org.uk/emc/product/15790/smpc GB-68522 | June 2025",
+      "headings": [
+        {
+          "level": "h4",
+          "text": "Abbreviations and References"
+        }
+      ],
+      "paragraphs": [
+        "GB-68522 | June 2025"
+      ],
+      "listItems": [
+        "Fluenz Trivalent nasal spray suspension Influenza vaccine (live, nasal). Summary of Product Characteristics. Accessed July 2025. Available at: https://www.medicines.org.uk/emc/product/15790/smpc"
+      ],
+      "ctas": [
+        {
+          "text": "https://www.medicines.org.uk/emc/product/15790/smpc",
+          "href": "https://www.medicines.org.uk/emc/product/15790/smpc",
+          "absHref": "https://www.medicines.org.uk/emc/product/15790/smpc",
+          "classes": ""
+        }
+      ],
+      "images": [],
+      "formControls": [],
+      "leftovers": [],
+      "ordered": [
+        {
+          "kind": "heading",
+          "text": "Abbreviations and References",
+          "display": "block",
+          "level": "h4",
+          "sep": ""
+        },
+        {
+          "kind": "listItem",
+          "text": "Fluenz Trivalent nasal spray suspension Influenza vaccine (live, nasal). Summary of Product Characteristics. Accessed July 2025. Available at: https://www.medicines.org.uk/emc/product/15790/smpc",
+          "display": "list-item",
+          "small": true,
+          "list": 0,
+          "listTop": 2985,
+          "listBottom": 3021,
+          "children": [
+            {
+              "kind": "text",
+              "text": "Fluenz Trivalent nasal spray suspension Influenza vaccine (live, nasal). Summary of Product Characteristics. Accessed July 2025. Available at:",
+              "parentTag": "li",
+              "parentClass": "",
+              "sep": ""
+            },
+            {
+              "kind": "cta",
+              "text": "https://www.medicines.org.uk/emc/product/15790/smpc",
+              "display": "inline",
+              "href": "https://www.medicines.org.uk/emc/product/15790/smpc",
+              "absHref": "https://www.medicines.org.uk/emc/product/15790/smpc",
+              "classes": "",
+              "sep": " "
+            }
+          ],
+          "sep": " "
+        },
+        {
+          "kind": "paragraph",
+          "text": "GB-68522 | June 2025",
+          "display": "block",
+          "sep": " "
+        }
+      ],
+      "orderedVerified": true,
+      "measure": 1180,
+      "behaviour": {
+        "accordion": {
+          "items": [
+            {
+              "head": [
+                0,
+                1
+              ],
+              "panel": [
+                1,
+                2
+              ]
+            }
+          ],
+          "one": true
+        }
+      }
+    },
+    {
+      "slot": "s11",
+      "rootTag": "div",
+      "rootClass": "cmp-container",
+      "visibleText": "Adverse events should be reported. Reporting forms and information can be found at www.mhra.gov.uk/yellowcard or search for MHRA Yellow Card in the Google Play or Apple App Store. Adverse events should also be reported to AstraZeneca by visiting https://contactazmedical.astrazeneca.com/ or by calling ‌‌‌0‌‌‌8‌‌‌‌‌0‌‌‌‌0‌‌‌ ‌‌7‌‌‌‌‌‌8‌‌‌3‌‌‌ ‌‌0‌‌‌‌‌0‌‌‌‌3‌‌‌‌3‌‌‌.",
+      "headings": [],
+      "paragraphs": [
+        "Adverse events should be reported. Reporting forms and information can be found at www.mhra.gov.uk/yellowcard or search for MHRA Yellow Card in the Google Play or Apple App Store. Adverse events should also be reported to AstraZeneca by visiting https://contactazmedical.astrazeneca.com/ or by calling ‌‌‌0‌‌‌8‌‌‌‌‌0‌‌‌‌0‌‌‌ ‌‌7‌‌‌‌‌‌8‌‌‌3‌‌‌ ‌‌0‌‌‌‌‌0‌‌‌‌3‌‌‌‌3‌‌‌."
+      ],
+      "listItems": [],
+      "ctas": [
+        {
+          "text": "www.mhra.gov.uk/yellowcard",
+          "href": "https://yellowcard.mhra.gov.uk/",
+          "absHref": "https://yellowcard.mhra.gov.uk/",
+          "classes": ""
+        },
+        {
+          "text": "https://contactazmedical.astrazeneca.com/",
+          "href": "https://contactazmedical.astrazeneca.com/",
+          "absHref": "https://contactazmedical.astrazeneca.com/",
+          "classes": ""
+        }
+      ],
+      "images": [],
+      "formControls": [],
+      "leftovers": [],
+      "ordered": [
+        {
+          "kind": "paragraph",
+          "text": "Adverse events should be reported. Reporting forms and information can be found at www.mhra.gov.uk/yellowcard or search for MHRA Yellow Card in the Google Play or Apple App Store. Adverse events should also be reported to AstraZeneca by visiting https://contactazmedical.astrazeneca.com/ or by calling ‌‌‌0‌‌‌8‌‌‌‌‌0‌‌‌‌0‌‌‌ ‌‌7‌‌‌‌‌‌8‌‌‌3‌‌‌ ‌‌0‌‌‌‌‌0‌‌‌‌3‌‌‌‌3‌‌‌.",
+          "display": "block",
+          "children": [
+            {
+              "kind": "text",
+              "text": "Adverse events should be reported. Reporting forms and information can be found at",
+              "parentTag": "b",
+              "parentClass": "",
+              "marks": [
+                "strong"
+              ],
+              "sep": ""
+            },
+            {
+              "kind": "cta",
+              "text": "www.mhra.gov.uk/yellowcard",
+              "display": "inline",
+              "href": "https://yellowcard.mhra.gov.uk/",
+              "absHref": "https://yellowcard.mhra.gov.uk/",
+              "classes": "",
+              "sep": " "
+            },
+            {
+              "kind": "text",
+              "text": "or search for MHRA Yellow Card in the Google Play or Apple App Store. Adverse events should also be reported to AstraZeneca by visiting",
+              "parentTag": "b",
+              "parentClass": "",
+              "marks": [
+                "strong"
+              ],
+              "sep": " "
+            },
+            {
+              "kind": "cta",
+              "text": "https://contactazmedical.astrazeneca.com/",
+              "display": "inline",
+              "href": "https://contactazmedical.astrazeneca.com/",
+              "absHref": "https://contactazmedical.astrazeneca.com/",
+              "classes": "",
+              "sep": " "
+            },
+            {
+              "kind": "text",
+              "text": "or by calling ‌‌",
+              "parentTag": "b",
+              "parentClass": "",
+              "marks": [
+                "strong"
+              ],
+              "sep": " "
+            },
+            {
+              "kind": "text",
+              "text": "‌0‌‌‌8‌‌‌‌‌0‌‌‌‌0‌‌‌ ‌‌7‌‌‌‌‌‌8‌‌‌3‌‌‌ ‌‌0‌‌‌‌‌0‌‌‌‌3‌‌‌‌3‌‌‌",
+              "parentTag": "span",
+              "parentClass": "nowrap",
+              "marks": [
+                "strong"
+              ],
+              "sep": ""
+            },
+            {
+              "kind": "text",
+              "text": ".",
+              "parentTag": "span",
+              "parentClass": "",
+              "marks": [
+                "strong"
+              ],
+              "sep": ""
+            }
+          ],
+          "sep": "",
+          "anchor": "adverse-event"
+        }
+      ],
+      "orderedVerified": true,
+      "align": "center",
+      "measure": 919
+    }
+  ],
+  "embeds": [],
+  "altFlags": []
+}

@@ -1,37 +1,123 @@
-.hero-container .hero-wrapper {
-  max-width: unset;
-  padding: 0;
+/* hero — kit M3 Home Hero Branded: 574px copy column, 32px gap, 574px image on the platinum band */
+.hero-container:has(.hero.branded) {
+  background-color: var(--palette-light-band-bg);
 }
 
-.hero {
-  position: relative;
-  padding: 40px 24px;
-  min-height: 300px;
+.hero .hero-panel {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 40px 32px;
+  align-items: start;
 }
 
-.hero h1 {
-  max-width: 1200px;
-  margin-left: auto;
-  margin-right: auto;
-  color: var(--background-color);
+.hero .hero-media {
+  width: calc(100% + 2 * var(--layout-mobile-gutter));
+  max-width: none;
+  margin-inline: calc(-1 * var(--layout-mobile-gutter));
 }
 
-.hero picture {
-  position: absolute;
-  z-index: -1;
-  inset: 0;
-  object-fit: cover;
-  box-sizing: border-box;
+.hero .hero-media p {
+  margin: 0;
+  line-height: 0;
 }
 
-.hero img {
-  object-fit: cover;
+.hero .hero-media picture,
+.hero .hero-media img {
+  display: block;
   width: 100%;
-  height: 100%;
+  max-height: 520px;
+}
+
+/* the product logo heading: its images only; the heading keeps the display size of the
+   source, which sets the line box the linked logos sit in */
+.hero .hero-logo :is(h1, h2, h3, h4, h5, h6) {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin: 0 0 16px;
+  font-family: var(--type-heading-family);
+  font-size: var(--type-mobile-display-font-size);
+  font-weight: var(--type-display-font-weight);
+  line-height: var(--type-mobile-display-line-height);
+}
+
+.hero .hero-logo picture {
+  display: contents;
+}
+
+.hero .hero-logo img {
+  display: inline;
+  max-width: 271px;
+  height: auto;
+}
+
+.hero .hero-logo a:any-link {
+  color: var(--palette-heading-fg);
+}
+
+/* the headline takes the display role at every width (kit Figma type) */
+.hero .hero-copy :is(h1, h2) {
+  margin: 0 0 24px;
+  font-family: var(--type-heading-family);
+  font-size: var(--type-display-font-size);
+  font-weight: var(--type-display-font-weight);
+  line-height: var(--type-display-line-height);
+  color: var(--palette-heading-fg);
+}
+
+/* a sub-heading under the headline reads as the 16px body line */
+.hero .hero-copy :is(h3, h4, h5, h6) {
+  font-family: var(--type-family);
+  font-size: var(--type-body-font-size);
+  font-weight: var(--type-body-font-weight);
+  line-height: var(--type-body-line-height);
+  color: var(--palette-body-fg);
+}
+
+.hero .hero-copy p {
+  margin: 0 0 16px;
+  font-family: var(--type-family);
+  font-size: var(--type-body-font-size);
+  font-weight: var(--type-body-font-weight);
+  line-height: var(--type-body-line-height);
+  color: var(--palette-body-fg);
 }
 
 @media (width >= 900px) {
-  .hero {
-    padding: 40px 32px;
+  .hero .hero-panel {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto 1fr;
+  }
+
+  .hero .hero-logo {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .hero .hero-copy {
+    grid-column: 1;
+    grid-row: 2;
+  }
+
+  .hero .hero-panel:not(:has(.hero-logo)) .hero-copy {
+    grid-row: 1 / span 2;
+  }
+
+  .hero .hero-media {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+    width: 100%;
+    max-width: 100%;
+    margin-inline: 0;
+  }
+
+  .hero .hero-media img {
+    object-fit: contain;
+    object-position: right top;
+  }
+
+  .hero .hero-logo :is(h1, h2, h3, h4, h5, h6) {
+    font-size: var(--type-display-font-size);
+    line-height: var(--type-display-line-height);
   }
 }

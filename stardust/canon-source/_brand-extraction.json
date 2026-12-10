@@ -1,0 +1,1688 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:reskin/figma-donor.mjs",
+    "writtenAt": "2026-12-10T07:55:05Z",
+    "readArtifacts": [
+      "stardust/canon-source/foundation/",
+      "stardust/reskin/donor-tokens.json",
+      "stardust/reskin/curation-rules.json"
+    ],
+    "synthesizedInputs": [],
+    "note": "DESCRIPTIVE capture of a Figma design system (REST), not browser-rendered"
+  },
+  "site": null,
+  "origins": [
+    {
+      "origin": "https://www.figma.com/design/zxQQTIE6G89gdm9c2gFgCd?node-id=240-2291",
+      "role": "design-source",
+      "pagesCaptured": 90,
+      "contributedSignals": [
+        "palette",
+        "type",
+        "motifs"
+      ]
+    }
+  ],
+  "logo": null,
+  "palette": [
+    {
+      "role": "pageBg, darkBandFg",
+      "value": "#ffffff",
+      "occurrences": 995,
+      "sourceSelectors": [],
+      "sources": [
+        "232:1172",
+        "232:1460",
+        "232:1727",
+        "232:1730",
+        "232:1735"
+      ],
+      "usedAs": [
+        "background",
+        "text",
+        "border"
+      ]
+    },
+    {
+      "role": "lightBandBg, tableStripeBg",
+      "value": "#ebefee",
+      "occurrences": 372,
+      "sourceSelectors": [],
+      "sources": [
+        "232:1173",
+        "232:1736",
+        "30:423",
+        "208:76",
+        "1267:28166"
+      ],
+      "usedAs": [
+        "background"
+      ]
+    },
+    {
+      "role": "unassigned",
+      "value": "#b2b4b4",
+      "occurrences": 14,
+      "sourceSelectors": [],
+      "sources": [
+        "I232:1173;11974:36428",
+        "I232:1173;11974:36684",
+        "I232:1736;11974:36428",
+        "I232:1736;11974:36684",
+        "I30:423;11974:36428"
+      ],
+      "usedAs": [
+        "text"
+      ]
+    },
+    {
+      "role": "unassigned",
+      "value": "#3c4242",
+      "occurrences": 152,
+      "sourceSelectors": [],
+      "sources": [
+        "I232:1173;11974:36427",
+        "I232:1173;11974:36429",
+        "I232:1736;11974:36427",
+        "I232:1736;11974:36429",
+        "I30:423;11974:36427"
+      ],
+      "usedAs": [
+        "background",
+        "text",
+        "border"
+      ]
+    },
+    {
+      "role": "unassigned",
+      "value": "#c4cfcd",
+      "occurrences": 92,
+      "sourceSelectors": [],
+      "sources": [
+        "I232:1173;11974:36821;11974:36690",
+        "I232:1173;11974:36821;11974:36691",
+        "I232:1173;11974:36821;11974:36692",
+        "I232:1173;11974:36821;11974:36693",
+        "I232:1173;11974:36821;11974:36694"
+      ],
+      "usedAs": [
+        "background"
+      ]
+    },
+    {
+      "role": "unassigned",
+      "value": "#8d8f8f",
+      "occurrences": 23,
+      "sourceSelectors": [],
+      "sources": [
+        "I232:1173;11974:36467",
+        "232:1471",
+        "I232:1736;11974:36467",
+        "I30:423;11974:36467",
+        "208:81"
+      ],
+      "usedAs": [
+        "text"
+      ]
+    },
+    {
+      "role": "accent, linkHoverFg",
+      "value": "#d0006f",
+      "occurrences": 954,
+      "sourceSelectors": [],
+      "sources": [
+        "232:1175",
+        "232:1737",
+        "30:426",
+        "30:547",
+        "I2296:27815;1825:21860"
+      ],
+      "usedAs": [
+        "background",
+        "text",
+        "border"
+      ]
+    },
+    {
+      "role": "unassigned",
+      "value": "#000000",
+      "occurrences": 134,
+      "sourceSelectors": [],
+      "sources": [
+        "232:1177",
+        "232:1180",
+        "232:1183",
+        "232:1199",
+        "232:1335"
+      ],
+      "usedAs": [
+        "background",
+        "text",
+        "border"
+      ]
+    },
+    {
+      "role": "unassigned",
+      "value": "#250e62",
+      "occurrences": 4,
+      "sourceSelectors": [],
+      "sources": [
+        "232:1185",
+        "232:1189",
+        "232:1190",
+        "232:1191"
+      ],
+      "usedAs": [
+        "background"
+      ]
+    },
+    {
+      "role": "unassigned",
+      "value": "#2cccd3",
+      "occurrences": 1,
+      "sourceSelectors": [],
+      "sources": [
+        "232:1187"
+      ],
+      "usedAs": [
+        "background"
+      ]
+    },
+    {
+      "role": "unassigned",
+      "value": "#f8485e",
+      "occurrences": 1,
+      "sourceSelectors": [],
+      "sources": [
+        "232:1188"
+      ],
+      "usedAs": [
+        "background"
+      ]
+    },
+    {
+      "role": "unassigned",
+      "value": "#52bbb5",
+      "occurrences": 2,
+      "sourceSelectors": [],
+      "sources": [
+        "232:1193",
+        "232:1194"
+      ],
+      "usedAs": [
+        "background"
+      ]
+    },
+    {
+      "role": "unassigned",
+      "value": "#fbb800",
+      "occurrences": 9,
+      "sourceSelectors": [],
+      "sources": [
+        "232:1195",
+        "232:1278",
+        "232:1279",
+        "232:1280",
+        "232:1281"
+      ],
+      "usedAs": [
+        "background"
+      ]
+    },
+    {
+      "role": "unassigned",
+      "value": "#1e1e1c",
+      "occurrences": 169,
+      "sourceSelectors": [],
+      "sources": [
+        "232:1202",
+        "232:1203",
+        "232:1204",
+        "232:1205",
+        "232:1206"
+      ],
+      "usedAs": [
+        "background"
+      ]
+    },
+    {
+      "role": "unassigned",
+      "value": "#ef426f",
+      "occurrences": 1,
+      "sourceSelectors": [],
+      "sources": [
+        "232:1288"
+      ],
+      "usedAs": [
+        "background"
+      ]
+    },
+    {
+      "role": "unassigned",
+      "value": "#ff7f32",
+      "occurrences": 1,
+      "sourceSelectors": [],
+      "sources": [
+        "232:1289"
+      ],
+      "usedAs": [
+        "background"
+      ]
+    },
+    {
+      "role": "unassigned",
+      "value": "#4f5050",
+      "occurrences": 35,
+      "sourceSelectors": [],
+      "sources": [
+        "232:1290",
+        "232:1291",
+        "232:1292",
+        "232:1293",
+        "232:1294"
+      ],
+      "usedAs": [
+        "background"
+      ]
+    },
+    {
+      "role": "unassigned",
+      "value": "#003865",
+      "occurrences": 10,
+      "sourceSelectors": [],
+      "sources": [
+        "232:1325",
+        "232:1326",
+        "232:1327",
+        "232:1328",
+        "232:1329"
+      ],
+      "usedAs": [
+        "background"
+      ]
+    },
+    {
+      "role": "unassigned",
+      "value": "#008d95",
+      "occurrences": 2,
+      "sourceSelectors": [],
+      "sources": [
+        "232:1341",
+        "232:1361"
+      ],
+      "usedAs": [
+        "background"
+      ]
+    },
+    {
+      "role": "unassigned",
+      "value": "#5c315e",
+      "occurrences": 2,
+      "sourceSelectors": [],
+      "sources": [
+        "232:1345",
+        "232:1365"
+      ],
+      "usedAs": [
+        "background"
+      ]
+    },
+    {
+      "role": "unassigned",
+      "value": "#cddc29",
+      "occurrences": 2,
+      "sourceSelectors": [],
+      "sources": [
+        "232:1349",
+        "232:1369"
+      ],
+      "usedAs": [
+        "background"
+      ]
+    },
+    {
+      "role": "unassigned",
+      "value": "#009e4d",
+      "occurrences": 2,
+      "sourceSelectors": [],
+      "sources": [
+        "232:1353",
+        "232:1373"
+      ],
+      "usedAs": [
+        "background"
+      ]
+    },
+    {
+      "role": "unassigned",
+      "value": "#272941",
+      "occurrences": 2,
+      "sourceSelectors": [],
+      "sources": [
+        "232:1357",
+        "232:1377"
+      ],
+      "usedAs": [
+        "background"
+      ]
+    },
+    {
+      "role": "unassigned",
+      "value": "#ff0000",
+      "occurrences": 1,
+      "sourceSelectors": [],
+      "sources": [
+        "232:1459"
+      ],
+      "usedAs": [
+        "background"
+      ]
+    },
+    {
+      "role": "unassigned",
+      "value": "#535862",
+      "occurrences": 6,
+      "sourceSelectors": [],
+      "sources": [
+        "232:1465",
+        "232:1466",
+        "232:1467",
+        "232:1468",
+        "232:1469"
+      ],
+      "usedAs": [
+        "background"
+      ]
+    },
+    {
+      "role": "unassigned",
+      "value": "#003a44",
+      "occurrences": 2,
+      "sourceSelectors": [],
+      "sources": [
+        "232:1475",
+        "232:1476"
+      ],
+      "usedAs": [
+        "background"
+      ]
+    },
+    {
+      "role": "unassigned",
+      "value": "#68c6b7",
+      "occurrences": 4,
+      "sourceSelectors": [],
+      "sources": [
+        "232:1478",
+        "232:1479",
+        "232:1484",
+        "232:1485"
+      ],
+      "usedAs": [
+        "background"
+      ]
+    },
+    {
+      "role": "unassigned",
+      "value": "#0b9681",
+      "occurrences": 4,
+      "sourceSelectors": [],
+      "sources": [
+        "232:1480",
+        "232:1481",
+        "232:1482",
+        "232:1483"
+      ],
+      "usedAs": [
+        "background"
+      ]
+    },
+    {
+      "role": "unassigned",
+      "value": "#316169",
+      "occurrences": 52,
+      "sourceSelectors": [],
+      "sources": [
+        "232:1486",
+        "232:1487",
+        "232:1488",
+        "232:1489",
+        "232:1490"
+      ],
+      "usedAs": [
+        "background"
+      ]
+    },
+    {
+      "role": "unassigned",
+      "value": "#ad1f2f",
+      "occurrences": 9,
+      "sourceSelectors": [],
+      "sources": [
+        "232:1539",
+        "232:1540",
+        "232:1541",
+        "232:1542",
+        "232:1543"
+      ],
+      "usedAs": [
+        "background"
+      ]
+    },
+    {
+      "role": "unassigned",
+      "value": "#7299d0",
+      "occurrences": 12,
+      "sourceSelectors": [],
+      "sources": [
+        "232:1546",
+        "232:1547",
+        "232:1548",
+        "232:1549",
+        "232:1550"
+      ],
+      "usedAs": [
+        "background"
+      ]
+    },
+    {
+      "role": "unassigned",
+      "value": "#00a998",
+      "occurrences": 1,
+      "sourceSelectors": [],
+      "sources": [
+        "232:1556"
+      ],
+      "usedAs": [
+        "background"
+      ]
+    },
+    {
+      "role": "unassigned",
+      "value": "#0099db",
+      "occurrences": 1,
+      "sourceSelectors": [],
+      "sources": [
+        "232:1562"
+      ],
+      "usedAs": [
+        "background"
+      ]
+    },
+    {
+      "role": "unassigned",
+      "value": "#673e41",
+      "occurrences": 1,
+      "sourceSelectors": [],
+      "sources": [
+        "232:1563"
+      ],
+      "usedAs": [
+        "background"
+      ]
+    },
+    {
+      "role": "unassigned",
+      "value": "#e63323",
+      "occurrences": 11,
+      "sourceSelectors": [],
+      "sources": [
+        "232:1564",
+        "232:1586",
+        "232:1587",
+        "232:1588",
+        "232:1589"
+      ],
+      "usedAs": [
+        "background"
+      ]
+    },
+    {
+      "role": "unassigned",
+      "value": "#bf371d",
+      "occurrences": 2,
+      "sourceSelectors": [],
+      "sources": [
+        "232:1565",
+        "232:1566"
+      ],
+      "usedAs": [
+        "background"
+      ]
+    },
+    {
+      "role": "unassigned",
+      "value": "#d3d800",
+      "occurrences": 1,
+      "sourceSelectors": [],
+      "sources": [
+        "232:1567"
+      ],
+      "usedAs": [
+        "background"
+      ]
+    },
+    {
+      "role": "unassigned",
+      "value": "#1d1d1b",
+      "occurrences": 18,
+      "sourceSelectors": [],
+      "sources": [
+        "232:1568",
+        "232:1569",
+        "232:1570",
+        "232:1571",
+        "232:1572"
+      ],
+      "usedAs": [
+        "background"
+      ]
+    },
+    {
+      "role": "unassigned",
+      "value": "#ae2573",
+      "occurrences": 4,
+      "sourceSelectors": [],
+      "sources": [
+        "232:1599",
+        "232:1600",
+        "232:1601",
+        "232:1607"
+      ],
+      "usedAs": [
+        "background"
+      ]
+    },
+    {
+      "role": "unassigned",
+      "value": "#00b398",
+      "occurrences": 3,
+      "sourceSelectors": [],
+      "sources": [
+        "232:1603",
+        "232:1604",
+        "232:1605"
+      ],
+      "usedAs": [
+        "background"
+      ]
+    },
+    {
+      "role": "unassigned",
+      "value": "#333f48",
+      "occurrences": 1,
+      "sourceSelectors": [],
+      "sources": [
+        "232:1606"
+      ],
+      "usedAs": [
+        "background"
+      ]
+    },
+    {
+      "role": "unassigned",
+      "value": "#2cd5c4",
+      "occurrences": 2,
+      "sourceSelectors": [],
+      "sources": [
+        "232:1612",
+        "232:1613"
+      ],
+      "usedAs": [
+        "background"
+      ]
+    },
+    {
+      "role": "unassigned",
+      "value": "#f0b323",
+      "occurrences": 9,
+      "sourceSelectors": [],
+      "sources": [
+        "232:1614",
+        "232:1717",
+        "232:1718",
+        "232:1719",
+        "232:1720"
+      ],
+      "usedAs": [
+        "background"
+      ]
+    },
+    {
+      "role": "unassigned",
+      "value": "#f0ab00",
+      "occurrences": 133,
+      "sourceSelectors": [],
+      "sources": [
+        "232:1731",
+        "232:1734",
+        "I339:2021;232:1734",
+        "I339:2189;232:1734",
+        "I339:2222;232:1734"
+      ],
+      "usedAs": [
+        "background",
+        "border"
+      ]
+    },
+    {
+      "role": "headingFg, darkBandBg, focusRing",
+      "value": "#830051",
+      "occurrences": 376,
+      "sourceSelectors": [],
+      "sources": [
+        "232:1733",
+        "118:549",
+        "1097:12532",
+        "118:689",
+        "118:570"
+      ],
+      "usedAs": [
+        "background",
+        "text",
+        "border"
+      ]
+    },
+    {
+      "role": "unassigned",
+      "value": "#2c2f2f",
+      "occurrences": 201,
+      "sourceSelectors": [],
+      "sources": [
+        "30:428",
+        "30:430",
+        "30:432",
+        "30:434",
+        "30:436"
+      ],
+      "usedAs": [
+        "background"
+      ]
+    },
+    {
+      "role": "unassigned",
+      "value": "#d9d9d9",
+      "occurrences": 10,
+      "sourceSelectors": [],
+      "sources": [
+        "767:11344",
+        "I767:12463;767:11344",
+        "I767:12513;767:12463;767:11344",
+        "I767:12733;767:12463;767:11344",
+        "I767:12655;767:12463;767:11344"
+      ],
+      "usedAs": [
+        "background"
+      ]
+    },
+    {
+      "role": "unassigned",
+      "value": "#909898",
+      "occurrences": 191,
+      "sourceSelectors": [],
+      "sources": [
+        "I208:76;439:4295",
+        "I208:76;439:4303",
+        "I1267:28166;439:4339;30:478",
+        "I1267:28166;439:4340",
+        "I1267:28166;439:4341"
+      ],
+      "usedAs": [
+        "background",
+        "text",
+        "border"
+      ]
+    },
+    {
+      "role": "tableHeaderBg",
+      "value": "#9db0ac",
+      "occurrences": 806,
+      "sourceSelectors": [],
+      "sources": [
+        "I208:76;439:4297;439:4305",
+        "I208:76;439:4297;439:4306",
+        "I208:76;439:4297;439:4307",
+        "I208:76;439:4297;439:4308",
+        "I208:76;439:4297;439:4309"
+      ],
+      "usedAs": [
+        "background",
+        "text",
+        "border"
+      ]
+    },
+    {
+      "role": "bodyFg, linkFg",
+      "value": "#4f5555",
+      "occurrences": 3184,
+      "sourceSelectors": [],
+      "sources": [
+        "I208:76;439:4300",
+        "I210:304;439:4300",
+        "210:346",
+        "210:349",
+        "210:352"
+      ],
+      "usedAs": [
+        "background",
+        "text",
+        "border"
+      ]
+    },
+    {
+      "role": "mutedFg",
+      "value": "#626a6a",
+      "occurrences": 766,
+      "sourceSelectors": [],
+      "sources": [
+        "I208:76;439:4301",
+        "I210:304;439:4301",
+        "210:347",
+        "210:353",
+        "210:359"
+      ],
+      "usedAs": [
+        "background",
+        "text",
+        "border"
+      ]
+    },
+    {
+      "role": "unassigned",
+      "value": "#d8dfde",
+      "occurrences": 18,
+      "sourceSelectors": [],
+      "sources": [
+        "208:82",
+        "208:88",
+        "208:94",
+        "208:100",
+        "208:106"
+      ],
+      "usedAs": [
+        "background"
+      ]
+    },
+    {
+      "role": "unassigned",
+      "value": "#e5e6e6",
+      "occurrences": 701,
+      "sourceSelectors": [],
+      "sources": [
+        "210:348",
+        "210:354",
+        "210:360",
+        "1596:27531",
+        "2296:27842"
+      ],
+      "usedAs": [
+        "background",
+        "border"
+      ]
+    },
+    {
+      "role": "unassigned",
+      "value": "#9747ff",
+      "occurrences": 9,
+      "sourceSelectors": [],
+      "sources": [
+        "1825:20756",
+        "354:2368",
+        "354:2382",
+        "1562:26043",
+        "1081:54861"
+      ],
+      "usedAs": [
+        "border"
+      ]
+    },
+    {
+      "role": "unassigned",
+      "value": "#f0fdf4",
+      "occurrences": 3,
+      "sourceSelectors": [],
+      "sources": [
+        "1825:20755",
+        "1825:20757",
+        "2296:27815"
+      ],
+      "usedAs": [
+        "background"
+      ]
+    },
+    {
+      "role": "unassigned",
+      "value": "#15803d",
+      "occurrences": 3,
+      "sourceSelectors": [],
+      "sources": [
+        "1825:20755",
+        "1825:20757",
+        "2296:27815"
+      ],
+      "usedAs": [
+        "border"
+      ]
+    },
+    {
+      "role": "unassigned",
+      "value": "#166534",
+      "occurrences": 9,
+      "sourceSelectors": [],
+      "sources": [
+        "I1825:20751;30:488",
+        "1825:20715",
+        "I1825:21856;30:468",
+        "I1825:20758;30:488",
+        "1825:20759"
+      ],
+      "usedAs": [
+        "background",
+        "text"
+      ]
+    },
+    {
+      "role": "unassigned",
+      "value": "#eef3f7",
+      "occurrences": 2,
+      "sourceSelectors": [],
+      "sources": [
+        "1825:20780",
+        "1825:20777"
+      ],
+      "usedAs": [
+        "background"
+      ]
+    },
+    {
+      "role": "unassigned",
+      "value": "#0070cc",
+      "occurrences": 8,
+      "sourceSelectors": [],
+      "sources": [
+        "1825:20780",
+        "I1825:20781;30:488",
+        "1825:20782",
+        "I1825:21881;30:468",
+        "1825:20777"
+      ],
+      "usedAs": [
+        "background",
+        "text",
+        "border"
+      ]
+    },
+    {
+      "role": "unassigned",
+      "value": "#fafafa",
+      "occurrences": 2,
+      "sourceSelectors": [],
+      "sources": [
+        "1825:20785",
+        "1825:20788"
+      ],
+      "usedAs": [
+        "background"
+      ]
+    },
+    {
+      "role": "unassigned",
+      "value": "#404040",
+      "occurrences": 2,
+      "sourceSelectors": [],
+      "sources": [
+        "1825:20785",
+        "1825:20788"
+      ],
+      "usedAs": [
+        "border"
+      ]
+    },
+    {
+      "role": "unassigned",
+      "value": "#262626",
+      "occurrences": 6,
+      "sourceSelectors": [],
+      "sources": [
+        "I1825:20786;30:488",
+        "1825:20787",
+        "I1825:21889;30:468",
+        "I1825:20789;30:488",
+        "1825:20790"
+      ],
+      "usedAs": [
+        "background",
+        "text"
+      ]
+    },
+    {
+      "role": "unassigned",
+      "value": "#fef2f2",
+      "occurrences": 2,
+      "sourceSelectors": [],
+      "sources": [
+        "1825:20761",
+        "1825:20764"
+      ],
+      "usedAs": [
+        "background"
+      ]
+    },
+    {
+      "role": "unassigned",
+      "value": "#b91c1c",
+      "occurrences": 17,
+      "sourceSelectors": [],
+      "sources": [
+        "1825:20761",
+        "I1825:20762;30:488",
+        "1825:20763",
+        "I1825:21865;30:468",
+        "1825:20764"
+      ],
+      "usedAs": [
+        "background",
+        "text",
+        "border"
+      ]
+    },
+    {
+      "role": "unassigned",
+      "value": "#fefce8",
+      "occurrences": 2,
+      "sourceSelectors": [],
+      "sources": [
+        "1825:20769",
+        "1825:20772"
+      ],
+      "usedAs": [
+        "background"
+      ]
+    },
+    {
+      "role": "unassigned",
+      "value": "#a16207",
+      "occurrences": 8,
+      "sourceSelectors": [],
+      "sources": [
+        "1825:20769",
+        "I1825:20770;30:488",
+        "1825:20771",
+        "I1825:21873;30:468",
+        "1825:20772"
+      ],
+      "usedAs": [
+        "background",
+        "text",
+        "border"
+      ]
+    },
+    {
+      "role": "unassigned",
+      "value": "#ebefee80",
+      "occurrences": 1,
+      "sourceSelectors": [],
+      "sources": [
+        "2296:27798"
+      ],
+      "usedAs": [
+        "background"
+      ]
+    },
+    {
+      "role": "unassigned",
+      "value": "#8a38f5",
+      "occurrences": 18,
+      "sourceSelectors": [],
+      "sources": [
+        "118:612",
+        "772:14572",
+        "537:1873",
+        "537:2235",
+        "339:2264"
+      ],
+      "usedAs": [
+        "border"
+      ]
+    },
+    {
+      "role": "unassigned",
+      "value": "#0000001a",
+      "occurrences": 9,
+      "sourceSelectors": [],
+      "sources": [
+        "434:1203",
+        "502:3028",
+        "502:3926",
+        "1794:17832",
+        "1372:23389"
+      ],
+      "usedAs": [
+        "border"
+      ]
+    },
+    {
+      "role": "unassigned",
+      "value": "#f9fbfa",
+      "occurrences": 157,
+      "sourceSelectors": [],
+      "sources": [
+        "434:1198",
+        "624:6863",
+        "434:1196",
+        "434:1190",
+        "502:3738"
+      ],
+      "usedAs": [
+        "background"
+      ]
+    },
+    {
+      "role": "accentHover",
+      "value": "#f4349a",
+      "occurrences": 6,
+      "sourceSelectors": [],
+      "sources": [
+        "104:1074",
+        "104:1078",
+        "104:1082",
+        "104:1086",
+        "104:1088"
+      ],
+      "usedAs": [
+        "background"
+      ]
+    },
+    {
+      "role": "unassigned",
+      "value": "#9f0457",
+      "occurrences": 6,
+      "sourceSelectors": [],
+      "sources": [
+        "104:1128",
+        "104:1132",
+        "104:1136",
+        "104:1140",
+        "104:1142"
+      ],
+      "usedAs": [
+        "background"
+      ]
+    },
+    {
+      "role": "unassigned",
+      "value": "#f2f2f2",
+      "occurrences": 94,
+      "sourceSelectors": [],
+      "sources": [
+        "104:1182",
+        "104:1186",
+        "104:1190",
+        "104:1194",
+        "104:1196"
+      ],
+      "usedAs": [
+        "background",
+        "border"
+      ]
+    },
+    {
+      "role": "unassigned",
+      "value": "#d0d2d2",
+      "occurrences": 128,
+      "sourceSelectors": [],
+      "sources": [
+        "104:1182",
+        "104:1186",
+        "104:1190",
+        "104:1194",
+        "104:1196"
+      ],
+      "usedAs": [
+        "background",
+        "border"
+      ]
+    },
+    {
+      "role": "border",
+      "value": "#b0b5b5",
+      "occurrences": 650,
+      "sourceSelectors": [],
+      "sources": [
+        "I104:1183;30:462",
+        "104:1184",
+        "I104:1185;11974:36517",
+        "I104:1187;30:462",
+        "104:1188"
+      ],
+      "usedAs": [
+        "background",
+        "text",
+        "border"
+      ]
+    },
+    {
+      "role": "unassigned",
+      "value": "#ffffff00",
+      "occurrences": 12,
+      "sourceSelectors": [],
+      "sources": [
+        "624:6698",
+        "624:6718",
+        "624:6738",
+        "624:6750",
+        "624:6760"
+      ],
+      "usedAs": [
+        "background"
+      ]
+    },
+    {
+      "role": "unassigned",
+      "value": "#656969",
+      "occurrences": 7,
+      "sourceSelectors": [],
+      "sources": [
+        "I768:13640;367:4047;367:4359",
+        "I768:13641;367:4047;367:4359",
+        "I768:13642;367:4047;367:4359",
+        "I768:13684;367:4047;367:4359",
+        "I768:13689;367:4047;367:4359"
+      ],
+      "usedAs": [
+        "text"
+      ]
+    },
+    {
+      "role": "unassigned",
+      "value": "#ffffff01",
+      "occurrences": 35,
+      "sourceSelectors": [],
+      "sources": [
+        "471:12354",
+        "471:12369",
+        "471:12384",
+        "471:12476",
+        "471:12523"
+      ],
+      "usedAs": [
+        "background"
+      ]
+    },
+    {
+      "role": "unassigned",
+      "value": "#333b3d",
+      "occurrences": 1,
+      "sourceSelectors": [],
+      "sources": [
+        "470:196"
+      ],
+      "usedAs": [
+        "text"
+      ]
+    },
+    {
+      "role": "unassigned",
+      "value": "#efedec",
+      "occurrences": 9,
+      "sourceSelectors": [],
+      "sources": [
+        "315:2757",
+        "315:3172",
+        "315:3175",
+        "315:3178",
+        "I339:1437;322:3409;315:2757"
+      ],
+      "usedAs": [
+        "background"
+      ]
+    },
+    {
+      "role": "unassigned",
+      "value": "#eeeeec",
+      "occurrences": 2,
+      "sourceSelectors": [],
+      "sources": [
+        "471:9961",
+        "471:10030"
+      ],
+      "usedAs": [
+        "background"
+      ]
+    },
+    {
+      "role": "unassigned",
+      "value": "#f5f5f5",
+      "occurrences": 20,
+      "sourceSelectors": [],
+      "sources": [
+        "721:111175",
+        "721:111212",
+        "721:111286",
+        "721:111314",
+        "721:111329"
+      ],
+      "usedAs": [
+        "background"
+      ]
+    },
+    {
+      "role": "unassigned",
+      "value": "#00000080",
+      "occurrences": 5,
+      "sourceSelectors": [],
+      "sources": [
+        "I829:10320;232:1745",
+        "I1221:80;232:1745",
+        "I928:318;232:1745",
+        "I1372:27746;829:10320;232:1745",
+        "I1388:27898;928:318;232:1745"
+      ],
+      "usedAs": [
+        "background"
+      ]
+    },
+    {
+      "role": "unassigned",
+      "value": "#efefef",
+      "occurrences": 5,
+      "sourceSelectors": [],
+      "sources": [
+        "I829:10320;232:1746",
+        "I1221:80;232:1746",
+        "I928:318;232:1746",
+        "I1372:27746;829:10320;232:1746",
+        "I1388:27898;928:318;232:1746"
+      ],
+      "usedAs": [
+        "background"
+      ]
+    },
+    {
+      "role": "unassigned",
+      "value": "#f1dae6",
+      "occurrences": 13,
+      "sourceSelectors": [],
+      "sources": [
+        "829:12139",
+        "829:12163",
+        "829:12187",
+        "829:12211",
+        "829:12220"
+      ],
+      "usedAs": [
+        "background"
+      ]
+    },
+    {
+      "role": "overlay",
+      "value": "#3f4444bf",
+      "occurrences": 24,
+      "sourceSelectors": [],
+      "sources": [
+        "239:2230",
+        "124:2129",
+        "215:1132",
+        "239:2042",
+        "239:1910"
+      ],
+      "usedAs": [
+        "background"
+      ]
+    },
+    {
+      "role": "unassigned",
+      "value": "#ffffff99",
+      "occurrences": 2,
+      "sourceSelectors": [],
+      "sources": [
+        "471:14870",
+        "1601:27974"
+      ],
+      "usedAs": [
+        "background"
+      ]
+    },
+    {
+      "role": "unassigned",
+      "value": "#767f7f",
+      "occurrences": 3,
+      "sourceSelectors": [],
+      "sources": [
+        "471:9575",
+        "471:9576",
+        "471:9578"
+      ],
+      "usedAs": [
+        "text",
+        "border"
+      ]
+    },
+    {
+      "role": "unassigned",
+      "value": "#d5d5d5",
+      "occurrences": 6,
+      "sourceSelectors": [],
+      "sources": [
+        "1794:17832",
+        "1372:23389",
+        "1372:27148",
+        "1421:4053",
+        "1421:11398"
+      ],
+      "usedAs": [
+        "background"
+      ]
+    }
+  ],
+  "type": {
+    "headingFamily": {
+      "name": "Lexia",
+      "stack": "\"Roboto Slab\", Georgia, serif",
+      "weights": [
+        400,
+        500,
+        700
+      ],
+      "sizes": [
+        "60px",
+        "48px",
+        "46px",
+        "36px",
+        "26px",
+        "24px",
+        "20px",
+        "16px",
+        "14px",
+        "13px",
+        "12px",
+        "8.53px",
+        "7.8px",
+        "6.9px",
+        "6.4px",
+        "6.16px",
+        "5.9px",
+        "5.4px",
+        "5.3px"
+      ],
+      "lineHeights": [
+        1.273,
+        1.2,
+        1.1,
+        1.087,
+        1.308,
+        1.172,
+        1.167,
+        1.25,
+        1.143,
+        2.769,
+        1.333,
+        2.756
+      ],
+      "letterSpacing": [
+        "normal"
+      ],
+      "sourceSelectors": []
+    },
+    "bodyFamily": {
+      "name": "Inter",
+      "stack": "\"Inter\", Arial, sans-serif",
+      "weights": [
+        300,
+        400,
+        500,
+        600,
+        700
+      ],
+      "sizes": [
+        "40px",
+        "34px",
+        "24px",
+        "20.7px",
+        "20px",
+        "18px",
+        "16px",
+        "15.7px",
+        "14px",
+        "12.9px",
+        "12px",
+        "11.8px",
+        "11.3px",
+        "8.6px",
+        "8.53px",
+        "8px",
+        "7.98px",
+        "7.91px",
+        "7.8px",
+        "7.6px",
+        "6.9px",
+        "6.4px",
+        "6.16px",
+        "6px",
+        "5.98px",
+        "5.93px",
+        "5.9px",
+        "5.3px",
+        "4.6px",
+        "4.3px",
+        "3.3px"
+      ],
+      "lineHeights": [
+        1.4,
+        1,
+        1.5,
+        1.6,
+        1.556,
+        1.3,
+        1.21,
+        1.286,
+        1.143,
+        1.714,
+        1.571,
+        1.141,
+        1.333,
+        1.329,
+        0.997,
+        1.34,
+        0.999,
+        1.136,
+        1.65,
+        1.535
+      ],
+      "letterSpacing": [
+        "-1px",
+        "-1.5px",
+        "normal",
+        "-0.9px",
+        "-0.49px",
+        "-0.33px"
+      ],
+      "sourceSelectors": []
+    },
+    "monoFamily": null,
+    "scaleRatio": null,
+    "scaleAudit": null,
+    "loadStrategy": null,
+    "files": []
+  },
+  "spacing": null,
+  "motifs": {
+    "borderRadius": {
+      "primary": "4px",
+      "secondary": "8px",
+      "pill": "9999px"
+    },
+    "shadows": [
+      {
+        "value": "rgb(131, 0, 81) 0px 0px 0px 4px, rgb(248, 248, 248) 0px 0px 0px 2px",
+        "uses": "focusRing"
+      },
+      {
+        "value": "rgba(0, 0, 0, 0.1) 0px 4px 6px -1px",
+        "uses": "dropdown"
+      },
+      {
+        "value": "rgba(29, 41, 61, 0.1) 0px 4px 6px -1px, rgba(29, 41, 61, 0.1) 0px 2px 4px -2px",
+        "uses": "tooltip"
+      }
+    ],
+    "gradients": [],
+    "patterns": [
+      {
+        "name": "Header",
+        "evidence": "canon-source/assets/screenshots/header-2.png · node 339:436: utility bar (Contact Us, AZ Employee Login, language selector DE|EN|FR|IT, underlined 12px links) over main bar: AstraZeneca logo left, centred nav items with chevron dropdowns (Products, Therapeutic Areas, News), search icon, account icon, secondary Login button right; mobile: logo + search + hamburger; 1px bottom rule"
+      },
+      {
+        "name": "Header Disclaimer (HCP-only notice bar)",
+        "evidence": "canon-source/assets/screenshots/header-disclaimer.png · node 315:3171: full-width grey (#ebefee) strip above the header, one centred 14px line 'This website is intended for UK Healthcare Professionals only. Other UK residents please visit <underlined link>'"
+      },
+      {
+        "name": "Megamenu",
+        "evidence": "canon-source/assets/screenshots/mega-menu-desktop-tablet-v1.png · node 155:9122: dropdown panel under a nav item: columns of a parent link (Lexia 16px) over child list items, light grey #f2f2f2 surface, shadow-md; mobile: full-height drill-down list with back row"
+      },
+      {
+        "name": "Footer",
+        "evidence": "canon-source/assets/screenshots/footer.png · node 339:2264: logo + 14px portal description paragraph left, two columns of 14px links (Privacy Notice, Cookie Notice, Prescribing Information, Important Safety Information | Legal Statement, Site Map, AstraZeneca, Contact Us), social icon row (LinkedIn, Facebook, YouTube, Instagram, X) and job-code text (XX-XXXX-01/2025) bottom right; mobile stacks"
+      },
+      {
+        "name": "Home Hero Branded",
+        "evidence": "canon-source/assets/screenshots/teaser-home-hero-branded.png · node 1554:15666: split hero on light #ebefee: left column brand logo, display headline (Lexia 60/400 mulberry), 16px subheading, primary button; right half full-height image; mobile: image on top, copy below"
+      },
+      {
+        "name": "Teaser / Home Hero (image overlay)",
+        "evidence": "canon-source/assets/screenshots/teaser-home-hero.png · node 124:2112: full-bleed background image under a graphite rgba(63,68,68,0.75) scrim, white display headline (Lexia 60/400), white 16px subheading, primary button; sizes S/M/L; optional Blocked Content overlay (title, line, Login button) for gated content"
+      },
+      {
+        "name": "Text Container",
+        "evidence": "canon-source/assets/screenshots/text-container.png · node 928:4251: section heading (Lexia 48/700 mulberry; 36/700 mobile) + 16px body paragraphs + optional button group (primary, secondary, link) left/right/vertical; 1180px max width, 40px top padding"
+      },
+      {
+        "name": "Tinted CTA band (mulberry Text Container)",
+        "evidence": "canon-source/assets/screenshots/product-overview-2.png · node 1554:16825: full-width mulberry (#830051) band, centred white Lexia 36/700 heading and white 16px body, optional button; 40px vertical padding"
+      },
+      {
+        "name": "Light band (platinum section)",
+        "evidence": "canon-source/assets/screenshots/product-overview-2.png · node 1554:16825: full-width #ebefee section behind a Text Container, media or carousel; alternates with white sections to give band rhythm"
+      },
+      {
+        "name": "Teaser / Text + Image",
+        "evidence": "canon-source/assets/screenshots/teaser-text-image.png · node 124:2186: image (half width) beside heading (Lexia 24/400 mulberry), 16px body and primary button; image left or right; mobile stacks image above copy"
+      },
+      {
+        "name": "Teaser / Banner (bordered panel)",
+        "evidence": "canon-source/assets/screenshots/teaser-banner.png · node 124:2371: 1px graphite-bordered, 4px-radius panel: optional square image, heading (Lexia 24/400 mulberry), 14px body, optional labelled input field, primary button, trailing 14px note; mobile stacks"
+      },
+      {
+        "name": "Alert",
+        "evidence": "canon-source/assets/screenshots/alert.png · node 1825:20796: in-flow notice: 16px padding, 12px radius, 1px severity border (or 4px top border under the header), leading 20px status icon, one 14px message line, trailing close button"
+      },
+      {
+        "name": "Accordion",
+        "evidence": "canon-source/assets/screenshots/accordion.png · node 567:1430: rows of title (Lexia 36/700 mulberry desktop, 24px mobile) with trailing chevron, 1px bottom rule, expanded panel of 16px body text; whole header row clickable"
+      },
+      {
+        "name": "Cards Container (Card grid)",
+        "evidence": "canon-source/assets/screenshots/cards-container.png · node 772:14572: 3-up grid (16px gap) of cards: #ebefee surface, 8px radius, image flush top, 24px content padding, optional italic tag (Event/News/Course/Product), title (Lexia 24/400 magenta), 16px body, small primary button; mobile stacks"
+      },
+      {
+        "name": "Listing Card",
+        "evidence": "canon-source/assets/screenshots/listing-card.png · node 1081:52270: horizontal row: image left (~1/3), title (Lexia 36/700 mulberry) with trailing bookmark icon, 14px body right; mobile stacks image above"
+      },
+      {
+        "name": "List item (icon list)",
+        "evidence": "canon-source/assets/screenshots/list-item.png · node 721:92646: vertical list rows: leading slot (icon, avatar, image, checkbox, radio or toggle), headline (Lexia 16px) with optional overline and supporting text (14px), trailing meta/icon; 1-3 lines; dividers"
+      },
+      {
+        "name": "Carousel",
+        "evidence": "canon-source/assets/screenshots/carousel.png · node 624:9372: slide = image left + heading (Lexia 24/400 mulberry), body and primary button right; circular outlined magenta arrow buttons either side; dot pagination below (active magenta); mobile arrows flank the dots"
+      },
+      {
+        "name": "Media Container",
+        "evidence": "canon-source/assets/screenshots/media-container.png · node 928:528: single wide image (1180px max) with optional centred play indicator for video; desktop, tablet, mobile crops"
+      },
+      {
+        "name": "Table",
+        "evidence": "canon-source/assets/screenshots/tables.png · node 829:12117: data table: header row on platinum-300 #9db0ac, body rows alternating white / #ebefee, 1px #b0b5b5 cell rules, 16px cell padding, Inter 14/21 cell text, optional cell icons; simple or grouped (two-row) header; highlighted cell #f1dae6"
+      },
+      {
+        "name": "Tabs",
+        "evidence": "canon-source/assets/screenshots/tabs.png · node 528:6310: row of up to six text tabs (Lexia 14px), selected tab magenta with underline; horizontal scroll on mobile"
+      },
+      {
+        "name": "Tab Nav (filled tabs)",
+        "evidence": "canon-source/assets/screenshots/tabs-2.png · node 1101:14956: full-width row of equal tabs on #ebefee, selected tab filled magenta with white label, 2px magenta rule under the row; switches content panels (e.g. table views)"
+      },
+      {
+        "name": "In-page navigation (Links)",
+        "evidence": "canon-source/assets/screenshots/links.png · node 541:10712: jump links list: optional 2px gold (#f0ab00) left rule, 14px underlined bold links with em-dash prefix for nested items; horizontal (desktop) or vertical"
+      },
+      {
+        "name": "Chips",
+        "evidence": "canon-source/assets/screenshots/chips.png · node 307:3061: pill chips with optional leading icon and trailing close; light (outlined), dark (mulberry) and active (magenta) states; 20px and 28px heights"
+      },
+      {
+        "name": "Pagination",
+        "evidence": "canon-source/assets/screenshots/pagination.png · node 1081:55012: page numbers (active magenta with underline), ellipsis, chevron prev/next with optional Previous/Next labels"
+      },
+      {
+        "name": "Breadcrumb",
+        "evidence": "canon-source/assets/screenshots/breadcrumb.png · node 354:2382: 14px trail: Home > label > current (magenta), caret separators, between 1px rules under the header"
+      },
+      {
+        "name": "Back to top",
+        "evidence": "canon-source/assets/screenshots/link-documentation.png · node 1562:25845: right-aligned 14px underlined magenta link 'Back to top' with up arrow"
+      },
+      {
+        "name": "Button & Button Group",
+        "evidence": "canon-source/assets/screenshots/button-component.png · node 434:1203: Inter 16/700 label, 4px radius, 42px (medium) / 54px (large) / 34px (small) height, 0 16px padding; primary magenta fill, secondary white with magenta 1px border, tertiary white with graphite border, ghost and link; group left/right/vertical with 16px gap"
+      },
+      {
+        "name": "Link",
+        "evidence": "canon-source/assets/screenshots/link-component.png · node 502:3926: inline text link: Inter bold underlined graphite #4f5555, hover magenta; 16px and 12px sizes"
+      },
+      {
+        "name": "Modal",
+        "evidence": "canon-source/assets/screenshots/modal.png · node 624:6087: white dialog 568px (desktop) / 380px, 8px radius, heading (Lexia 24 mulberry) + close icon, 16px body, optional image or slot, action row (primary, secondary, tertiary) horizontal or stacked"
+      },
+      {
+        "name": "Social features (Like / Save / Share)",
+        "evidence": "canon-source/assets/screenshots/social-features-documentation.png · node 757:10530: right-aligned group of three 42px icon buttons (heart, bookmark, share) in magenta, active state filled magenta with white icon"
+      },
+      {
+        "name": "Tooltip",
+        "evidence": "canon-source/assets/screenshots/tooltip.png · node 1562:26147: dark graphite #3c4242 bubble, 4px radius, 12px white text, arrow on any side, soft shadow"
+      },
+      {
+        "name": "Form",
+        "evidence": "canon-source/assets/screenshots/form.png · node 155:2787: stacked fields with 14px labels, inputs, textarea, checkbox and radio groups, submit primary button"
+      },
+      {
+        "name": "Input Field",
+        "evidence": "canon-source/assets/screenshots/input-field-2.png · node 752:11059: label, 48px input with 1px #b0b5b5 border and 4px radius, optional leading search icon and trailing clear, helper / error text; default, focused (mulberry ring), disabled, error states; textarea variant"
+      },
+      {
+        "name": "Checkbox & Radio",
+        "evidence": "canon-source/assets/screenshots/checkbox-form.png · node 537:1873: 20px checkbox / radio with 14px label, checked magenta, focus ring mulberry; grouped vertically"
+      },
+      {
+        "name": "Dropdown",
+        "evidence": "canon-source/assets/screenshots/list.png · node 767:13107: select trigger plus a floating list of list-item options (shadow-md), selected item highlighted"
+      },
+      {
+        "name": "Toggle",
+        "evidence": "canon-source/assets/screenshots/toggle.png · node 577:4063: pill switch with knob, on = magenta, optional label; toggle group"
+      },
+      {
+        "name": "Search",
+        "evidence": "canon-source/assets/screenshots/search-bar.png · node 126:4951: search input with leading magnifier, clear icon and suggestions panel of list items"
+      }
+    ]
+  },
+  "componentStyle": null,
+  "systemComponents": [],
+  "iconFont": null,
+  "voice": null,
+  "voiceTable": null,
+  "crossPromo": null,
+  "register": null
+}

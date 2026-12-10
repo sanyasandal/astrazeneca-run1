@@ -1,0 +1,899 @@
+{
+  "version": 1,
+  "page": "fluenz-html",
+  "sections": {
+    "s01": {
+      "node": "541:10733",
+      "width": 1440,
+      "roots": {
+        "375": "541:10775"
+      },
+      "absent": [
+        {
+          "node": "541:10735",
+          "why": "the source links are top-level jump links: none is a nested sub-link with the em-dash divider"
+        },
+        {
+          "node": "541:10736",
+          "why": "the source links are top-level jump links: none is a nested sub-link with the em-dash divider"
+        },
+        {
+          "node": "541:10738",
+          "why": "the source links are top-level jump links: none is a nested sub-link with the em-dash divider"
+        },
+        {
+          "node": "541:10739",
+          "why": "the source links are top-level jump links: none is a nested sub-link with the em-dash divider"
+        },
+        {
+          "node": "541:10777",
+          "why": "the source links are top-level jump links: none is a nested sub-link with the em-dash divider"
+        },
+        {
+          "node": "541:10778",
+          "why": "the source links are top-level jump links: none is a nested sub-link with the em-dash divider"
+        },
+        {
+          "node": "541:10780",
+          "why": "the source links are top-level jump links: none is a nested sub-link with the em-dash divider"
+        },
+        {
+          "node": "541:10781",
+          "why": "the source links are top-level jump links: none is a nested sub-link with the em-dash divider"
+        },
+        {
+          "node": "541:10734",
+          "why": "no source link points at the current page: the Active item is not filled"
+        },
+        {
+          "node": "541:10776",
+          "why": "no source link points at the current page: the Active item is not filled"
+        },
+        {
+          "node": "541:10737",
+          "why": "the source has 2 link(s); the kit row draws more: this primary item is not filled"
+        },
+        {
+          "node": "541:10740",
+          "why": "the source has 2 link(s); the kit row draws more: this primary item is not filled"
+        },
+        {
+          "node": "541:10779",
+          "why": "the source has 2 link(s); the kit row draws more: this primary item is not filled"
+        },
+        {
+          "node": "541:10782",
+          "why": "the source has 2 link(s); the kit row draws more: this primary item is not filled"
+        },
+        {
+          "node": "541:10783",
+          "why": "the source has 2 link(s); the kit row draws more: this primary item is not filled"
+        }
+      ],
+      "geometry": [
+        {
+          "id": "g1",
+          "selector": ".flow > p",
+          "measure": "gapX",
+          "nodes": [
+            "541:10741",
+            "541:10742"
+          ],
+          "index": 0
+        },
+        {
+          "id": "g2",
+          "selector": ".flow > p a",
+          "measure": "paddingLeft",
+          "node": "541:10741",
+          "index": 0
+        },
+        {
+          "id": "g3",
+          "selector": ".flow > p a",
+          "measure": "paddingTop",
+          "node": "541:10741",
+          "index": 0
+        },
+        {
+          "id": "g4",
+          "selector": ".flow > p",
+          "measure": "gapY",
+          "nodes": [
+            "541:10784",
+            "541:10785"
+          ],
+          "index": 0,
+          "width": 375
+        }
+      ],
+      "type": [
+        {
+          "id": "t1",
+          "selector": "a",
+          "node": "I541:10742;541:10717"
+        },
+        {
+          "id": "t2",
+          "selector": "a",
+          "node": "I541:10785;541:10717",
+          "width": 375
+        }
+      ]
+    },
+    "s02": {
+      "node": "354:2383",
+      "width": 1440,
+      "roots": {
+        "375": "354:2397"
+      },
+      "absent": [
+        {
+          "node": "354:2385",
+          "why": "the source trail has two items, the kit three: its first label is not filled (the source root link fills the middle label, the current page the last)"
+        },
+        {
+          "node": "354:2399",
+          "why": "the source trail has two items, the kit three: its first label is not filled (the source root link fills the middle label, the current page the last)"
+        }
+      ],
+      "geometry": [
+        {
+          "id": "g1",
+          "selector": ":scope",
+          "measure": "height",
+          "node": "354:2383",
+          "tolerancePx": 1,
+          "why": "the breadcrumb strip is fixed at 40px in Figma; the gate allows its content's natural height"
+        },
+        {
+          "id": "g2",
+          "selector": "li",
+          "measure": "gapX",
+          "nodes": [
+            "354:2387",
+            "354:2389"
+          ]
+        },
+        {
+          "id": "g3",
+          "selector": "li",
+          "measure": "gapX",
+          "nodes": [
+            "354:2401",
+            "354:2403"
+          ],
+          "width": 375
+        }
+      ],
+      "type": [
+        {
+          "id": "t1",
+          "selector": "li:not(:last-child) a",
+          "node": "I354:2387;354:2370"
+        },
+        {
+          "id": "t2",
+          "selector": "li:last-child",
+          "node": "I354:2389;354:2378"
+        },
+        {
+          "id": "t3",
+          "selector": "li:not(:last-child) a",
+          "node": "I354:2401;354:2372",
+          "width": 375
+        },
+        {
+          "id": "t4",
+          "selector": "li:last-child",
+          "node": "I354:2403;354:2380",
+          "width": 375
+        }
+      ]
+    },
+    "s03": {
+      "node": "541:10733",
+      "width": 1440,
+      "roots": {
+        "375": "541:10775"
+      },
+      "absent": [
+        {
+          "node": "541:10735",
+          "why": "the source links are top-level jump links: none is a nested sub-link with the em-dash divider"
+        },
+        {
+          "node": "541:10736",
+          "why": "the source links are top-level jump links: none is a nested sub-link with the em-dash divider"
+        },
+        {
+          "node": "541:10738",
+          "why": "the source links are top-level jump links: none is a nested sub-link with the em-dash divider"
+        },
+        {
+          "node": "541:10739",
+          "why": "the source links are top-level jump links: none is a nested sub-link with the em-dash divider"
+        },
+        {
+          "node": "541:10777",
+          "why": "the source links are top-level jump links: none is a nested sub-link with the em-dash divider"
+        },
+        {
+          "node": "541:10778",
+          "why": "the source links are top-level jump links: none is a nested sub-link with the em-dash divider"
+        },
+        {
+          "node": "541:10780",
+          "why": "the source links are top-level jump links: none is a nested sub-link with the em-dash divider"
+        },
+        {
+          "node": "541:10781",
+          "why": "the source links are top-level jump links: none is a nested sub-link with the em-dash divider"
+        }
+      ],
+      "geometry": [
+        {
+          "id": "g1",
+          "selector": "li",
+          "measure": "gapX",
+          "nodes": [
+            "541:10741",
+            "541:10742"
+          ],
+          "index": 2
+        },
+        {
+          "id": "g2",
+          "selector": "li a",
+          "measure": "paddingLeft",
+          "node": "541:10741",
+          "index": 2
+        },
+        {
+          "id": "g3",
+          "selector": "li a",
+          "measure": "paddingTop",
+          "node": "541:10741",
+          "index": 2
+        },
+        {
+          "id": "g4",
+          "selector": "li",
+          "measure": "gapY",
+          "nodes": [
+            "541:10784",
+            "541:10785"
+          ],
+          "index": 2,
+          "width": 375
+        }
+      ],
+      "type": [
+        {
+          "id": "t1",
+          "selector": "li:not(:first-child) a",
+          "node": "I541:10742;541:10717"
+        },
+        {
+          "id": "t2",
+          "selector": "li:not(:first-child) a",
+          "node": "I541:10785;541:10717",
+          "width": 375
+        },
+        {
+          "id": "t3",
+          "selector": "li:first-child a",
+          "node": "I541:10734;541:10719"
+        },
+        {
+          "id": "t4",
+          "selector": "li:first-child a",
+          "node": "I541:10776;541:10719",
+          "width": 375
+        }
+      ]
+    },
+    "s04": {
+      "node": "1554:16588",
+      "width": 1440,
+      "roots": {
+        "375": "1554:16610"
+      },
+      "absent": [
+        {
+          "node": "1554:16596",
+          "why": "the source hero has no button"
+        },
+        {
+          "node": "1554:16619",
+          "why": "the source hero has no button"
+        }
+      ],
+      "geometry": [
+        {
+          "id": "g1",
+          "selector": ":scope",
+          "measure": "height",
+          "node": "1554:16588",
+          "tolerancePx": 1,
+          "why": "the hero is fixed at 428px in Figma; the gate allows its content's natural height"
+        },
+        {
+          "id": "g2",
+          "selector": ".split-img",
+          "measure": "width",
+          "node": "1554:16597"
+        },
+        {
+          "id": "g3",
+          "selector": ".panel > .flow",
+          "measure": "width",
+          "node": "1554:16590"
+        },
+        {
+          "id": "g4",
+          "selector": ".panel > .flow, .panel > .split-img",
+          "measure": "gapX",
+          "nodes": [
+            "1554:16590",
+            "1554:16597"
+          ]
+        },
+        {
+          "id": "g5",
+          "selector": ".split-img",
+          "measure": "width",
+          "node": "1554:16612",
+          "width": 375
+        }
+      ],
+      "type": [
+        {
+          "id": "t1",
+          "selector": ".flow > h2",
+          "node": "1554:16594"
+        },
+        {
+          "id": "t2",
+          "selector": ".flow > h5, .flow > p",
+          "node": "1554:16595"
+        },
+        {
+          "id": "t3",
+          "selector": ".flow > h2",
+          "node": "1554:16617",
+          "width": 375
+        },
+        {
+          "id": "t4",
+          "selector": ".flow > h5, .flow > p",
+          "node": "1554:16618",
+          "width": 375
+        }
+      ]
+    },
+    "s05": {
+      "node": "768:12591",
+      "width": 1440,
+      "roots": {
+        "375": "928:6740"
+      },
+      "geometry": [
+        {
+          "id": "g1",
+          "selector": ".flow",
+          "measure": "width",
+          "node": "876:20806"
+        },
+        {
+          "id": "g2",
+          "selector": ".flow",
+          "measure": "width",
+          "node": "928:6741",
+          "width": 375
+        },
+        {
+          "id": "g3",
+          "selector": ".heading, .heading + p",
+          "measure": "gapY",
+          "nodes": [
+            "768:12441",
+            "768:12442"
+          ]
+        }
+      ],
+      "type": [
+        {
+          "id": "t1",
+          "selector": "p",
+          "node": "768:12442"
+        },
+        {
+          "id": "t2",
+          "selector": "p",
+          "node": "928:6744",
+          "width": 375
+        },
+        {
+          "id": "t3",
+          "selector": ".heading",
+          "node": "768:12441"
+        },
+        {
+          "id": "t4",
+          "selector": ".heading",
+          "node": "928:6743",
+          "width": 375
+        }
+      ]
+    },
+    "s06": {
+      "node": "768:14134",
+      "width": 1440,
+      "roots": {
+        "391": "772:14573"
+      },
+      "absent": [
+        {
+          "node": "768:13973",
+          "why": "the source has 2 cards, the kit row three: this card is not filled"
+        },
+        {
+          "node": "772:14577",
+          "why": "the source has 2 cards, the kit row three: this card is not filled"
+        }
+      ],
+      "geometry": [
+        {
+          "id": "g1",
+          "selector": ".card",
+          "measure": "width",
+          "node": "768:13941"
+        },
+        {
+          "id": "g2",
+          "selector": ".card",
+          "measure": "gapX",
+          "nodes": [
+            "768:13941",
+            "768:13957"
+          ]
+        },
+        {
+          "id": "g3",
+          "selector": ".card",
+          "measure": "gapY",
+          "nodes": [
+            "772:14575",
+            "772:14576"
+          ],
+          "width": 391
+        },
+        {
+          "id": "g4",
+          "selector": ".card .media img",
+          "measure": "width",
+          "node": "I768:13941;124:2288"
+        }
+      ],
+      "type": [
+        {
+          "id": "t1",
+          "selector": ".card > .heading",
+          "node": "I768:13941;367:4047;367:4359"
+        },
+        {
+          "id": "t2",
+          "selector": ".card > p.lead",
+          "node": "I768:13941;367:4047;124:2243"
+        },
+        {
+          "id": "t3",
+          "selector": ".card .aux a",
+          "node": "I768:13941;367:4047;124:2245;1:216"
+        },
+        {
+          "id": "t4",
+          "selector": ".card > .heading",
+          "node": "I772:14575;367:4047;367:4359",
+          "width": 391
+        },
+        {
+          "id": "t5",
+          "selector": ".card > p.lead",
+          "node": "I772:14575;367:4047;124:2243",
+          "width": 391
+        },
+        {
+          "id": "t6",
+          "selector": ".card .aux a",
+          "node": "I772:14575;367:4047;124:2245;1:216",
+          "width": 391
+        }
+      ]
+    },
+    "s07": {
+      "node": "124:2195",
+      "width": 1440,
+      "roots": {
+        "375": "124:2219"
+      },
+      "geometry": [
+        {
+          "id": "g1",
+          "selector": ".panel > img",
+          "measure": "width",
+          "node": "124:2196"
+        },
+        {
+          "id": "g2",
+          "selector": ".panel > .flow",
+          "measure": "width",
+          "node": "124:2197"
+        },
+        {
+          "id": "g3",
+          "selector": ".panel > img, .panel > .flow",
+          "measure": "gapX",
+          "nodes": [
+            "124:2196",
+            "124:2197"
+          ]
+        }
+      ],
+      "type": [
+        {
+          "id": "t1",
+          "selector": ".heading a",
+          "node": "521:5530"
+        },
+        {
+          "id": "t2",
+          "selector": ".flow > p",
+          "node": "124:2200"
+        },
+        {
+          "id": "t3",
+          "selector": ".btn:not(.btn-secondary)",
+          "node": "I124:2201;1:216"
+        },
+        {
+          "id": "t4",
+          "selector": ".heading a",
+          "node": "521:5522",
+          "width": 375
+        },
+        {
+          "id": "t5",
+          "selector": ".flow > p",
+          "node": "124:2224",
+          "width": 375
+        },
+        {
+          "id": "t6",
+          "selector": ".btn:not(.btn-secondary)",
+          "node": "I124:2225;1:216",
+          "width": 375
+        }
+      ]
+    },
+    "s08": {
+      "node": "768:14134",
+      "width": 1440,
+      "roots": {
+        "391": "772:14573"
+      },
+      "absent": [],
+      "geometry": [
+        {
+          "id": "g1",
+          "selector": ".card",
+          "measure": "width",
+          "node": "768:13941"
+        },
+        {
+          "id": "g2",
+          "selector": ".card",
+          "measure": "gapX",
+          "nodes": [
+            "768:13941",
+            "768:13957"
+          ]
+        },
+        {
+          "id": "g3",
+          "selector": ".card",
+          "measure": "gapY",
+          "nodes": [
+            "772:14575",
+            "772:14576"
+          ],
+          "width": 391
+        },
+        {
+          "id": "g4",
+          "selector": ".card .media img",
+          "measure": "width",
+          "node": "I768:13941;124:2288"
+        }
+      ],
+      "type": [
+        {
+          "id": "t1",
+          "selector": ".card > .heading",
+          "node": "I768:13941;367:4047;367:4359"
+        },
+        {
+          "id": "t2",
+          "selector": ".card > p.lead",
+          "node": "I768:13941;367:4047;124:2243"
+        },
+        {
+          "id": "t3",
+          "selector": ".card .aux a",
+          "node": "I768:13941;367:4047;124:2245;1:216"
+        },
+        {
+          "id": "t4",
+          "selector": ".card > .heading",
+          "node": "I772:14575;367:4047;367:4359",
+          "width": 391
+        },
+        {
+          "id": "t5",
+          "selector": ".card > p.lead",
+          "node": "I772:14575;367:4047;124:2243",
+          "width": 391
+        },
+        {
+          "id": "t6",
+          "selector": ".card .aux a",
+          "node": "I772:14575;367:4047;124:2245;1:216",
+          "width": 391
+        }
+      ]
+    },
+    "s09": {
+      "node": "768:14134",
+      "width": 1440,
+      "roots": {
+        "391": "772:14573"
+      },
+      "absent": [
+        {
+          "node": "768:13973",
+          "why": "the source has 2 cards, the kit row three: this card is not filled"
+        },
+        {
+          "node": "772:14577",
+          "why": "the source has 2 cards, the kit row three: this card is not filled"
+        },
+        {
+          "node": "I768:13941;124:2288",
+          "why": "the source tiles are text only: no card image"
+        },
+        {
+          "node": "I772:14575;124:2288",
+          "why": "the source tiles are text only: no card image"
+        },
+        {
+          "node": "I768:13957;124:2288",
+          "why": "the source tiles are text only: no card image"
+        },
+        {
+          "node": "I772:14576;124:2288",
+          "why": "the source tiles are text only: no card image"
+        }
+      ],
+      "geometry": [
+        {
+          "id": "g1",
+          "selector": ".card",
+          "measure": "width",
+          "node": "768:13941"
+        },
+        {
+          "id": "g2",
+          "selector": ".card",
+          "measure": "gapX",
+          "nodes": [
+            "768:13941",
+            "768:13957"
+          ]
+        },
+        {
+          "id": "g3",
+          "selector": ".card",
+          "measure": "gapY",
+          "nodes": [
+            "772:14575",
+            "772:14576"
+          ],
+          "width": 391
+        }
+      ],
+      "type": [
+        {
+          "id": "t1",
+          "selector": ".card > p:first-child",
+          "node": "I768:13941;367:4047;367:4359"
+        },
+        {
+          "id": "t2",
+          "selector": ".card > p.lead:nth-child(2)",
+          "node": "I768:13941;367:4047;124:2243"
+        },
+        {
+          "id": "t3",
+          "selector": ".card .aux a",
+          "node": "I768:13941;367:4047;124:2245;1:216"
+        },
+        {
+          "id": "t4",
+          "selector": ".card > p:first-child",
+          "node": "I772:14575;367:4047;367:4359",
+          "width": 391
+        },
+        {
+          "id": "t5",
+          "selector": ".card > p.lead:nth-child(2)",
+          "node": "I772:14575;367:4047;124:2243",
+          "width": 391
+        },
+        {
+          "id": "t6",
+          "selector": ".card .aux a",
+          "node": "I772:14575;367:4047;124:2245;1:216",
+          "width": 391
+        }
+      ]
+    },
+    "s10": {
+      "node": "118:611",
+      "width": 1440,
+      "roots": {
+        "375": "118:692"
+      },
+      "geometry": [
+        {
+          "id": "g1",
+          "selector": ".accordion-item > summary",
+          "measure": "paddingTop",
+          "node": "118:568"
+        },
+        {
+          "id": "g2",
+          "selector": ".accordion-item > summary",
+          "measure": "paddingBottom",
+          "node": "118:568"
+        },
+        {
+          "id": "g3",
+          "selector": ".accordion-panel",
+          "measure": "paddingTop",
+          "node": "118:573"
+        },
+        {
+          "id": "g4",
+          "selector": ".accordion-item > summary",
+          "measure": "paddingTop",
+          "node": "118:693",
+          "width": 375
+        }
+      ],
+      "type": [
+        {
+          "id": "t1",
+          "selector": "summary .heading",
+          "node": "118:570"
+        },
+        {
+          "id": "t2",
+          "selector": ".accordion-panel li",
+          "node": "567:3238"
+        },
+        {
+          "id": "t3",
+          "selector": "summary .heading",
+          "node": "118:695",
+          "width": 375
+        },
+        {
+          "id": "t4",
+          "selector": ".accordion-panel li",
+          "node": "567:3240",
+          "width": 375
+        }
+      ]
+    },
+    "s11": {
+      "node": "124:2375",
+      "width": 1440,
+      "roots": {
+        "375": "124:2393"
+      },
+      "absent": [
+        {
+          "node": "124:2376",
+          "why": "the source notice has no image"
+        },
+        {
+          "node": "124:2394",
+          "why": "the source notice has no image"
+        },
+        {
+          "node": "340:1456",
+          "why": "the source notice has no heading"
+        },
+        {
+          "node": "340:1454",
+          "why": "the source notice has no heading"
+        },
+        {
+          "node": "124:2381",
+          "why": "the source notice has no input field"
+        },
+        {
+          "node": "124:2399",
+          "why": "the source notice has no input field"
+        },
+        {
+          "node": "124:2382",
+          "why": "the source notice has no button"
+        },
+        {
+          "node": "124:2400",
+          "why": "the source notice has no button"
+        },
+        {
+          "node": "340:1442",
+          "why": "the source notice is one paragraph: no trailing note"
+        },
+        {
+          "node": "340:1438",
+          "why": "the source notice is one paragraph: no trailing note"
+        }
+      ],
+      "geometry": [
+        {
+          "id": "g1",
+          "selector": ".panel",
+          "measure": "width",
+          "node": "124:2375"
+        },
+        {
+          "id": "g2",
+          "selector": ".panel",
+          "measure": "paddingTop",
+          "node": "124:2375"
+        },
+        {
+          "id": "g3",
+          "selector": ".panel",
+          "measure": "paddingLeft",
+          "node": "124:2375"
+        },
+        {
+          "id": "g4",
+          "selector": ".panel",
+          "measure": "paddingLeft",
+          "node": "124:2393",
+          "width": 375
+        }
+      ],
+      "type": [
+        {
+          "id": "t1",
+          "selector": ".flow > p",
+          "node": "340:1444"
+        },
+        {
+          "id": "t2",
+          "selector": ".flow > p",
+          "node": "340:1440",
+          "width": 375
+        }
+      ]
+    }
+  }
+}

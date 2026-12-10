@@ -1,0 +1,58 @@
+/* links — kit M16 In-page navigation: .NavLink items padded 4px 16px, no gap; vertical on mobile */
+.links {
+  --links-current-font-weight: 500;
+}
+
+.links .links-list {
+  display: flex;
+  flex-flow: column wrap;
+  align-items: flex-start;
+  gap: 0;
+  font-size: var(--type-small-font-size);
+  line-height: var(--type-body-line-height);
+}
+
+.links .links-list :is(p, ul, li) {
+  margin: 0;
+  padding: 0;
+}
+
+.links .links-list ul {
+  display: flex;
+  flex-flow: column wrap;
+  align-items: flex-start;
+  gap: 0;
+  list-style: none;
+}
+
+/* a plain link, also where an older runtime buttonizes a lone link (decorate defensively) */
+.links .links-list a:any-link {
+  display: block;
+  min-height: 0;
+  padding: 4px 16px;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  font-family: var(--type-family);
+  font-size: var(--type-body-font-size);
+  font-weight: var(--type-h2-font-weight);
+  line-height: var(--type-body-line-height);
+  color: var(--palette-link-fg);
+  text-decoration: underline;
+}
+
+.links .links-list a:any-link:hover {
+  color: var(--palette-link-hover-fg);
+}
+
+.links .links-list a[aria-current="page"] {
+  font-weight: var(--links-current-font-weight);
+}
+
+@media (width >= 900px) {
+  .links .links-list,
+  .links .links-list ul {
+    flex-direction: row;
+    align-items: center;
+  }
+}

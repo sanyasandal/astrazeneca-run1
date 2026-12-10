@@ -1,0 +1,42 @@
+{
+  "discovery": {
+    "fetchTechnique": "chrome",
+    "count": 3,
+    "selection": "pages",
+    "max": 25,
+    "concurrency": 3
+  },
+  "consent": {
+    "method": "auto"
+  },
+  "favicon": {
+    "url": "https://www.myastrazeneca.co.uk/content/dam/intelligentcontent/portals/hcp/gb/en/images/home-page/icon-favicon.ico",
+    "file": "assets/favicon.ico"
+  },
+  "crawl": {
+    "failures": [],
+    "degraded": [],
+    "pageTimeoutMs": 60000
+  },
+  "captureGaps": {
+    "roots": [],
+    "detail": "uncaptured first-level targets: none (no locale root captured)"
+  },
+  "runs": [
+    {
+      "at": "2026-12-10T07:46:33.926Z",
+      "discovery": {
+        "fetchTechnique": "chrome",
+        "count": 3,
+        "selection": "pages",
+        "max": 25,
+        "concurrency": 3
+      },
+      "crawl": {
+        "failures": [],
+        "degraded": [],
+        "pageTimeoutMs": 60000
+      }
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:reskin (agent)",
+    "writtenAt": "2026-12-10T08:34:08.114Z",
+    "readArtifacts": [
+      "stardust/.work/reskin/figma/zxQQTIE6G89gdm9c2gFgCd/2430910641206695077/variables.json",
+      "stardust/reskin/donor-tokens.json"
+    ]
+  },
+  "theme": "fluenz",
+  "figmaCollection": "Semantic Tokens (VariableCollectionId:2:1866)",
+  "figmaMode": {
+    "id": "1530:0",
+    "name": "Fluenz"
+  },
+  "baseMode": {
+    "id": "2:8",
+    "name": "AstraZeneca"
+  },
+  "note": "User decision: product pages use their product mode. Pages are built and Figma-gated in the captured AstraZeneca mode; this theme overrides only the palette roles bound to mode-dependent Semantic Tokens in the reference frames (fills/strokes bound to these variable ids in 1554:16825, 772:14572, 567:1430, 354:2382, 124:2371).",
+  "overrides": {
+    "palette.accent": {
+      "value": "rgb(0, 116, 224)",
+      "base": "rgb(208, 0, 111)",
+      "variable": "color/primary/default",
+      "variableId": "VariableID:2:2151"
+    },
+    "palette.accentHover": {
+      "value": "rgb(64, 163, 255)",
+      "base": "rgb(244, 52, 154)",
+      "variable": "color/primary/hover",
+      "variableId": "VariableID:2:2122"
+    },
+    "palette.headingFg": {
+      "value": "rgb(0, 116, 224)",
+      "base": "rgb(131, 0, 81)",
+      "variable": "color/fg/title",
+      "variableId": "VariableID:53:175"
+    },
+    "palette.darkBandBg": {
+      "value": "rgb(0, 116, 224)",
+      "base": "rgb(131, 0, 81)",
+      "variable": "color/surface/brand 2",
+      "variableId": "VariableID:307:3193"
+    },
+    "palette.lightBandBg": {
+      "value": "rgb(198, 237, 249)",
+      "base": "rgb(235, 239, 238)",
+      "variable": "color/surface/secondary",
+      "variableId": "VariableID:2:2080"
+    },
+    "palette.linkHoverFg": {
+      "value": "rgb(0, 116, 224)",
+      "base": "rgb(208, 0, 111)",
+      "variable": "color/fg/link-hover",
+      "variableId": "VariableID:2:2132"
+    },
+    "buttons.primary.background": {
+      "value": "rgb(0, 116, 224)",
+      "base": "rgb(208, 0, 111)",
+      "variable": "color/primary/default",
+      "variableId": "VariableID:2:2151"
+    },
+    "buttons.primary.hoverBackground": {
+      "value": "rgb(64, 163, 255)",
+      "base": "rgb(244, 52, 154)",
+      "variable": "color/primary/hover",
+      "variableId": "VariableID:2:2122"
+    },
+    "buttons.large.background": {
+      "value": "rgb(0, 116, 224)",
+      "base": "rgb(208, 0, 111)",
+      "variable": "color/primary/default",
+      "variableId": "VariableID:2:2151"
+    },
+    "buttons.secondary.color": {
+      "value": "rgb(0, 116, 224)",
+      "base": "rgb(208, 0, 111)",
+      "variable": "color/primary/default",
+      "variableId": "VariableID:2:2151"
+    },
+    "cards.primary.background": {
+      "value": "rgb(198, 237, 249)",
+      "base": "rgb(235, 239, 238)",
+      "variable": "color/surface/secondary",
+      "variableId": "VariableID:2:2080"
+    },
+    "cards.primary.color": {
+      "value": "rgb(0, 22, 99)",
+      "base": "rgb(208, 0, 111)",
+      "variable": "color/fg/brand",
+      "variableId": "VariableID:109:448"
+    },
+    "cards.primary.titleColor": {
+      "value": "rgb(0, 22, 99)",
+      "base": "rgb(208, 0, 111)",
+      "variable": "color/fg/brand",
+      "variableId": "VariableID:109:448"
+    },
+    "buttons.secondary.border": {
+      "value": "1px solid rgb(0, 116, 224)",
+      "base": "1px solid rgb(208, 0, 111)",
+      "variable": "color/primary/default",
+      "variableId": "VariableID:2:2151"
+    }
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:reskin",
+    "writtenAt": "2026-12-10T08:12:16Z",
+    "stardustVersion": "1.5.0"
+  },
+  "site": {
+    "originUrl": "https://www.myastrazeneca.co.uk",
+    "deployUrl": null,
+    "extractedAt": "2026-12-10T07:48:14.911Z",
+    "pageCap": 3,
+    "totalDiscovered": 3,
+    "crawled": 3,
+    "scopeNote": "user-requested: exactly these three pages (no full-site crawl)"
+  },
+  "designSource": {
+    "url": "https://www.figma.com/design/zxQQTIE6G89gdm9c2gFgCd?node-id=240-2291",
+    "capturedAt": "2026-12-10T07:55:05Z",
+    "path": "stardust/canon-source/"
+  },
+  "direction": null,
+  "flow": "reskin",
+  "flowChosenAt": "2026-12-10T07:48:14.911Z",
+  "flowSource": "user-phrase",
+  "pages": [
+    {
+      "slug": "imfinzi-bladder-cancer-html",
+      "url": "https://www.myastrazeneca.co.uk/imfinzi/bladder-cancer.html",
+      "title": "IMFINZI (durvalumab) MIBC | Home",
+      "type": "program",
+      "status": "prototyped",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-10T07:46:31.847Z"
+        },
+        {
+          "status": "prototyped",
+          "at": "2026-12-10T08:12:15Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/imfinzi-bladder-cancer-html.json",
+      "prototypePath": "stardust/reskin/pages/imfinzi-bladder-cancer-html.html",
+      "migratedPath": null
+    },
+    {
+      "slug": "imfinzi-gastrointestinal-cancer-imfinzi-hcc-why-stride-html",
+      "url": "https://www.myastrazeneca.co.uk/imfinzi/gastrointestinal-cancer/imfinzi-hcc-why-stride.html",
+      "title": "IMFINZI (durvalumab) HCC | Gastrointestinal Cancer | AstraZeneca UK",
+      "type": "program",
+      "status": "prototyped",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-10T07:46:32.665Z"
+        },
+        {
+          "status": "prototyped",
+          "at": "2026-12-10T08:12:16Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/imfinzi-gastrointestinal-cancer-imfinzi-hcc-why-stride-html.json",
+      "prototypePath": "stardust/reskin/pages/imfinzi-gastrointestinal-cancer-imfinzi-hcc-why-stride-html.html",
+      "migratedPath": null
+    },
+    {
+      "slug": "fluenz-html",
+      "url": "https://www.myastrazeneca.co.uk/fluenz.html",
+      "title": "FLUENZ® nasal spray suspension (influenza vaccine live attenuated nasal)",
+      "type": "landing",
+      "status": "prototyped",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-10T07:46:33.869Z"
+        },
+        {
+          "status": "prototyped",
+          "at": "2026-12-10T08:12:16Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/fluenz-html.json",
+      "prototypePath": "stardust/reskin/pages/fluenz-html.html",
+      "migratedPath": null
+    }
+  ]
+}

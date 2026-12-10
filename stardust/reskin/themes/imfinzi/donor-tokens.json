@@ -1,0 +1,1761 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:reskin/figma-donor.mjs",
+    "writtenAt": "2026-12-10T07:55:05Z",
+    "readArtifacts": [
+      "stardust/reskin/curation-rules.json",
+      "stardust/canon-source/foundation/",
+      "stardust/canon-source/module-candidates.json",
+      "stardust/canon-source/assets/screenshots/index.json"
+    ],
+    "synthesizedInputs": []
+  },
+  "donor": "https://www.figma.com/design/zxQQTIE6G89gdm9c2gFgCd?node-id=240-2291",
+  "curatedFrom": "reskin/curation-rules.json@v1; canon-source/foundation (figma version 2430910641206695077)",
+  "note": "Pinned reference per module family: page: Product Overview (node 1554:16825, 1440px, mode AstraZeneca); type: Font Styles (H1 to H6) (node 208:75, 1440px, mode AstraZeneca); buttons: Button component (node 434:1203, 1440px, mode AstraZeneca); cards: Cards Container (node 772:14572, 1440px, mode AstraZeneca); table: Tables (node 829:12117, 1440px, mode AstraZeneca); hero: Teaser / Home Hero Branded (node 1554:15666, 1440px, mode AstraZeneca); header: Header (node 339:436, 1440px, mode AstraZeneca); footer: Footer (node 339:2264, 1440px, mode AstraZeneca); accordion: Accordion (node 567:1430, 1440px, mode AstraZeneca); carousel: Carousel (node 624:9372, 1440px, mode AstraZeneca); alert: Alert (node 1825:20796, 1440px, mode AstraZeneca); modal: Modal (node 624:6087, 1440px, mode AstraZeneca); tabs: Tabs (node 1101:14956, 1440px, mode AstraZeneca); form: Form (node 155:2787, 1440px, mode AstraZeneca). Other frames corroborate. | THEMED: Imfinzi + Imjudo mode overrides from stardust/reskin/themes/imfinzi.json",
+  "palette": {
+    "pageBg": "rgb(255, 255, 255)",
+    "bodyFg": "rgb(79, 85, 85)",
+    "headingFg": "rgb(172, 24, 46)",
+    "mutedFg": "rgb(98, 106, 106)",
+    "accent": "rgb(172, 24, 46)",
+    "accentHover": "rgb(219, 61, 85)",
+    "darkBandBg": "rgb(172, 24, 46)",
+    "darkBandFg": "rgb(255, 255, 255)",
+    "lightBandBg": "rgb(245, 232, 234)",
+    "overlay": "rgba(63, 68, 68, 0.75)",
+    "tableHeaderBg": "rgb(157, 176, 172)",
+    "tableStripeBg": "rgb(235, 239, 238)",
+    "linkFg": "rgb(79, 85, 85)",
+    "linkHoverFg": "rgb(0, 50, 98)",
+    "focusRing": "rgb(131, 0, 81)",
+    "border": "rgb(176, 181, 181)"
+  },
+  "type": {
+    "family": "\"Inter\", Arial, sans-serif",
+    "familyNote": "adopted as a token string with a local fallback; no font files from Figma; family equivalence applied: \"Inter\" → \"\"Inter\", Arial, sans-serif\", \"Lexia\" → \"\"Roboto Slab\", Georgia, serif\"",
+    "headingFamily": "\"Roboto Slab\", Georgia, serif",
+    "display": {
+      "fontFamily": "\"Roboto Slab\", Georgia, serif",
+      "fontSize": "60px",
+      "fontWeight": "400",
+      "lineHeight": "76.38px",
+      "letterSpacing": "normal",
+      "textAlign": "left"
+    },
+    "h2": {
+      "fontFamily": "\"Roboto Slab\", Georgia, serif",
+      "fontSize": "48px",
+      "fontWeight": "700",
+      "lineHeight": "57.6px",
+      "letterSpacing": "normal"
+    },
+    "h3": {
+      "fontFamily": "\"Roboto Slab\", Georgia, serif",
+      "fontSize": "36px",
+      "fontWeight": "700",
+      "lineHeight": "43.2px",
+      "letterSpacing": "normal"
+    },
+    "h4": {
+      "fontFamily": "\"Roboto Slab\", Georgia, serif",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "lineHeight": "28.13px",
+      "letterSpacing": "normal"
+    },
+    "body": {
+      "fontFamily": "\"Inter\", Arial, sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "24px",
+      "letterSpacing": "normal"
+    },
+    "lede": {
+      "fontFamily": "\"Inter\", Arial, sans-serif",
+      "fontSize": "18px",
+      "fontWeight": "400",
+      "lineHeight": "27px",
+      "letterSpacing": "normal"
+    },
+    "small": {
+      "fontFamily": "\"Inter\", Arial, sans-serif",
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "lineHeight": "21px",
+      "letterSpacing": "normal"
+    },
+    "table": {
+      "fontFamily": "\"Inter\", Arial, sans-serif",
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "lineHeight": "21px",
+      "letterSpacing": "normal"
+    },
+    "mobile": {
+      "h2": {
+        "fontFamily": "\"Roboto Slab\", Georgia, serif",
+        "fontSize": "36px",
+        "fontWeight": "700",
+        "lineHeight": "43.2px",
+        "letterSpacing": "normal"
+      },
+      "display": {
+        "fontSize": "42px",
+        "fontWeight": "400",
+        "lineHeight": "53.47px",
+        "fontFamily": "\"Lexia\", Georgia, serif"
+      },
+      "h3": {
+        "fontSize": "30px",
+        "fontWeight": "700",
+        "lineHeight": "36px",
+        "fontFamily": "\"Lexia\", Georgia, serif"
+      },
+      "h4": {
+        "fontSize": "22px",
+        "fontWeight": "400",
+        "lineHeight": "25.78px",
+        "fontFamily": "\"Lexia\", Georgia, serif"
+      }
+    }
+  },
+  "layout": {
+    "containerMaxWidth": "1180px",
+    "sectionPaddingY": "40px",
+    "gutter": "16px",
+    "tableCellPadding": "16px",
+    "mobile": {
+      "sectionPaddingY": "20px",
+      "gutter": "16px"
+    },
+    "navHeight": "98px",
+    "containerPadding": "0 16px",
+    "navAlign": "center"
+  },
+  "buttons": {
+    "primary": {
+      "background": "rgb(172, 24, 46)",
+      "color": "rgb(255, 255, 255)",
+      "fontFamily": "\"Inter\", Arial, sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "lineHeight": "24px",
+      "letterSpacing": "normal",
+      "borderRadius": "4px",
+      "padding": "0px 16px",
+      "height": "42px",
+      "hoverBackground": "rgb(219, 61, 85)"
+    },
+    "secondary": {
+      "background": "rgb(255, 255, 255)",
+      "color": "rgb(172, 24, 46)",
+      "fontFamily": "\"Inter\", Arial, sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "lineHeight": "24px",
+      "letterSpacing": "normal",
+      "borderRadius": "4px",
+      "padding": "0px 16px",
+      "border": "1px solid rgb(172, 24, 46)",
+      "height": "42px"
+    },
+    "tertiary": {
+      "background": "rgb(255, 255, 255)",
+      "color": "rgb(79, 85, 85)",
+      "fontFamily": "\"Inter\", Arial, sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "lineHeight": "24px",
+      "letterSpacing": "normal",
+      "borderRadius": "4px",
+      "padding": "0px 16px",
+      "border": "1px solid rgb(79, 85, 85)",
+      "height": "42px"
+    },
+    "large": {
+      "background": "rgb(172, 24, 46)",
+      "color": "rgb(255, 255, 255)",
+      "fontFamily": "\"Inter\", Arial, sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "lineHeight": "24px",
+      "letterSpacing": "normal",
+      "borderRadius": "4px",
+      "padding": "0px 16px",
+      "height": "54px"
+    }
+  },
+  "cards": {
+    "primary": {
+      "background": "rgb(245, 232, 234)",
+      "color": "rgb(0, 50, 98)",
+      "fontFamily": "\"Roboto Slab\", Georgia, serif",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "letterSpacing": "normal",
+      "borderRadius": "8px",
+      "padding": "24px",
+      "titleColor": "rgb(0, 50, 98)"
+    }
+  },
+  "radii": {
+    "button": "4px",
+    "card": "8px",
+    "media": "8px",
+    "alert": "12px",
+    "pill": "9999px"
+  },
+  "shadows": {
+    "focusRing": "rgb(131, 0, 81) 0px 0px 0px 4px, rgb(248, 248, 248) 0px 0px 0px 2px",
+    "dropdown": "rgba(0, 0, 0, 0.1) 0px 4px 6px -1px",
+    "tooltip": "rgba(29, 41, 61, 0.1) 0px 4px 6px -1px, rgba(29, 41, 61, 0.1) 0px 2px 4px -2px"
+  },
+  "motifs": [
+    "image background (IMAGE) on Image Placeholder, card, node I1601:27533;124:2288",
+    "AstraZeneca logo with gold sunburst mark sits top-left in header and footer and above the branded hero headline",
+    "soft aqua-to-violet gradient imagery as placeholder art; real pages supply photography",
+    "full-bleed alternating white / platinum #ebefee bands with a mulberry #830051 CTA band near the page end",
+    "graphite rgba(63,68,68,0.75) scrim over full-bleed hero images",
+    "mulberry 4px focus ring with a 2px light inner ring on interactive elements",
+    "circular outlined magenta arrow buttons and dot pagination for carousels"
+  ],
+  "nodeRefs": {
+    "palette.pageBg": {
+      "node": "232:1172",
+      "figma": {
+        "color": {
+          "r": 1,
+          "g": 1,
+          "b": 1,
+          "a": 1
+        },
+        "opacity": 1
+      },
+      "via": "rest"
+    },
+    "palette.bodyFg": {
+      "node": "I208:76;439:4300",
+      "figma": {
+        "color": {
+          "r": 0.30980393290519714,
+          "g": 0.3333333432674408,
+          "b": 0.3333333432674408,
+          "a": 1
+        },
+        "opacity": 1
+      },
+      "via": "rest"
+    },
+    "palette.headingFg": {
+      "node": "232:1733",
+      "figma": {
+        "color": {
+          "r": 0.5137255191802979,
+          "g": 0,
+          "b": 0.3176470696926117,
+          "a": 1
+        },
+        "opacity": 1
+      },
+      "via": "rest"
+    },
+    "palette.mutedFg": {
+      "node": "I208:76;439:4301",
+      "figma": {
+        "color": {
+          "r": 0.3843137323856354,
+          "g": 0.4156862795352936,
+          "b": 0.4156862795352936,
+          "a": 1
+        },
+        "opacity": 1
+      },
+      "via": "rest"
+    },
+    "palette.accent": {
+      "node": "232:1175",
+      "figma": {
+        "color": {
+          "r": 0.8156862854957581,
+          "g": 0,
+          "b": 0.43529412150382996,
+          "a": 1
+        },
+        "opacity": 1
+      },
+      "via": "rest"
+    },
+    "palette.accentHover": {
+      "node": "104:1074",
+      "figma": {
+        "color": {
+          "r": 0.95686274766922,
+          "g": 0.20392157137393951,
+          "b": 0.6039215922355652,
+          "a": 1
+        },
+        "opacity": 1
+      },
+      "via": "rest"
+    },
+    "palette.darkBandBg": {
+      "node": "232:1733",
+      "figma": {
+        "color": {
+          "r": 0.5137255191802979,
+          "g": 0,
+          "b": 0.3176470696926117,
+          "a": 1
+        },
+        "opacity": 1
+      },
+      "via": "rest"
+    },
+    "palette.darkBandFg": {
+      "node": "232:1172",
+      "figma": {
+        "color": {
+          "r": 1,
+          "g": 1,
+          "b": 1,
+          "a": 1
+        },
+        "opacity": 1
+      },
+      "via": "rest"
+    },
+    "palette.lightBandBg": {
+      "node": "232:1173",
+      "figma": {
+        "color": {
+          "r": 0.9215686321258545,
+          "g": 0.9372549057006836,
+          "b": 0.9333333373069763,
+          "a": 1
+        },
+        "opacity": 1
+      },
+      "via": "rest"
+    },
+    "palette.overlay": {
+      "node": "239:2230",
+      "figma": {
+        "color": {
+          "r": 0.24705882370471954,
+          "g": 0.2666666805744171,
+          "b": 0.2666666805744171,
+          "a": 1
+        },
+        "opacity": 0.75
+      },
+      "via": "rest"
+    },
+    "palette.tableHeaderBg": {
+      "node": "I208:76;439:4297;439:4305",
+      "figma": {
+        "color": {
+          "r": 0.615686297416687,
+          "g": 0.6901960968971252,
+          "b": 0.6745098233222961,
+          "a": 1
+        },
+        "opacity": 1
+      },
+      "via": "rest"
+    },
+    "palette.tableStripeBg": {
+      "node": "232:1173",
+      "figma": {
+        "color": {
+          "r": 0.9215686321258545,
+          "g": 0.9372549057006836,
+          "b": 0.9333333373069763,
+          "a": 1
+        },
+        "opacity": 1
+      },
+      "via": "rest"
+    },
+    "palette.linkFg": {
+      "node": "I208:76;439:4300",
+      "figma": {
+        "color": {
+          "r": 0.30980393290519714,
+          "g": 0.3333333432674408,
+          "b": 0.3333333432674408,
+          "a": 1
+        },
+        "opacity": 1
+      },
+      "via": "rest"
+    },
+    "palette.linkHoverFg": {
+      "node": "232:1175",
+      "figma": {
+        "color": {
+          "r": 0.8156862854957581,
+          "g": 0,
+          "b": 0.43529412150382996,
+          "a": 1
+        },
+        "opacity": 1
+      },
+      "via": "rest"
+    },
+    "palette.focusRing": {
+      "node": "232:1733",
+      "figma": {
+        "color": {
+          "r": 0.5137255191802979,
+          "g": 0,
+          "b": 0.3176470696926117,
+          "a": 1
+        },
+        "opacity": 1
+      },
+      "via": "rest"
+    },
+    "palette.border": {
+      "node": "I104:1183;30:462",
+      "figma": {
+        "color": {
+          "r": 0.6901960968971252,
+          "g": 0.7098039388656616,
+          "b": 0.7098039388656616,
+          "a": 1
+        },
+        "opacity": 1
+      },
+      "via": "rest"
+    },
+    "type.family": {
+      "node": "I208:76;439:4295",
+      "figma": "Inter",
+      "via": "rest",
+      "normalizedBy": [
+        "family-stack"
+      ]
+    },
+    "type.headingFamily": {
+      "node": "208:95",
+      "figma": "Lexia",
+      "via": "rest",
+      "normalizedBy": [
+        "family-stack"
+      ]
+    },
+    "type.display.fontFamily": {
+      "node": "208:83",
+      "figma": "Lexia",
+      "via": "rest",
+      "normalizedBy": [
+        "family-stack"
+      ]
+    },
+    "type.display.fontSize": {
+      "node": "208:83",
+      "figma": 60,
+      "via": "rest"
+    },
+    "type.display.fontWeight": {
+      "node": "208:83",
+      "figma": 400,
+      "via": "rest"
+    },
+    "type.display.lineHeight": {
+      "node": "208:83",
+      "figma": {
+        "lineHeightPx": 76.37999725341797,
+        "lineHeightUnit": "INTRINSIC_%",
+        "fontSize": 60
+      },
+      "via": "rest"
+    },
+    "type.display.letterSpacing": {
+      "node": "208:83",
+      "figma": {
+        "letterSpacing": 0,
+        "fontSize": 60
+      },
+      "via": "rest"
+    },
+    "type.h2.fontFamily": {
+      "node": "I208:76;439:4296",
+      "figma": "Lexia",
+      "via": "rest",
+      "normalizedBy": [
+        "family-stack"
+      ]
+    },
+    "type.h2.fontSize": {
+      "node": "I208:76;439:4296",
+      "figma": 48,
+      "via": "rest"
+    },
+    "type.h2.fontWeight": {
+      "node": "I208:76;439:4296",
+      "figma": 700,
+      "via": "rest"
+    },
+    "type.h2.lineHeight": {
+      "node": "I208:76;439:4296",
+      "figma": {
+        "lineHeightPx": 57.60000228881836,
+        "lineHeightUnit": "INTRINSIC_%",
+        "fontSize": 48
+      },
+      "via": "rest"
+    },
+    "type.h2.letterSpacing": {
+      "node": "I208:76;439:4296",
+      "figma": {
+        "letterSpacing": 0,
+        "fontSize": 48
+      },
+      "via": "rest"
+    },
+    "type.h3.fontFamily": {
+      "node": "208:95",
+      "figma": "Lexia",
+      "via": "rest",
+      "normalizedBy": [
+        "family-stack"
+      ]
+    },
+    "type.h3.fontSize": {
+      "node": "208:95",
+      "figma": 36,
+      "via": "rest"
+    },
+    "type.h3.fontWeight": {
+      "node": "208:95",
+      "figma": 700,
+      "via": "rest"
+    },
+    "type.h3.lineHeight": {
+      "node": "208:95",
+      "figma": {
+        "lineHeightPx": 43.20000076293945,
+        "lineHeightUnit": "INTRINSIC_%",
+        "fontSize": 36
+      },
+      "via": "rest"
+    },
+    "type.h3.letterSpacing": {
+      "node": "208:95",
+      "figma": {
+        "letterSpacing": 0,
+        "fontSize": 36
+      },
+      "via": "rest"
+    },
+    "type.h4.fontFamily": {
+      "node": "208:101",
+      "figma": "Lexia",
+      "via": "rest",
+      "normalizedBy": [
+        "family-stack"
+      ]
+    },
+    "type.h4.fontSize": {
+      "node": "208:101",
+      "figma": 24,
+      "via": "rest"
+    },
+    "type.h4.fontWeight": {
+      "node": "208:101",
+      "figma": 400,
+      "via": "rest"
+    },
+    "type.h4.lineHeight": {
+      "node": "208:101",
+      "figma": {
+        "lineHeightPx": 28.125,
+        "lineHeightUnit": "INTRINSIC_%",
+        "fontSize": 24
+      },
+      "via": "rest"
+    },
+    "type.h4.letterSpacing": {
+      "node": "208:101",
+      "figma": {
+        "letterSpacing": 0,
+        "fontSize": 24
+      },
+      "via": "rest"
+    },
+    "type.body.fontFamily": {
+      "node": "I208:76;439:4295",
+      "figma": "Inter",
+      "via": "rest",
+      "normalizedBy": [
+        "family-stack"
+      ]
+    },
+    "type.body.fontSize": {
+      "node": "I208:76;439:4295",
+      "figma": 16,
+      "via": "rest"
+    },
+    "type.body.fontWeight": {
+      "node": "I208:76;439:4295",
+      "figma": 400,
+      "via": "rest"
+    },
+    "type.body.lineHeight": {
+      "node": "I208:76;439:4295",
+      "figma": {
+        "lineHeightPx": 24,
+        "lineHeightUnit": "FONT_SIZE_%",
+        "fontSize": 16
+      },
+      "via": "rest"
+    },
+    "type.body.letterSpacing": {
+      "node": "I208:76;439:4295",
+      "figma": {
+        "letterSpacing": 0,
+        "fontSize": 16
+      },
+      "via": "rest"
+    },
+    "type.lede.fontFamily": {
+      "node": "210:355",
+      "figma": "Inter",
+      "via": "rest",
+      "normalizedBy": [
+        "family-stack"
+      ]
+    },
+    "type.lede.fontSize": {
+      "node": "210:355",
+      "figma": 18,
+      "via": "rest"
+    },
+    "type.lede.fontWeight": {
+      "node": "210:355",
+      "figma": 400,
+      "via": "rest"
+    },
+    "type.lede.lineHeight": {
+      "node": "210:355",
+      "figma": {
+        "lineHeightPx": 27,
+        "lineHeightUnit": "FONT_SIZE_%",
+        "fontSize": 18
+      },
+      "via": "rest"
+    },
+    "type.lede.letterSpacing": {
+      "node": "210:355",
+      "figma": {
+        "letterSpacing": 0,
+        "fontSize": 18
+      },
+      "via": "rest"
+    },
+    "type.small.fontFamily": {
+      "node": "I208:76;439:4303",
+      "figma": "Inter",
+      "via": "rest",
+      "normalizedBy": [
+        "family-stack"
+      ]
+    },
+    "type.small.fontSize": {
+      "node": "I208:76;439:4303",
+      "figma": 14,
+      "via": "rest"
+    },
+    "type.small.fontWeight": {
+      "node": "I208:76;439:4303",
+      "figma": 400,
+      "via": "rest"
+    },
+    "type.small.lineHeight": {
+      "node": "I208:76;439:4303",
+      "figma": {
+        "lineHeightPx": 21,
+        "lineHeightUnit": "FONT_SIZE_%",
+        "fontSize": 14
+      },
+      "via": "rest"
+    },
+    "type.small.letterSpacing": {
+      "node": "I208:76;439:4303",
+      "figma": {
+        "letterSpacing": 0,
+        "fontSize": 14
+      },
+      "via": "rest"
+    },
+    "type.table.fontFamily": {
+      "node": "I208:76;439:4303",
+      "figma": "Inter",
+      "via": "rest",
+      "normalizedBy": [
+        "family-stack"
+      ]
+    },
+    "type.table.fontSize": {
+      "node": "I208:76;439:4303",
+      "figma": 14,
+      "via": "rest"
+    },
+    "type.table.fontWeight": {
+      "node": "I208:76;439:4303",
+      "figma": 400,
+      "via": "rest"
+    },
+    "type.table.lineHeight": {
+      "node": "I208:76;439:4303",
+      "figma": {
+        "lineHeightPx": 21,
+        "lineHeightUnit": "FONT_SIZE_%",
+        "fontSize": 14
+      },
+      "via": "rest"
+    },
+    "type.table.letterSpacing": {
+      "node": "I208:76;439:4303",
+      "figma": {
+        "letterSpacing": 0,
+        "fontSize": 14
+      },
+      "via": "rest"
+    },
+    "layout.containerMaxWidth": {
+      "node": "118:548",
+      "figma": {
+        "kind": "max-width",
+        "px": 1180
+      },
+      "via": "rest"
+    },
+    "layout.sectionPaddingY": {
+      "node": "232:1172",
+      "figma": {
+        "kind": "padding",
+        "px": 40
+      },
+      "via": "rest"
+    },
+    "layout.gutter": {
+      "node": "1267:28166",
+      "figma": {
+        "kind": "padding",
+        "px": 16
+      },
+      "via": "rest"
+    },
+    "layout.tableCellPadding": {
+      "node": "1267:28166",
+      "figma": {
+        "kind": "padding",
+        "px": 16
+      },
+      "via": "rest"
+    },
+    "buttons.primary.background": {
+      "node": "438:4392",
+      "figma": {
+        "blendMode": "NORMAL",
+        "type": "SOLID",
+        "color": {
+          "r": 0.8156862854957581,
+          "g": 0,
+          "b": 0.43529412150382996,
+          "a": 1
+        },
+        "boundVariables": {
+          "color": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:2:2151"
+          }
+        }
+      },
+      "via": "rest"
+    },
+    "buttons.primary.color": {
+      "node": "I438:4392;1:216",
+      "figma": {
+        "blendMode": "NORMAL",
+        "type": "SOLID",
+        "color": {
+          "r": 1,
+          "g": 1,
+          "b": 1,
+          "a": 1
+        },
+        "boundVariables": {
+          "color": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:2:2114"
+          }
+        }
+      },
+      "via": "rest"
+    },
+    "buttons.primary.fontFamily": {
+      "node": "I438:4392;1:216",
+      "figma": "Inter",
+      "via": "rest",
+      "normalizedBy": [
+        "family-stack"
+      ]
+    },
+    "buttons.primary.fontSize": {
+      "node": "I438:4392;1:216",
+      "figma": 16,
+      "via": "rest"
+    },
+    "buttons.primary.fontWeight": {
+      "node": "I438:4392;1:216",
+      "figma": 700,
+      "via": "rest"
+    },
+    "buttons.primary.lineHeight": {
+      "node": "I438:4392;1:216",
+      "figma": {
+        "lineHeightPx": 24,
+        "lineHeightUnit": "FONT_SIZE_%",
+        "fontSize": 16
+      },
+      "via": "rest"
+    },
+    "buttons.primary.letterSpacing": {
+      "node": "I438:4392;1:216",
+      "figma": {
+        "letterSpacing": 0,
+        "fontSize": 16
+      },
+      "via": "rest"
+    },
+    "buttons.primary.borderRadius": {
+      "node": "438:4392",
+      "figma": 4,
+      "via": "rest"
+    },
+    "buttons.primary.padding": {
+      "node": "438:4392",
+      "figma": [
+        0,
+        16,
+        0,
+        16
+      ],
+      "via": "rest"
+    },
+    "buttons.primary.height": {
+      "node": "438:4392",
+      "figma": 42,
+      "via": "rest"
+    },
+    "buttons.secondary.background": {
+      "node": "438:4451",
+      "figma": {
+        "blendMode": "NORMAL",
+        "type": "SOLID",
+        "color": {
+          "r": 1,
+          "g": 1,
+          "b": 1,
+          "a": 1
+        },
+        "boundVariables": {
+          "color": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:2:2111"
+          }
+        }
+      },
+      "via": "rest"
+    },
+    "buttons.secondary.color": {
+      "node": "I438:4451;1:234",
+      "figma": {
+        "blendMode": "NORMAL",
+        "type": "SOLID",
+        "color": {
+          "r": 0.8156862854957581,
+          "g": 0,
+          "b": 0.43529412150382996,
+          "a": 1
+        },
+        "boundVariables": {
+          "color": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:109:448"
+          }
+        }
+      },
+      "via": "rest"
+    },
+    "buttons.secondary.fontFamily": {
+      "node": "I438:4451;1:234",
+      "figma": "Inter",
+      "via": "rest",
+      "normalizedBy": [
+        "family-stack"
+      ]
+    },
+    "buttons.secondary.fontSize": {
+      "node": "I438:4451;1:234",
+      "figma": 16,
+      "via": "rest"
+    },
+    "buttons.secondary.fontWeight": {
+      "node": "I438:4451;1:234",
+      "figma": 700,
+      "via": "rest"
+    },
+    "buttons.secondary.lineHeight": {
+      "node": "I438:4451;1:234",
+      "figma": {
+        "lineHeightPx": 24,
+        "lineHeightUnit": "FONT_SIZE_%",
+        "fontSize": 16
+      },
+      "via": "rest"
+    },
+    "buttons.secondary.letterSpacing": {
+      "node": "I438:4451;1:234",
+      "figma": {
+        "letterSpacing": 0,
+        "fontSize": 16
+      },
+      "via": "rest"
+    },
+    "buttons.secondary.borderRadius": {
+      "node": "438:4451",
+      "figma": 4,
+      "via": "rest"
+    },
+    "buttons.secondary.padding": {
+      "node": "438:4451",
+      "figma": [
+        0,
+        16,
+        0,
+        16
+      ],
+      "via": "rest"
+    },
+    "buttons.secondary.border": {
+      "node": "438:4451",
+      "figma": {
+        "strokeWeight": 1,
+        "paint": {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": {
+            "r": 0.8156862854957581,
+            "g": 0,
+            "b": 0.43529412150382996,
+            "a": 1
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:109:447"
+            }
+          }
+        }
+      },
+      "via": "rest"
+    },
+    "buttons.secondary.height": {
+      "node": "438:4451",
+      "figma": 42,
+      "via": "rest"
+    },
+    "buttons.tertiary.background": {
+      "node": "438:4463",
+      "figma": {
+        "blendMode": "NORMAL",
+        "type": "SOLID",
+        "color": {
+          "r": 1,
+          "g": 1,
+          "b": 1,
+          "a": 1
+        },
+        "boundVariables": {
+          "color": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:113:969"
+          }
+        }
+      },
+      "via": "rest"
+    },
+    "buttons.tertiary.color": {
+      "node": "I438:4463;1:252",
+      "figma": {
+        "blendMode": "NORMAL",
+        "type": "SOLID",
+        "color": {
+          "r": 0.30980393290519714,
+          "g": 0.3333333432674408,
+          "b": 0.3333333432674408,
+          "a": 1
+        },
+        "boundVariables": {
+          "color": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:2:2115"
+          }
+        }
+      },
+      "via": "rest"
+    },
+    "buttons.tertiary.fontFamily": {
+      "node": "I438:4463;1:252",
+      "figma": "Inter",
+      "via": "rest",
+      "normalizedBy": [
+        "family-stack"
+      ]
+    },
+    "buttons.tertiary.fontSize": {
+      "node": "I438:4463;1:252",
+      "figma": 16,
+      "via": "rest"
+    },
+    "buttons.tertiary.fontWeight": {
+      "node": "I438:4463;1:252",
+      "figma": 700,
+      "via": "rest"
+    },
+    "buttons.tertiary.lineHeight": {
+      "node": "I438:4463;1:252",
+      "figma": {
+        "lineHeightPx": 24,
+        "lineHeightUnit": "FONT_SIZE_%",
+        "fontSize": 16
+      },
+      "via": "rest"
+    },
+    "buttons.tertiary.letterSpacing": {
+      "node": "I438:4463;1:252",
+      "figma": {
+        "letterSpacing": 0,
+        "fontSize": 16
+      },
+      "via": "rest"
+    },
+    "buttons.tertiary.borderRadius": {
+      "node": "438:4463",
+      "figma": 4,
+      "via": "rest"
+    },
+    "buttons.tertiary.padding": {
+      "node": "438:4463",
+      "figma": [
+        0,
+        16,
+        0,
+        16
+      ],
+      "via": "rest"
+    },
+    "buttons.tertiary.border": {
+      "node": "438:4463",
+      "figma": {
+        "strokeWeight": 1,
+        "paint": {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": {
+            "r": 0.30980393290519714,
+            "g": 0.3333333432674408,
+            "b": 0.3333333432674408,
+            "a": 1
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:109:962"
+            }
+          }
+        }
+      },
+      "via": "rest"
+    },
+    "buttons.tertiary.height": {
+      "node": "438:4463",
+      "figma": 42,
+      "via": "rest"
+    },
+    "buttons.large.background": {
+      "node": "438:4290",
+      "figma": {
+        "blendMode": "NORMAL",
+        "type": "SOLID",
+        "color": {
+          "r": 0.8156862854957581,
+          "g": 0,
+          "b": 0.43529412150382996,
+          "a": 1
+        },
+        "boundVariables": {
+          "color": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:2:2151"
+          }
+        }
+      },
+      "via": "rest"
+    },
+    "buttons.large.color": {
+      "node": "I438:4290;1:220",
+      "figma": {
+        "blendMode": "NORMAL",
+        "type": "SOLID",
+        "color": {
+          "r": 1,
+          "g": 1,
+          "b": 1,
+          "a": 1
+        },
+        "boundVariables": {
+          "color": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:2:2114"
+          }
+        }
+      },
+      "via": "rest"
+    },
+    "buttons.large.fontFamily": {
+      "node": "I438:4290;1:220",
+      "figma": "Inter",
+      "via": "rest",
+      "normalizedBy": [
+        "family-stack"
+      ]
+    },
+    "buttons.large.fontSize": {
+      "node": "I438:4290;1:220",
+      "figma": 16,
+      "via": "rest"
+    },
+    "buttons.large.fontWeight": {
+      "node": "I438:4290;1:220",
+      "figma": 700,
+      "via": "rest"
+    },
+    "buttons.large.lineHeight": {
+      "node": "I438:4290;1:220",
+      "figma": {
+        "lineHeightPx": 24,
+        "lineHeightUnit": "FONT_SIZE_%",
+        "fontSize": 16
+      },
+      "via": "rest"
+    },
+    "buttons.large.letterSpacing": {
+      "node": "I438:4290;1:220",
+      "figma": {
+        "letterSpacing": 0,
+        "fontSize": 16
+      },
+      "via": "rest"
+    },
+    "buttons.large.borderRadius": {
+      "node": "438:4290",
+      "figma": 4,
+      "via": "rest"
+    },
+    "buttons.large.padding": {
+      "node": "438:4290",
+      "figma": [
+        0,
+        16,
+        0,
+        16
+      ],
+      "via": "rest"
+    },
+    "buttons.large.height": {
+      "node": "438:4290",
+      "figma": 54,
+      "via": "rest"
+    },
+    "cards.primary.background": {
+      "node": "124:2287",
+      "figma": {
+        "blendMode": "NORMAL",
+        "type": "SOLID",
+        "color": {
+          "r": 0.9215686321258545,
+          "g": 0.9372549057006836,
+          "b": 0.9333333373069763,
+          "a": 1
+        },
+        "boundVariables": {
+          "color": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:2:2080"
+          }
+        }
+      },
+      "via": "rest"
+    },
+    "cards.primary.color": {
+      "node": "I367:4047;367:4359",
+      "figma": {
+        "blendMode": "NORMAL",
+        "type": "SOLID",
+        "color": {
+          "r": 0.8156862854957581,
+          "g": 0,
+          "b": 0.43529412150382996,
+          "a": 1
+        },
+        "boundVariables": {
+          "color": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:109:448"
+          }
+        }
+      },
+      "via": "rest"
+    },
+    "cards.primary.fontFamily": {
+      "node": "I367:4047;367:4359",
+      "figma": "Lexia",
+      "via": "rest",
+      "normalizedBy": [
+        "family-stack"
+      ]
+    },
+    "cards.primary.fontSize": {
+      "node": "I367:4047;367:4359",
+      "figma": 24,
+      "via": "rest"
+    },
+    "cards.primary.fontWeight": {
+      "node": "I367:4047;367:4359",
+      "figma": 400,
+      "via": "rest"
+    },
+    "cards.primary.letterSpacing": {
+      "node": "I367:4047;367:4359",
+      "figma": {
+        "letterSpacing": 0,
+        "fontSize": 24
+      },
+      "via": "rest"
+    },
+    "cards.primary.borderRadius": {
+      "node": "124:2287",
+      "figma": 8,
+      "via": "rest"
+    },
+    "cards.primary.titleColor": {
+      "node": "I367:4047;367:4359",
+      "figma": {
+        "blendMode": "NORMAL",
+        "type": "SOLID",
+        "color": {
+          "r": 0.8156862854957581,
+          "g": 0,
+          "b": 0.43529412150382996,
+          "a": 1
+        },
+        "boundVariables": {
+          "color": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:109:448"
+          }
+        }
+      },
+      "via": "rest"
+    },
+    "radii.button": {
+      "node": "438:4290",
+      "figma": 4,
+      "via": "rest"
+    },
+    "radii.card": {
+      "node": "232:1175",
+      "figma": 8,
+      "via": "rest"
+    },
+    "radii.media": {
+      "node": "232:1175",
+      "figma": 8,
+      "via": "rest"
+    },
+    "radii.alert": {
+      "node": "1267:28166",
+      "figma": 12,
+      "via": "rest"
+    },
+    "radii.pill": {
+      "node": "624:9376",
+      "figma": 9999,
+      "via": "rest"
+    },
+    "shadows.focusRing": {
+      "node": "89:377",
+      "figma": [
+        {
+          "type": "DROP_SHADOW",
+          "visible": true,
+          "color": {
+            "r": 0.5137255191802979,
+            "g": 0,
+            "b": 0.3176470696926117,
+            "a": 1
+          },
+          "blendMode": "NORMAL",
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "radius": 0,
+          "spread": 4,
+          "showShadowBehindNode": false,
+          "boundVariables": {
+            "radius": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:4b86e4da065af0279230f020a1fcd52c4ad54fe3/8330:155"
+            },
+            "spread": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:2d25290730da74b4dd004dfc6c214bea786814a5/8330:156"
+            },
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:3d8b5c8b169eedf58b87468ade64f9842f07e51c/8581:70"
+            },
+            "offsetX": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:03e2be318693c60c408f910b6012eefa81495442/8330:152"
+            },
+            "offsetY": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:b5aaaa4556c72aded35efed41e612fbaea0cd649/8330:150"
+            }
+          }
+        },
+        {
+          "type": "DROP_SHADOW",
+          "visible": true,
+          "color": {
+            "r": 0.9725490212440491,
+            "g": 0.9725490212440491,
+            "b": 0.9725490212440491,
+            "a": 1
+          },
+          "blendMode": "NORMAL",
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "radius": 0,
+          "spread": 2,
+          "showShadowBehindNode": false,
+          "boundVariables": {
+            "radius": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:4b86e4da065af0279230f020a1fcd52c4ad54fe3/8330:155"
+            },
+            "spread": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:26051b8d8f12bec48c5165519b0cc4ca10c942ba/8330:158"
+            },
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:f9c2ab069d710e8b84bd9515273920c6455e3bbd/8581:99"
+            },
+            "offsetX": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:03e2be318693c60c408f910b6012eefa81495442/8330:152"
+            },
+            "offsetY": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:b5aaaa4556c72aded35efed41e612fbaea0cd649/8330:150"
+            }
+          }
+        }
+      ],
+      "via": "rest"
+    },
+    "shadows.dropdown": {
+      "node": "354:4348",
+      "figma": [
+        {
+          "type": "DROP_SHADOW",
+          "visible": true,
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 0.10000000149011612
+          },
+          "blendMode": "NORMAL",
+          "offset": {
+            "x": 0,
+            "y": 4
+          },
+          "radius": 6,
+          "spread": -1,
+          "showShadowBehindNode": false,
+          "boundVariables": {
+            "radius": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:a086f81c75eaf3ffec797735b854c260d460ba4a/8041:2334"
+            },
+            "spread": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:e205f33ab8fa8d1056773152c50a58fc953d36c2/8041:2333"
+            },
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:9070c1d4e4e6c4ac6ffa2900610ec3a4570a43bc/8306:361"
+            },
+            "offsetY": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:91247b38ad6b71bf777e4bb7ef0880d2da5f0ec4/8041:2332"
+            }
+          }
+        }
+      ],
+      "via": "rest"
+    },
+    "shadows.tooltip": {
+      "node": "1562:26279",
+      "figma": [
+        {
+          "type": "DROP_SHADOW",
+          "visible": true,
+          "color": {
+            "r": 0.11372549086809158,
+            "g": 0.16078431904315948,
+            "b": 0.239215686917305,
+            "a": 0.10000000149011612
+          },
+          "blendMode": "NORMAL",
+          "offset": {
+            "x": 0,
+            "y": 4
+          },
+          "radius": 6,
+          "spread": -1,
+          "showShadowBehindNode": true
+        },
+        {
+          "type": "DROP_SHADOW",
+          "visible": true,
+          "color": {
+            "r": 0.11372549086809158,
+            "g": 0.16078431904315948,
+            "b": 0.239215686917305,
+            "a": 0.10000000149011612
+          },
+          "blendMode": "NORMAL",
+          "offset": {
+            "x": 0,
+            "y": 2
+          },
+          "radius": 4,
+          "spread": -2,
+          "showShadowBehindNode": true
+        }
+      ],
+      "via": "rest"
+    },
+    "type.mobile.h2.fontFamily": {
+      "node": "208:95",
+      "figma": "Lexia",
+      "via": "rest",
+      "normalizedBy": [
+        "family-stack"
+      ]
+    },
+    "type.mobile.h2.fontSize": {
+      "node": "208:95",
+      "figma": 36,
+      "via": "rest"
+    },
+    "type.mobile.h2.fontWeight": {
+      "node": "208:95",
+      "figma": 700,
+      "via": "rest"
+    },
+    "type.mobile.h2.lineHeight": {
+      "node": "208:95",
+      "figma": {
+        "lineHeightPx": 43.20000076293945,
+        "lineHeightUnit": "INTRINSIC_%",
+        "fontSize": 36
+      },
+      "via": "rest"
+    },
+    "type.mobile.h2.letterSpacing": {
+      "node": "208:95",
+      "figma": {
+        "letterSpacing": 0,
+        "fontSize": 36
+      },
+      "via": "rest"
+    },
+    "layout.mobile.sectionPaddingY": {
+      "node": "118:610",
+      "figma": {
+        "kind": "padding",
+        "px": 20
+      },
+      "via": "rest"
+    },
+    "layout.mobile.gutter": {
+      "node": "1267:28166",
+      "figma": {
+        "kind": "padding",
+        "px": 16
+      },
+      "via": "rest"
+    },
+    "buttons.primary.hoverBackground": {
+      "node": "104:1074",
+      "figma": {
+        "blendMode": "NORMAL",
+        "type": "SOLID",
+        "color": {
+          "r": 0.95686274766922,
+          "g": 0.20392157137393951,
+          "b": 0.6039215922355652,
+          "a": 1
+        },
+        "boundVariables": {
+          "color": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:2:2122"
+          }
+        }
+      },
+      "via": "rest"
+    },
+    "cards.primary.padding": {
+      "node": "124:2239",
+      "figma": [
+        24,
+        24,
+        24,
+        24
+      ],
+      "via": "rest"
+    },
+    "type.mobile.display.fontSize": {
+      "node": "208:75",
+      "figma": null,
+      "via": "rest",
+      "curated": {
+        "from": null,
+        "rule": "Title frame mobile column spec label for Heading H1 reads 'Font size: 42px | Line height: Auto' (the sample text there still carries the desktop style)",
+        "evidence": "208:75"
+      }
+    },
+    "type.mobile.display.fontWeight": {
+      "node": "208:83",
+      "figma": null,
+      "via": "rest",
+      "curated": {
+        "from": null,
+        "rule": "Headings/H1 weight is 400 at every breakpoint (style 54:336)",
+        "evidence": "208:83"
+      }
+    },
+    "type.mobile.display.lineHeight": {
+      "node": "208:83",
+      "figma": null,
+      "via": "rest",
+      "curated": {
+        "from": null,
+        "rule": "Line height Auto for Lexia = 1.273 x size (60px -> 76.38px on Headings/H1); 42px x 1.273",
+        "evidence": "208:83"
+      }
+    },
+    "type.mobile.display.fontFamily": {
+      "node": "208:83",
+      "figma": null,
+      "via": "rest",
+      "curated": {
+        "from": null,
+        "rule": "Headings/H1 family Lexia, mapped through family-stack",
+        "evidence": "208:83"
+      }
+    },
+    "type.mobile.h3.fontSize": {
+      "node": "208:75",
+      "figma": null,
+      "via": "rest",
+      "curated": {
+        "from": null,
+        "rule": "Title frame mobile column spec label for Heading H3 reads 'Font size: 30px | Line height: Auto'",
+        "evidence": "208:75"
+      }
+    },
+    "type.mobile.h3.fontWeight": {
+      "node": "208:95",
+      "figma": null,
+      "via": "rest",
+      "curated": {
+        "from": null,
+        "rule": "Headings/H3 weight is 700 (style 54:338, 208:95)",
+        "evidence": "208:95"
+      }
+    },
+    "type.mobile.h3.lineHeight": {
+      "node": "208:95",
+      "figma": null,
+      "via": "rest",
+      "curated": {
+        "from": null,
+        "rule": "Line height Auto for Lexia bold = 1.2 x size (36px -> 43.2px on Headings/H3); 30px x 1.2",
+        "evidence": "208:95"
+      }
+    },
+    "type.mobile.h3.fontFamily": {
+      "node": "208:95",
+      "figma": null,
+      "via": "rest",
+      "curated": {
+        "from": null,
+        "rule": "Headings/H3 family Lexia, mapped through family-stack",
+        "evidence": "208:95"
+      }
+    },
+    "type.mobile.h4.fontSize": {
+      "node": "208:75",
+      "figma": null,
+      "via": "rest",
+      "curated": {
+        "from": null,
+        "rule": "Title frame mobile column spec label for Heading H4 reads 'Font size: 22px | Line height: Auto'",
+        "evidence": "208:75"
+      }
+    },
+    "type.mobile.h4.fontWeight": {
+      "node": "208:101",
+      "figma": null,
+      "via": "rest",
+      "curated": {
+        "from": null,
+        "rule": "Headings/H4 weight is 400 (style 215:1115, sample 208:101)",
+        "evidence": "208:101"
+      }
+    },
+    "type.mobile.h4.lineHeight": {
+      "node": "208:101",
+      "figma": null,
+      "via": "rest",
+      "curated": {
+        "from": null,
+        "rule": "Line height Auto for Lexia regular = 1.172 x size (24px -> 28.13px on Headings/H4); 22px x 1.172",
+        "evidence": "208:101"
+      }
+    },
+    "type.mobile.h4.fontFamily": {
+      "node": "208:101",
+      "figma": null,
+      "via": "rest",
+      "curated": {
+        "from": null,
+        "rule": "Headings/H4 family Lexia, mapped through family-stack",
+        "evidence": "208:101"
+      }
+    },
+    "layout.navHeight": {
+      "node": "1554:16831",
+      "figma": null,
+      "via": "rest",
+      "curated": {
+        "from": null,
+        "rule": "desktop Header instance on the Product Details page is 1440x98 (utility bar + main bar)",
+        "evidence": "1554:16831"
+      }
+    },
+    "layout.containerPadding": {
+      "node": "1554:24458",
+      "figma": null,
+      "via": "rest",
+      "curated": {
+        "from": null,
+        "rule": "every full-width section on the Product Details page pads 16px left/right around the 1180px max-width content",
+        "evidence": "1554:24458"
+      }
+    },
+    "type.display.textAlign": {
+      "node": "208:83",
+      "figma": {
+        "textAlignHorizontal": {
+          "left": 348
+        }
+      },
+      "via": "rest",
+      "derived": "majority by characters"
+    },
+    "layout.navAlign": {
+      "node": "315:2763",
+      "figma": {
+        "headerRows": {
+          "center": 15,
+          "start": 10
+        }
+      },
+      "via": "rest",
+      "derived": "majority of desktop header rows"
+    }
+  },
+  "coverage": {
+    "asserted": 13,
+    "absent": [
+      {
+        "path": "type.eyebrow",
+        "why": "the kit has no eyebrow/overline above section headings; Card tags (Event, News, Course, Product) are the nearest and live in the cards module",
+        "probe": false
+      },
+      {
+        "path": "cards.primary.height",
+        "why": "the 427px card height is the kit's fixed sample frame; real card height is content-driven",
+        "probe": false
+      },
+      {
+        "path": "cards.primary.lineHeight",
+        "why": "title line-height is carried by type.h4-like card title; the card box has no line-height of its own",
+        "probe": false
+      }
+    ],
+    "suspect": [
+      {
+        "path": "type.h2",
+        "why": "two records carry Headings/H2: 48px/700 (the style's own sample 208:89 and every Text Container title, used here) and 46px/700 on the remote .Page Header doc instances; the spec label says 48px"
+      },
+      {
+        "path": "type.mobile.h2",
+        "why": "mapped to the 36px/700 record because the Product Details mobile screen renders section titles at 36px, matching the Title frame mobile spec label 'Heading H2: 36px'; the record itself is the desktop H3 style"
+      },
+      {
+        "path": "buttons.primary.padding",
+        "why": "the kit button is a fixed-height (42px) auto-layout with 0px vertical padding and centred label; the renderer must emit height 42px with padding 0 16px, not inflate padding"
+      }
+    ],
+    "recommended": {
+      "curated": [
+        "cards.primary.background",
+        "cards.primary.borderRadius",
+        "cards.primary.padding",
+        "cards.primary.titleColor",
+        "buttons.primary.height",
+        "layout.mobile.sectionPaddingY",
+        "layout.mobile.gutter"
+      ],
+      "missing": []
+    }
+  }
+}

@@ -1,0 +1,10 @@
+/imfinzi/bladder-cancer
+/imfinzi/gastrointestinal-cancer/imfinzi-hcc-why-stride
+/fluenz
+/imfinzi/nav
+/imfinzi/footer
+/imfinzi/gastrointestinal-cancer/nav
+/imfinzi/gastrointestinal-cancer/footer
+/fluenz/nav
+/fluenz/footer
+/fragments/hcp-gate

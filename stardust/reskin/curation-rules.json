@@ -1,0 +1,1596 @@
+{
+  "version": 1,
+  "reference": {
+    "page": {
+      "frame": "1554:16825",
+      "mode": "AstraZeneca",
+      "breakpoint": 1440
+    },
+    "type": {
+      "frame": "208:75",
+      "mode": "AstraZeneca",
+      "breakpoint": 1440
+    },
+    "buttons": {
+      "frame": "434:1203",
+      "mode": "AstraZeneca",
+      "breakpoint": 1440
+    },
+    "cards": {
+      "frame": "772:14572",
+      "mode": "AstraZeneca",
+      "breakpoint": 1440
+    },
+    "table": {
+      "frame": "829:12117",
+      "mode": "AstraZeneca",
+      "breakpoint": 1440
+    },
+    "hero": {
+      "frame": "1554:15666",
+      "mode": "AstraZeneca",
+      "breakpoint": 1440
+    },
+    "header": {
+      "frame": "339:436",
+      "mode": "AstraZeneca",
+      "breakpoint": 1440
+    },
+    "footer": {
+      "frame": "339:2264",
+      "mode": "AstraZeneca",
+      "breakpoint": 1440
+    },
+    "accordion": {
+      "frame": "567:1430",
+      "mode": "AstraZeneca",
+      "breakpoint": 1440
+    },
+    "carousel": {
+      "frame": "624:9372",
+      "mode": "AstraZeneca",
+      "breakpoint": 1440
+    },
+    "alert": {
+      "frame": "1825:20796",
+      "mode": "AstraZeneca",
+      "breakpoint": 1440
+    },
+    "modal": {
+      "frame": "624:6087",
+      "mode": "AstraZeneca",
+      "breakpoint": 1440
+    },
+    "tabs": {
+      "frame": "1101:14956",
+      "mode": "AstraZeneca",
+      "breakpoint": 1440
+    },
+    "form": {
+      "frame": "155:2787",
+      "mode": "AstraZeneca",
+      "breakpoint": 1440
+    }
+  },
+  "roles": {
+    "palette.pageBg": {
+      "from": "colors/rgb-255-255-255",
+      "evidence": "1554:16830"
+    },
+    "palette.bodyFg": {
+      "from": "colors/rgb-79-85-85",
+      "evidence": "I1554:17345;876:20806"
+    },
+    "palette.headingFg": {
+      "from": "colors/rgb-131-0-81",
+      "evidence": "I1554:17345;768:12441"
+    },
+    "palette.mutedFg": {
+      "from": "colors/rgb-98-106-106",
+      "evidence": "210:347"
+    },
+    "palette.accent": {
+      "from": "colors/rgb-208-0-111",
+      "evidence": "438:4392"
+    },
+    "palette.accentHover": {
+      "from": "colors/rgb-244-52-154",
+      "evidence": "104:1074"
+    },
+    "palette.darkBandBg": {
+      "from": "colors/rgb-131-0-81",
+      "evidence": "1554:24535"
+    },
+    "palette.darkBandFg": {
+      "from": "colors/rgb-255-255-255",
+      "evidence": "I1554:24535;768:12441"
+    },
+    "palette.lightBandBg": {
+      "from": "colors/rgb-235-239-238",
+      "evidence": "1554:23673"
+    },
+    "palette.overlay": {
+      "from": "colors/rgba-63-68-68-0-75",
+      "evidence": "239:2230"
+    },
+    "palette.tableHeaderBg": {
+      "from": "colors/rgb-157-176-172",
+      "evidence": "I1554:24145;829:12231"
+    },
+    "palette.tableStripeBg": {
+      "from": "colors/rgb-235-239-238",
+      "evidence": "I1554:24145;829:12244"
+    },
+    "palette.linkFg": {
+      "from": "colors/rgb-79-85-85",
+      "evidence": "1:270"
+    },
+    "palette.linkHoverFg": {
+      "from": "colors/rgb-208-0-111",
+      "evidence": "113:999"
+    },
+    "palette.focusRing": {
+      "from": "colors/rgb-131-0-81",
+      "evidence": "89:377"
+    },
+    "palette.border": {
+      "from": "colors/rgb-176-181-181",
+      "evidence": "I1554:24145;829:12231"
+    },
+    "type.family": {
+      "from": "typography/text-base-font-normal",
+      "field": "fontFamily",
+      "evidence": "I1554:17345;876:20806"
+    },
+    "type.headingFamily": {
+      "from": "typography/headings-h3",
+      "field": "fontFamily",
+      "evidence": "I1554:23673;768:12441"
+    },
+    "type.display": {
+      "from": "typography/headings-h1",
+      "evidence": "I1554:17274;1554:16594"
+    },
+    "type.h2": {
+      "from": "typography/text-5xl-font-bold-title",
+      "evidence": "I1554:17345;768:12441"
+    },
+    "type.h3": {
+      "from": "typography/headings-h3",
+      "evidence": "I1554:23673;768:12441"
+    },
+    "type.h4": {
+      "from": "typography/headings-h4-2",
+      "evidence": "208:101"
+    },
+    "type.body": {
+      "from": "typography/text-base-font-normal",
+      "evidence": "I208:76;439:4295"
+    },
+    "type.lede": {
+      "from": "typography/text-lg-font-normal",
+      "evidence": "210:355"
+    },
+    "type.small": {
+      "from": "typography/text-sm-font-normal",
+      "evidence": "I1372:27870;768:12442"
+    },
+    "type.table": {
+      "from": "typography/text-sm-font-normal",
+      "evidence": "I1554:24145;829:12239;829:12130"
+    },
+    "type.eyebrow": {
+      "absent": "the kit has no eyebrow/overline above section headings; Card tags (Event, News, Course, Product) are the nearest and live in the cards module"
+    },
+    "type.mobile.h2": {
+      "from": "typography/headings-h3",
+      "evidence": "I1554:24613;928:6743"
+    },
+    "layout.containerMaxWidth": {
+      "from": "spacing/max-width-1180",
+      "evidence": "I1554:17345;876:20806"
+    },
+    "layout.sectionPaddingY": {
+      "from": "spacing/pad-40",
+      "evidence": "1554:24458"
+    },
+    "layout.gutter": {
+      "from": "spacing/pad-16",
+      "evidence": "1554:24458"
+    },
+    "layout.tableCellPadding": {
+      "from": "spacing/pad-16",
+      "evidence": "I1554:24145;829:12231"
+    },
+    "layout.mobile.sectionPaddingY": {
+      "from": "spacing/pad-20",
+      "evidence": "1554:24613"
+    },
+    "layout.mobile.gutter": {
+      "from": "spacing/pad-16",
+      "evidence": "1554:24613"
+    },
+    "buttons.primary": {
+      "component": "button-medium-primary-with-text-default",
+      "evidence": "438:4392"
+    },
+    "buttons.primary.hoverBackground": {
+      "from": "components/button-medium-primary-with-text-hover",
+      "field": "background",
+      "evidence": "104:1074"
+    },
+    "buttons.secondary": {
+      "component": "button-medium-secondary-with-text-default",
+      "evidence": "438:4451"
+    },
+    "buttons.tertiary": {
+      "component": "button-medium-tertiary-with-text-default",
+      "evidence": "438:4463"
+    },
+    "buttons.large": {
+      "component": "button-large-primary-with-text-default",
+      "evidence": "438:4290"
+    },
+    "cards.primary": {
+      "component": "card-desktop",
+      "evidence": "124:2287"
+    },
+    "cards.primary.padding": {
+      "from": "components/teaser-card-content",
+      "field": "padding",
+      "evidence": "124:2239"
+    },
+    "cards.primary.height": {
+      "absent": "the 427px card height is the kit's fixed sample frame; real card height is content-driven"
+    },
+    "cards.primary.lineHeight": {
+      "absent": "title line-height is carried by type.h4-like card title; the card box has no line-height of its own"
+    },
+    "radii.button": {
+      "from": "radii/radius-4",
+      "evidence": "438:4392"
+    },
+    "radii.card": {
+      "from": "radii/radius-8",
+      "evidence": "124:2287"
+    },
+    "radii.media": {
+      "from": "radii/radius-8",
+      "evidence": "124:2287"
+    },
+    "radii.alert": {
+      "from": "radii/radius-12",
+      "evidence": "1825:20755"
+    },
+    "radii.pill": {
+      "from": "radii/radius-9999",
+      "evidence": "624:9376"
+    },
+    "shadows.focusRing": {
+      "from": "effects/focus-ring",
+      "evidence": "89:377"
+    },
+    "shadows.dropdown": {
+      "from": "effects/shadow-md",
+      "evidence": "354:4348"
+    },
+    "shadows.tooltip": {
+      "from": "effects/shadow-0-4-6-1-x2",
+      "evidence": "1562:26279"
+    }
+  },
+  "normalizations": [
+    {
+      "id": "family-stack",
+      "kind": "familyEquivalence",
+      "params": {
+        "map": {
+          "Inter": "Inter",
+          "Lexia": "Roboto Slab"
+        }
+      },
+      "why": "Figma names the bare families; each maps to the family the page serves (figma-gate type-css and ramp key a family by its first name, and type-css keeps the :root stack it leads). Inter (body; SIL OFL 1.1) is self-hosted as fonts/inter-latin.woff2 (Google Fonts, variable 100-900). Lexia (Dalton Maag) is licensed and no licensed file can be served, so per reskin gates.md § (d) it is substituted by the closest redistributable face: Roboto Slab (Apache-2.0, Google Fonts variable 100-900), self-hosted as fonts/roboto-slab-latin.woff2 under its real family name. Comparison against the pinned Title frame 208:75 (sample \"Build beautiful products faster, smarter.\" at 1440): Lexia H1 60/400 sets the line at ~1067px, Roboto Slab 1112px (+4%), Bitter 1100px (+3%), Zilla Slab 1030px (-3%); H2 48/700 Lexia ~908px, Roboto Slab 903px, Bitter 905px, Zilla 853px. Roboto Slab matches Lexia letterforms best (low-contrast monoline strokes, round bowls, unbracketed slabs; Bitter is calligraphic, Zilla condensed); evidence stardust/.work/shots/fontcmp.png vs canon-source/assets/screenshots/font-styles-h1-to-h6.png."
+    }
+  ],
+  "curations": [
+    {
+      "path": "type.mobile.display.fontSize",
+      "to": "42px",
+      "rule": "Title frame mobile column spec label for Heading H1 reads 'Font size: 42px | Line height: Auto' (the sample text there still carries the desktop style)",
+      "evidence": "208:75"
+    },
+    {
+      "path": "type.mobile.display.fontWeight",
+      "to": "400",
+      "rule": "Headings/H1 weight is 400 at every breakpoint (style 54:336)",
+      "evidence": "208:83"
+    },
+    {
+      "path": "type.mobile.display.lineHeight",
+      "to": "53.47px",
+      "rule": "Line height Auto for Lexia = 1.273 x size (60px -> 76.38px on Headings/H1); 42px x 1.273",
+      "evidence": "208:83"
+    },
+    {
+      "path": "type.mobile.display.fontFamily",
+      "to": "\"Roboto Slab\", Georgia, serif",
+      "rule": "Headings/H1 family Lexia, served as its family-stack substitute Roboto Slab (a curated value bypasses the normalization, so it names the served face)",
+      "evidence": "208:83"
+    },
+    {
+      "path": "type.mobile.h3.fontSize",
+      "to": "30px",
+      "rule": "Title frame mobile column spec label for Heading H3 reads 'Font size: 30px | Line height: Auto'",
+      "evidence": "208:75"
+    },
+    {
+      "path": "type.mobile.h3.fontWeight",
+      "to": "700",
+      "rule": "Headings/H3 weight is 700 (style 54:338, 208:95)",
+      "evidence": "208:95"
+    },
+    {
+      "path": "type.mobile.h3.lineHeight",
+      "to": "36px",
+      "rule": "Line height Auto for Lexia bold = 1.2 x size (36px -> 43.2px on Headings/H3); 30px x 1.2",
+      "evidence": "208:95"
+    },
+    {
+      "path": "type.mobile.h3.fontFamily",
+      "to": "\"Roboto Slab\", Georgia, serif",
+      "rule": "Headings/H3 family Lexia, served as its family-stack substitute Roboto Slab (a curated value bypasses the normalization, so it names the served face)",
+      "evidence": "208:95"
+    },
+    {
+      "path": "type.mobile.h4.fontSize",
+      "to": "22px",
+      "rule": "Title frame mobile column spec label for Heading H4 reads 'Font size: 22px | Line height: Auto'",
+      "evidence": "208:75"
+    },
+    {
+      "path": "type.mobile.h4.fontWeight",
+      "to": "400",
+      "rule": "Headings/H4 weight is 400 (style 215:1115, sample 208:101)",
+      "evidence": "208:101"
+    },
+    {
+      "path": "type.mobile.h4.lineHeight",
+      "to": "25.78px",
+      "rule": "Line height Auto for Lexia regular = 1.172 x size (24px -> 28.13px on Headings/H4); 22px x 1.172",
+      "evidence": "208:101"
+    },
+    {
+      "path": "type.mobile.h4.fontFamily",
+      "to": "\"Roboto Slab\", Georgia, serif",
+      "rule": "Headings/H4 family Lexia, served as its family-stack substitute Roboto Slab (a curated value bypasses the normalization, so it names the served face)",
+      "evidence": "208:101"
+    },
+    {
+      "path": "layout.navHeight",
+      "to": "98px",
+      "rule": "desktop Header instance on the Product Details page is 1440x98 (utility bar + main bar)",
+      "evidence": "1554:16831"
+    },
+    {
+      "path": "layout.containerPadding",
+      "to": "0 16px",
+      "rule": "every full-width section on the Product Details page pads 16px left/right around the 1180px max-width content",
+      "evidence": "1554:24458"
+    },
+    {
+      "path": "type.family",
+      "to": "\"Inter\", Arial, sans-serif",
+      "rule": "Figma family Inter served as Inter (family-stack) with a local fallback stack, so the token keeps its fallbacks while figma-gate keys the family by its first name",
+      "evidence": "I208:76;439:4295"
+    },
+    {
+      "path": "type.headingFamily",
+      "to": "\"Roboto Slab\", Georgia, serif",
+      "rule": "Figma family Lexia served as Roboto Slab (family-stack) with a local fallback stack, so the token keeps its fallbacks while figma-gate keys the family by its first name",
+      "evidence": "208:95"
+    },
+    {
+      "path": "type.display.fontFamily",
+      "to": "\"Roboto Slab\", Georgia, serif",
+      "rule": "Figma family Lexia served as Roboto Slab (family-stack) with a local fallback stack, so the token keeps its fallbacks while figma-gate keys the family by its first name",
+      "evidence": "208:83"
+    },
+    {
+      "path": "type.h2.fontFamily",
+      "to": "\"Roboto Slab\", Georgia, serif",
+      "rule": "Figma family Lexia served as Roboto Slab (family-stack) with a local fallback stack, so the token keeps its fallbacks while figma-gate keys the family by its first name",
+      "evidence": "I208:76;439:4296"
+    },
+    {
+      "path": "type.h3.fontFamily",
+      "to": "\"Roboto Slab\", Georgia, serif",
+      "rule": "Figma family Lexia served as Roboto Slab (family-stack) with a local fallback stack, so the token keeps its fallbacks while figma-gate keys the family by its first name",
+      "evidence": "208:95"
+    },
+    {
+      "path": "type.h4.fontFamily",
+      "to": "\"Roboto Slab\", Georgia, serif",
+      "rule": "Figma family Lexia served as Roboto Slab (family-stack) with a local fallback stack, so the token keeps its fallbacks while figma-gate keys the family by its first name",
+      "evidence": "208:101"
+    },
+    {
+      "path": "type.body.fontFamily",
+      "to": "\"Inter\", Arial, sans-serif",
+      "rule": "Figma family Inter served as Inter (family-stack) with a local fallback stack, so the token keeps its fallbacks while figma-gate keys the family by its first name",
+      "evidence": "I208:76;439:4295"
+    },
+    {
+      "path": "type.lede.fontFamily",
+      "to": "\"Inter\", Arial, sans-serif",
+      "rule": "Figma family Inter served as Inter (family-stack) with a local fallback stack, so the token keeps its fallbacks while figma-gate keys the family by its first name",
+      "evidence": "210:355"
+    },
+    {
+      "path": "type.small.fontFamily",
+      "to": "\"Inter\", Arial, sans-serif",
+      "rule": "Figma family Inter served as Inter (family-stack) with a local fallback stack, so the token keeps its fallbacks while figma-gate keys the family by its first name",
+      "evidence": "I208:76;439:4303"
+    },
+    {
+      "path": "type.table.fontFamily",
+      "to": "\"Inter\", Arial, sans-serif",
+      "rule": "Figma family Inter served as Inter (family-stack) with a local fallback stack, so the token keeps its fallbacks while figma-gate keys the family by its first name",
+      "evidence": "I208:76;439:4303"
+    },
+    {
+      "path": "type.mobile.h2.fontFamily",
+      "to": "\"Roboto Slab\", Georgia, serif",
+      "rule": "Figma family Lexia served as Roboto Slab (family-stack) with a local fallback stack, so the token keeps its fallbacks while figma-gate keys the family by its first name",
+      "evidence": "208:95"
+    },
+    {
+      "path": "buttons.primary.fontFamily",
+      "to": "\"Inter\", Arial, sans-serif",
+      "rule": "Figma family Inter served as Inter (family-stack) with a local fallback stack, so the token keeps its fallbacks while figma-gate keys the family by its first name",
+      "evidence": "I438:4392;1:216"
+    },
+    {
+      "path": "buttons.secondary.fontFamily",
+      "to": "\"Inter\", Arial, sans-serif",
+      "rule": "Figma family Inter served as Inter (family-stack) with a local fallback stack, so the token keeps its fallbacks while figma-gate keys the family by its first name",
+      "evidence": "I438:4451;1:234"
+    },
+    {
+      "path": "buttons.tertiary.fontFamily",
+      "to": "\"Inter\", Arial, sans-serif",
+      "rule": "Figma family Inter served as Inter (family-stack) with a local fallback stack, so the token keeps its fallbacks while figma-gate keys the family by its first name",
+      "evidence": "I438:4463;1:252"
+    },
+    {
+      "path": "buttons.large.fontFamily",
+      "to": "\"Inter\", Arial, sans-serif",
+      "rule": "Figma family Inter served as Inter (family-stack) with a local fallback stack, so the token keeps its fallbacks while figma-gate keys the family by its first name",
+      "evidence": "I438:4290;1:220"
+    },
+    {
+      "path": "cards.primary.fontFamily",
+      "to": "\"Roboto Slab\", Georgia, serif",
+      "rule": "Figma family Lexia served as Roboto Slab (family-stack) with a local fallback stack, so the token keeps its fallbacks while figma-gate keys the family by its first name",
+      "evidence": "I367:4047;367:4359"
+    }
+  ],
+  "suspect": [
+    {
+      "path": "type.h2",
+      "why": "two records carry Headings/H2: 48px/700 (the style's own sample 208:89 and every Text Container title, used here) and 46px/700 on the remote .Page Header doc instances; the spec label says 48px"
+    },
+    {
+      "path": "type.mobile.h2",
+      "why": "mapped to the 36px/700 record because the Product Details mobile screen renders section titles at 36px, matching the Title frame mobile spec label 'Heading H2: 36px'; the record itself is the desktop H3 style"
+    },
+    {
+      "path": "buttons.primary.padding",
+      "why": "the kit button is a fixed-height (42px) auto-layout with 0px vertical padding and centred label; the renderer must emit height 42px with padding 0 16px, not inflate padding"
+    }
+  ],
+  "modules": [
+    {
+      "id": "M1",
+      "name": "Header",
+      "frame": "339:436",
+      "family": "header",
+      "status": "include",
+      "anatomy": "utility bar (Contact Us, AZ Employee Login, language selector DE|EN|FR|IT, underlined 12px links) over main bar: AstraZeneca logo left, centred nav items with chevron dropdowns (Products, Therapeutic Areas, News), search icon, account icon, secondary Login button right; mobile: logo + search + hamburger; 1px bottom rule",
+      "variants": [
+        "desktop 1440",
+        "tablet 768",
+        "mobile 375"
+      ],
+      "components": [
+        "Header",
+        ".Header",
+        "Header nav",
+        "Header_Language selector",
+        "Header_Language Item",
+        "Dropdown"
+      ],
+      "eds": {
+        "block": "header",
+        "variant": null
+      },
+      "edsWhy": "boilerplate header block fed by the nav fragment"
+    },
+    {
+      "id": "M1b",
+      "name": "Header Disclaimer (HCP-only notice bar)",
+      "frame": "315:3171",
+      "family": "header",
+      "status": "include",
+      "anatomy": "full-width grey (#ebefee) strip above the header, one centred 14px line 'This website is intended for UK Healthcare Professionals only. Other UK residents please visit <underlined link>'",
+      "components": [
+        "Header_Disclaimer"
+      ],
+      "eds": {
+        "block": "header",
+        "variant": "disclaimer"
+      },
+      "edsWhy": "rendered by the header block from the nav fragment's first section; a header option, not a new block"
+    },
+    {
+      "id": "M1c",
+      "name": "Megamenu",
+      "frame": "155:9122",
+      "family": "header",
+      "status": "include",
+      "anatomy": "dropdown panel under a nav item: columns of a parent link (Lexia 16px) over child list items, light grey #f2f2f2 surface, shadow-md; mobile: full-height drill-down list with back row",
+      "variants": [
+        "desktop & tablet",
+        "mobile"
+      ],
+      "components": [
+        "Mega-menu_Desktop&Tablet_v1",
+        "Mega-menu_Column_v1",
+        "Mega-menu_Mobile_v1",
+        "Menu-mobile-default",
+        "List-items_v1"
+      ],
+      "eds": {
+        "block": "header",
+        "variant": "megamenu"
+      },
+      "edsWhy": "the header block's nav dropdown rendering from nested nav lists"
+    },
+    {
+      "id": "M2",
+      "name": "Footer",
+      "frame": "339:2264",
+      "family": "footer",
+      "status": "include",
+      "anatomy": "logo + 14px portal description paragraph left, two columns of 14px links (Privacy Notice, Cookie Notice, Prescribing Information, Important Safety Information | Legal Statement, Site Map, AstraZeneca, Contact Us), social icon row (LinkedIn, Facebook, YouTube, Instagram, X) and job-code text (XX-XXXX-01/2025) bottom right; mobile stacks",
+      "variants": [
+        "desktop",
+        "tablet",
+        "mobile"
+      ],
+      "components": [
+        "Footer",
+        "Social Icons",
+        "Brand Logos"
+      ],
+      "eds": {
+        "block": "footer",
+        "variant": null
+      },
+      "edsWhy": "boilerplate footer block fed by the footer fragment"
+    },
+    {
+      "id": "M3",
+      "name": "Home Hero Branded",
+      "frame": "1554:15666",
+      "family": "hero",
+      "status": "include",
+      "anatomy": "split hero on light #ebefee: left column brand logo, display headline (Lexia 60/400 mulberry), 16px subheading, primary button; right half full-height image; mobile: image on top, copy below",
+      "variants": [
+        "desktop",
+        "tablet",
+        "mobile"
+      ],
+      "components": [
+        "Home Hero Branded",
+        "Brand Logos",
+        "Image Placeholder",
+        "Button"
+      ],
+      "eds": {
+        "block": "hero",
+        "variant": "branded"
+      },
+      "edsWhy": "hero block option: image beside copy instead of behind it"
+    },
+    {
+      "id": "M3b",
+      "name": "Teaser / Home Hero (image overlay)",
+      "frame": "124:2112",
+      "family": "hero",
+      "status": "include",
+      "anatomy": "full-bleed background image under a graphite rgba(63,68,68,0.75) scrim, white display headline (Lexia 60/400), white 16px subheading, primary button; sizes S/M/L; optional Blocked Content overlay (title, line, Login button) for gated content",
+      "variants": [
+        "small",
+        "medium",
+        "large",
+        "blocked content"
+      ],
+      "components": [
+        "Teaser / Home Hero",
+        ".Teaser / Blocked Content"
+      ],
+      "eds": {
+        "block": "hero",
+        "variant": null
+      },
+      "edsWhy": "default hero: image behind headline with overlay"
+    },
+    {
+      "id": "M4",
+      "name": "Text Container",
+      "frame": "928:4251",
+      "family": "page",
+      "status": "include",
+      "anatomy": "section heading (Lexia 48/700 mulberry; 36/700 mobile) + 16px body paragraphs + optional button group (primary, secondary, link) left/right/vertical; 1180px max width, 40px top padding",
+      "variants": [
+        "desktop & tablet",
+        "mobile"
+      ],
+      "components": [
+        "Text Container",
+        "Button Group"
+      ],
+      "eds": {
+        "block": null,
+        "as": "default-content"
+      },
+      "edsWhy": "D1: heading, paragraphs and strong/em buttons with no repeating unit are default content"
+    },
+    {
+      "id": "M5",
+      "name": "Tinted CTA band (mulberry Text Container)",
+      "frame": "1554:16825",
+      "family": "page",
+      "status": "include",
+      "anatomy": "full-width mulberry (#830051) band, centred white Lexia 36/700 heading and white 16px body, optional button; 40px vertical padding",
+      "components": [
+        "Text Container"
+      ],
+      "eds": {
+        "block": null,
+        "as": "section-style",
+        "name": "cta-band"
+      },
+      "edsWhy": "default content in a section whose Style cta-band paints the mulberry fill and white text (Product Details page, node 1554:24535)"
+    },
+    {
+      "id": "M6",
+      "name": "Light band (platinum section)",
+      "frame": "1554:16825",
+      "family": "page",
+      "status": "include",
+      "anatomy": "full-width #ebefee section behind a Text Container, media or carousel; alternates with white sections to give band rhythm",
+      "components": [
+        "Text Container",
+        "Media container",
+        "Carousel"
+      ],
+      "eds": {
+        "block": null,
+        "as": "section-style",
+        "name": "light"
+      },
+      "edsWhy": "section Style light paints the platinum-100 fill (Product Details page, nodes 1554:23673, 1554:23679, 1554:24421)"
+    },
+    {
+      "id": "M7",
+      "name": "Teaser / Text + Image",
+      "frame": "124:2186",
+      "family": "page",
+      "status": "include",
+      "anatomy": "image (half width) beside heading (Lexia 24/400 mulberry), 16px body and primary button; image left or right; mobile stacks image above copy",
+      "variants": [
+        "image left",
+        "image right",
+        "mobile"
+      ],
+      "components": [
+        "Teaser / Text + Image",
+        "Image Placeholder",
+        "Button"
+      ],
+      "eds": {
+        "block": "columns",
+        "variant": "media"
+      },
+      "edsWhy": "one image cell + one text cell is the columns content model; not a repeating card"
+    },
+    {
+      "id": "M8",
+      "name": "Teaser / Banner (bordered panel)",
+      "frame": "124:2371",
+      "family": "page",
+      "status": "include",
+      "anatomy": "1px graphite-bordered, 4px-radius panel: optional square image, heading (Lexia 24/400 mulberry), 14px body, optional labelled input field, primary button, trailing 14px note; mobile stacks",
+      "variants": [
+        "desktop",
+        "mobile"
+      ],
+      "components": [
+        "Teaser / Banner",
+        "Input field",
+        "Button"
+      ],
+      "eds": {
+        "block": null,
+        "as": "section-style",
+        "name": "banner"
+      },
+      "edsWhy": "default content inside a section Style banner that draws the bordered panel (the adverse-event reporting box fits here)"
+    },
+    {
+      "id": "M9",
+      "name": "Alert",
+      "frame": "1825:20796",
+      "family": "alert",
+      "status": "include",
+      "anatomy": "in-flow notice: 16px padding, 12px radius, 1px severity border (or 4px top border under the header), leading 20px status icon, one 14px message line, trailing close button",
+      "variants": [
+        "success",
+        "error",
+        "warning",
+        "info",
+        "neutral",
+        "border-top"
+      ],
+      "components": [
+        "Alert"
+      ],
+      "eds": {
+        "block": "alert",
+        "variant": null
+      },
+      "edsWhy": "no Block Collection match; icon + message + close is bespoke interactive structure"
+    },
+    {
+      "id": "M10",
+      "name": "Accordion",
+      "frame": "567:1430",
+      "family": "accordion",
+      "status": "include",
+      "anatomy": "rows of title (Lexia 36/700 mulberry desktop, 24px mobile) with trailing chevron, 1px bottom rule, expanded panel of 16px body text; whole header row clickable",
+      "variants": [
+        "collapsed",
+        "expanded",
+        "desktop",
+        "mobile"
+      ],
+      "components": [
+        "Accordion"
+      ],
+      "eds": {
+        "block": "accordion",
+        "variant": null
+      },
+      "edsWhy": "Block Collection accordion (the Abbreviations and References disclosure)"
+    },
+    {
+      "id": "M11",
+      "name": "Cards Container (Card grid)",
+      "frame": "772:14572",
+      "family": "cards",
+      "status": "include",
+      "anatomy": "3-up grid (16px gap) of cards: #ebefee surface, 8px radius, image flush top, 24px content padding, optional italic tag (Event/News/Course/Product), title (Lexia 24/400 magenta), 16px body, small primary button; mobile stacks",
+      "variants": [
+        "desktop",
+        "mobile"
+      ],
+      "components": [
+        "Cards Container",
+        "Card",
+        ".Teaser / Card content",
+        ".Teaser / Card Tag"
+      ],
+      "eds": {
+        "block": "cards",
+        "variant": null
+      },
+      "edsWhy": "boilerplate cards block"
+    },
+    {
+      "id": "M11b",
+      "name": "Listing Card",
+      "frame": "1081:52270",
+      "family": "cards",
+      "status": "include",
+      "anatomy": "horizontal row: image left (~1/3), title (Lexia 36/700 mulberry) with trailing bookmark icon, 14px body right; mobile stacks image above",
+      "variants": [
+        "desktop",
+        "tablet",
+        "mobile"
+      ],
+      "components": [
+        "List Card"
+      ],
+      "eds": {
+        "block": "cards",
+        "variant": "listing"
+      },
+      "edsWhy": "same image + text card rows, horizontal layout"
+    },
+    {
+      "id": "M11c",
+      "name": "List item (icon list)",
+      "frame": "721:92646",
+      "family": "cards",
+      "status": "include",
+      "anatomy": "vertical list rows: leading slot (icon, avatar, image, checkbox, radio or toggle), headline (Lexia 16px) with optional overline and supporting text (14px), trailing meta/icon; 1-3 lines; dividers",
+      "variants": [
+        "one-line",
+        "two-line",
+        "three-line",
+        "leading",
+        "trailing"
+      ],
+      "components": [
+        "List item",
+        ".List item_base",
+        ".List item_slot"
+      ],
+      "eds": {
+        "block": "cards",
+        "variant": "list"
+      },
+      "edsWhy": "repeating icon + text rows are the cards content model laid out as a list (icon/stat rows, numbered reasons)"
+    },
+    {
+      "id": "M12",
+      "name": "Carousel",
+      "frame": "624:9372",
+      "family": "carousel",
+      "status": "include",
+      "anatomy": "slide = image left + heading (Lexia 24/400 mulberry), body and primary button right; circular outlined magenta arrow buttons either side; dot pagination below (active magenta); mobile arrows flank the dots",
+      "variants": [
+        "desktop",
+        "tablet",
+        "mobile"
+      ],
+      "components": [
+        "Carousel",
+        ".Carousel / Arrows",
+        ".Carousel / Dots"
+      ],
+      "eds": {
+        "block": "carousel",
+        "variant": null
+      },
+      "edsWhy": "Block Collection carousel"
+    },
+    {
+      "id": "M13",
+      "name": "Media Container",
+      "frame": "928:528",
+      "family": "page",
+      "status": "include",
+      "anatomy": "single wide image (1180px max) with optional centred play indicator for video; desktop, tablet, mobile crops",
+      "variants": [
+        "image",
+        "video"
+      ],
+      "components": [
+        "Media container",
+        "Image Placeholder"
+      ],
+      "eds": {
+        "block": null,
+        "as": "default-content"
+      },
+      "edsWhy": "D1: a lone picture is default content; a linked video uses the video block"
+    },
+    {
+      "id": "M14",
+      "name": "Table",
+      "frame": "829:12117",
+      "family": "table",
+      "status": "include",
+      "anatomy": "data table: header row on platinum-300 #9db0ac, body rows alternating white / #ebefee, 1px #b0b5b5 cell rules, 16px cell padding, Inter 14/21 cell text, optional cell icons; simple or grouped (two-row) header; highlighted cell #f1dae6",
+      "variants": [
+        "simple header",
+        "grouped header",
+        "desktop",
+        "tablet",
+        "mobile scroll"
+      ],
+      "components": [
+        "Table",
+        "Table / Cell"
+      ],
+      "eds": {
+        "block": "table",
+        "variant": "striped"
+      },
+      "edsWhy": "Block Collection table, striped rows"
+    },
+    {
+      "id": "M15",
+      "name": "Tabs",
+      "frame": "528:6310",
+      "family": "tabs",
+      "status": "include",
+      "anatomy": "row of up to six text tabs (Lexia 14px), selected tab magenta with underline; horizontal scroll on mobile",
+      "components": [
+        "tab item"
+      ],
+      "eds": {
+        "block": "tabs",
+        "variant": null
+      },
+      "edsWhy": "Block Collection tabs"
+    },
+    {
+      "id": "M15b",
+      "name": "Tab Nav (filled tabs)",
+      "frame": "1101:14956",
+      "family": "tabs",
+      "status": "include",
+      "anatomy": "full-width row of equal tabs on #ebefee, selected tab filled magenta with white label, 2px magenta rule under the row; switches content panels (e.g. table views)",
+      "components": [
+        "tab nav item",
+        "Tabs Nav Group"
+      ],
+      "eds": {
+        "block": "tabs",
+        "variant": "nav"
+      },
+      "edsWhy": "tabs block option with filled tab chips"
+    },
+    {
+      "id": "M16",
+      "name": "In-page navigation (Links)",
+      "frame": "541:10712",
+      "family": "page",
+      "status": "include",
+      "anatomy": "jump links list: optional 2px gold (#f0ab00) left rule, 14px underlined bold links with em-dash prefix for nested items; horizontal (desktop) or vertical",
+      "variants": [
+        "horizontal",
+        "vertical"
+      ],
+      "components": [
+        "Links",
+        ".NavLink"
+      ],
+      "eds": {
+        "block": "links",
+        "variant": null
+      },
+      "edsWhy": "a Links component is a links block"
+    },
+    {
+      "id": "M16b",
+      "name": "Chips",
+      "frame": "307:3061",
+      "family": "page",
+      "status": "include",
+      "anatomy": "pill chips with optional leading icon and trailing close; light (outlined), dark (mulberry) and active (magenta) states; 20px and 28px heights",
+      "variants": [
+        "small",
+        "large",
+        "light",
+        "dark",
+        "active"
+      ],
+      "components": [
+        "Chips"
+      ],
+      "eds": {
+        "block": "links",
+        "variant": "chips"
+      },
+      "edsWhy": "chips are a links block option"
+    },
+    {
+      "id": "M16c",
+      "name": "Pagination",
+      "frame": "1081:55012",
+      "family": "page",
+      "status": "include",
+      "anatomy": "page numbers (active magenta with underline), ellipsis, chevron prev/next with optional Previous/Next labels",
+      "components": [
+        "Pagination / Base",
+        "Pagination / Group"
+      ],
+      "eds": {
+        "block": "links",
+        "variant": "pagination"
+      },
+      "edsWhy": "pagination is a links block option"
+    },
+    {
+      "id": "M17",
+      "name": "Breadcrumb",
+      "frame": "354:2382",
+      "family": "page",
+      "status": "include",
+      "anatomy": "14px trail: Home > label > current (magenta), caret separators, between 1px rules under the header",
+      "variants": [
+        "desktop",
+        "tablet",
+        "mobile"
+      ],
+      "components": [
+        "Breadcrumb",
+        "Breadcrumb label"
+      ],
+      "eds": {
+        "block": "breadcrumbs",
+        "variant": null
+      },
+      "edsWhy": "Block Collection breadcrumbs"
+    },
+    {
+      "id": "M18",
+      "name": "Back to top",
+      "frame": "1562:25845",
+      "family": "page",
+      "status": "include",
+      "anatomy": "right-aligned 14px underlined magenta link 'Back to top' with up arrow",
+      "components": [
+        "Back-to-top"
+      ],
+      "eds": {
+        "block": null,
+        "as": "feature"
+      },
+      "edsWhy": "scripts/ behaviour that appends a back-to-top link on long pages; no author places it"
+    },
+    {
+      "id": "M19",
+      "name": "Button & Button Group",
+      "frame": "434:1203",
+      "family": "buttons",
+      "status": "include",
+      "anatomy": "Inter 16/700 label, 4px radius, 42px (medium) / 54px (large) / 34px (small) height, 0 16px padding; primary magenta fill, secondary white with magenta 1px border, tertiary white with graphite border, ghost and link; group left/right/vertical with 16px gap",
+      "variants": [
+        "primary",
+        "secondary",
+        "tertiary",
+        "ghost",
+        "link",
+        "small",
+        "medium",
+        "large",
+        "icon-only"
+      ],
+      "components": [
+        "Button",
+        "Button Group"
+      ],
+      "eds": {
+        "block": null,
+        "as": "convention"
+      },
+      "edsWhy": "strong / em / strong+em links decorate to primary / secondary / tertiary buttons (aem.js)"
+    },
+    {
+      "id": "M20",
+      "name": "Link",
+      "frame": "502:3926",
+      "family": "page",
+      "status": "include",
+      "anatomy": "inline text link: Inter bold underlined graphite #4f5555, hover magenta; 16px and 12px sizes",
+      "components": [
+        "Link"
+      ],
+      "eds": {
+        "block": null,
+        "as": "style"
+      },
+      "edsWhy": "global a styling in styles/styles.css"
+    },
+    {
+      "id": "M21",
+      "name": "Modal",
+      "frame": "624:6087",
+      "family": "modal",
+      "status": "include",
+      "anatomy": "white dialog 568px (desktop) / 380px, 8px radius, heading (Lexia 24 mulberry) + close icon, 16px body, optional image or slot, action row (primary, secondary, tertiary) horizontal or stacked",
+      "variants": [
+        "text only",
+        "slot component",
+        "text + image",
+        "horizontal",
+        "vertical"
+      ],
+      "components": [
+        "Modal"
+      ],
+      "eds": {
+        "block": "modal",
+        "variant": null
+      },
+      "edsWhy": "Block Collection modal (the HCP-gate 'Welcome to this UK AstraZeneca produced and funded website' dialog with two buttons)"
+    },
+    {
+      "id": "M22",
+      "name": "Social features (Like / Save / Share)",
+      "frame": "757:10530",
+      "family": "page",
+      "status": "include",
+      "anatomy": "right-aligned group of three 42px icon buttons (heart, bookmark, share) in magenta, active state filled magenta with white icon",
+      "components": [
+        "Social features",
+        ".LikeSaveShare Buttons"
+      ],
+      "eds": {
+        "block": "social-features",
+        "variant": null
+      },
+      "edsWhy": "no EDS match; bespoke interactive action group"
+    },
+    {
+      "id": "M23",
+      "name": "Tooltip",
+      "frame": "1562:26147",
+      "family": "page",
+      "status": "include",
+      "anatomy": "dark graphite #3c4242 bubble, 4px radius, 12px white text, arrow on any side, soft shadow",
+      "components": [
+        "Tooltip"
+      ],
+      "eds": {
+        "block": null,
+        "as": "style"
+      },
+      "edsWhy": "global CSS for [title]/tooltip spans in styles/styles.css"
+    },
+    {
+      "id": "M24",
+      "name": "Form",
+      "frame": "155:2787",
+      "family": "form",
+      "status": "include",
+      "anatomy": "stacked fields with 14px labels, inputs, textarea, checkbox and radio groups, submit primary button",
+      "components": [
+        "Form",
+        "Input field",
+        "Checkbox Form",
+        "Radio Form"
+      ],
+      "eds": {
+        "block": "form",
+        "variant": null
+      },
+      "edsWhy": "Block Collection form linking a JSON field sheet"
+    },
+    {
+      "id": "M24b",
+      "name": "Input Field",
+      "frame": "752:11059",
+      "family": "form",
+      "status": "include",
+      "anatomy": "label, 48px input with 1px #b0b5b5 border and 4px radius, optional leading search icon and trailing clear, helper / error text; default, focused (mulberry ring), disabled, error states; textarea variant",
+      "components": [
+        "Input field",
+        "Input Textarea"
+      ],
+      "eds": {
+        "block": "form",
+        "variant": null
+      },
+      "edsWhy": "a form field row in the form block's sheet"
+    },
+    {
+      "id": "M24c",
+      "name": "Checkbox & Radio",
+      "frame": "537:1873",
+      "family": "form",
+      "status": "include",
+      "anatomy": "20px checkbox / radio with 14px label, checked magenta, focus ring mulberry; grouped vertically",
+      "components": [
+        "Checkbox Form",
+        "Radio Form",
+        "Checkbox & Radio Input"
+      ],
+      "eds": {
+        "block": "form",
+        "variant": null
+      },
+      "edsWhy": "form field rows (checkbox, radio)"
+    },
+    {
+      "id": "M24d",
+      "name": "Dropdown",
+      "frame": "767:13107",
+      "family": "form",
+      "status": "include",
+      "anatomy": "select trigger plus a floating list of list-item options (shadow-md), selected item highlighted",
+      "components": [
+        "List",
+        "List item group"
+      ],
+      "eds": {
+        "block": "form",
+        "variant": null
+      },
+      "edsWhy": "form select field row"
+    },
+    {
+      "id": "M24e",
+      "name": "Toggle",
+      "frame": "577:4063",
+      "family": "form",
+      "status": "include",
+      "anatomy": "pill switch with knob, on = magenta, optional label; toggle group",
+      "components": [
+        "Toggle switches",
+        "Toggle group"
+      ],
+      "eds": {
+        "block": "form",
+        "variant": null
+      },
+      "edsWhy": "form toggle field row"
+    },
+    {
+      "id": "M25",
+      "name": "Search",
+      "frame": "126:4951",
+      "family": "page",
+      "status": "include",
+      "anatomy": "search input with leading magnifier, clear icon and suggestions panel of list items",
+      "components": [
+        "Search bar",
+        ".Search bar_parent"
+      ],
+      "eds": {
+        "block": "search",
+        "variant": null
+      },
+      "edsWhy": "Block Collection search"
+    },
+    {
+      "name": "Brand logos",
+      "frame": "232:1172",
+      "status": "excluded",
+      "why": "asset sheet (AstraZeneca logo lockups) consumed by header, footer and branded hero, not a section"
+    },
+    {
+      "name": "Imagery",
+      "frame": "232:1735",
+      "status": "excluded",
+      "why": "image placeholder swatches; the page's own images replace them"
+    },
+    {
+      "name": "Icons",
+      "frame": "30:422",
+      "status": "excluded",
+      "why": "icon set (General Icons, Social Icons) used inside modules, not a section"
+    },
+    {
+      "name": "Font Styles (H1 to H6)",
+      "frame": "208:75",
+      "status": "excluded",
+      "why": "type foundation doc; feeds type.* tokens"
+    },
+    {
+      "name": "Font Styles (Body)",
+      "frame": "210:303",
+      "status": "excluded",
+      "why": "type foundation doc; feeds type.body / lede / small"
+    },
+    {
+      "name": "Alert documentation",
+      "frame": "2296:27661",
+      "status": "excluded",
+      "why": "anatomy doc for M9"
+    },
+    {
+      "name": "Alert documentation 2",
+      "frame": "2296:27900",
+      "status": "excluded",
+      "why": "anatomy doc for M9"
+    },
+    {
+      "name": "Button documentation",
+      "frame": "438:4274",
+      "status": "excluded",
+      "why": "doc frame for M19"
+    },
+    {
+      "name": "Button Group documentation",
+      "frame": "502:2433",
+      "status": "excluded",
+      "why": "doc frame for M19"
+    },
+    {
+      "name": "Button Group component",
+      "frame": "502:3028",
+      "status": "excluded",
+      "why": "atom set folded into M19"
+    },
+    {
+      "name": "Teaser / Card",
+      "frame": "768:13313",
+      "status": "excluded",
+      "why": "card element doc; the grid module M11 carries the card"
+    },
+    {
+      "name": "Card usage examples and documentation",
+      "frame": "768:13638",
+      "status": "excluded",
+      "why": "doc frame for M11"
+    },
+    {
+      "name": "Card instance",
+      "frame": "1601:27533",
+      "status": "excluded",
+      "why": "a single Card instance (its Image Placeholder is hollow); M11 covers it"
+    },
+    {
+      "name": "Breadcrumb label",
+      "frame": "354:2368",
+      "status": "excluded",
+      "why": "atom of M17"
+    },
+    {
+      "name": "Link documentation",
+      "frame": "447:3989",
+      "status": "excluded",
+      "why": "doc frame for M20"
+    },
+    {
+      "name": "Checkbox & Radio atoms",
+      "frame": "537:1203",
+      "status": "excluded",
+      "why": "atoms of M24c"
+    },
+    {
+      "name": ".Checkbox&Radio Form",
+      "frame": "537:1267",
+      "status": "excluded",
+      "why": "private atom of M24c (its icon frame is hollow)"
+    },
+    {
+      "name": "Radio Form",
+      "frame": "537:2235",
+      "status": "excluded",
+      "why": "folded into M24c"
+    },
+    {
+      "name": "List item group",
+      "frame": "721:92856",
+      "status": "excluded",
+      "why": "atom of M24d"
+    },
+    {
+      "name": ".Header",
+      "frame": "315:3405",
+      "status": "excluded",
+      "why": "private base of M1"
+    },
+    {
+      "name": "Header nav",
+      "frame": "315:3038",
+      "status": "excluded",
+      "why": "nav item atom of M1"
+    },
+    {
+      "name": "Header language item",
+      "frame": "315:3255",
+      "status": "excluded",
+      "why": "atom of M1"
+    },
+    {
+      "name": "Header language selector",
+      "frame": "315:3315",
+      "status": "excluded",
+      "why": "atom of M1"
+    },
+    {
+      "name": "Header example of usage",
+      "frame": "339:1879",
+      "status": "excluded",
+      "why": "usage doc for M1/M1c"
+    },
+    {
+      "name": "Header dropdown",
+      "frame": "354:4347",
+      "status": "excluded",
+      "why": "account dropdown atom of M1"
+    },
+    {
+      "name": "Input textarea atom",
+      "frame": "752:11073",
+      "status": "excluded",
+      "why": "private atom of M24b"
+    },
+    {
+      "name": "Input field atom",
+      "frame": "155:1949",
+      "status": "excluded",
+      "why": "older atom of M24b"
+    },
+    {
+      "name": "Input Textarea",
+      "frame": "767:12761",
+      "status": "excluded",
+      "why": "variant set folded into M24b"
+    },
+    {
+      "name": "List-items_v1",
+      "frame": "155:8884",
+      "status": "excluded",
+      "why": "megamenu atom of M1c"
+    },
+    {
+      "name": "Mega-menu column",
+      "frame": "155:8919",
+      "status": "excluded",
+      "why": "atom of M1c"
+    },
+    {
+      "name": "Mega-menu mobile",
+      "frame": "155:11195",
+      "status": "excluded",
+      "why": "mobile variant of M1c"
+    },
+    {
+      "name": "Megamenu examples of usage mobile",
+      "frame": "155:13315",
+      "status": "excluded",
+      "why": "usage doc for M1c"
+    },
+    {
+      "name": "Megamenu breakpoints",
+      "frame": "157:13316",
+      "status": "excluded",
+      "why": "usage doc for M1c"
+    },
+    {
+      "name": "Menu-mobile-default",
+      "frame": "1951:26856",
+      "status": "excluded",
+      "why": "mobile nav variant of M1c"
+    },
+    {
+      "name": "Social features component",
+      "frame": "756:11163",
+      "status": "excluded",
+      "why": "component of M22"
+    },
+    {
+      "name": ".LikeSaveShare Buttons",
+      "frame": "796:2920",
+      "status": "excluded",
+      "why": "atom of M22"
+    },
+    {
+      "name": "Search bar parent",
+      "frame": "126:4724",
+      "status": "excluded",
+      "why": "private base of M25"
+    },
+    {
+      "name": "Search notes",
+      "frame": "155:8643",
+      "status": "excluded",
+      "why": "designer notes"
+    },
+    {
+      "name": "Search patterns",
+      "frame": "537:5554",
+      "status": "excluded",
+      "why": "usage doc for M25"
+    },
+    {
+      "name": "Section docs (component guidance pages)",
+      "frame": "471:12328",
+      "status": "excluded",
+      "why": "the 800px 'Section' frames on each component page are written guidance, not modules (same for section-2..section-10)"
+    },
+    {
+      "name": "Homepage template",
+      "frame": "1794:17832",
+      "status": "excluded",
+      "why": "page composition of M1, M3b, M4, M7, M11, M2; modules counted individually"
+    },
+    {
+      "name": "Campaign: Landing",
+      "frame": "1372:23389",
+      "status": "excluded",
+      "why": "page composition of existing modules"
+    },
+    {
+      "name": "Campaign: Page",
+      "frame": "1372:27148",
+      "status": "excluded",
+      "why": "page composition of existing modules (references list = M4 small text in M10)"
+    },
+    {
+      "name": "Resource",
+      "frame": "1421:4053",
+      "status": "excluded",
+      "why": "page composition of existing modules"
+    },
+    {
+      "name": "Product Overview",
+      "frame": "1421:11398",
+      "status": "excluded",
+      "why": "page composition of M1, M17, M3b, M22, M15, M11, M4, M2"
+    }
+  ],
+  "notesForReskin": "Sentence case everywhere; headings in Lexia (licensed slab serif, mulberry #830051; card and carousel titles Lexia 24 regular, card titles magenta #d0006f), body and UI in Inter graphite #4f5555. Buttons are Inter 16 bold, 4px radius, fixed 42px height with 0 16px padding (no arrow glyphs); primary magenta #d0006f, hover #f4349a, secondary outlined magenta. Links are bold underlined graphite, magenta on hover; in-page nav uses an em-dash prefix and a gold #f0ab00 rule. Band rhythm on product pages: white and platinum #ebefee sections alternate at 1180px max width with 40px top padding (20px mobile, 16px gutters), closing with a full-width mulberry CTA band, then the Abbreviations and References accordion, then the footer. Tables: #9db0ac header, #ebefee stripe. Brand theming: the file's Semantic Tokens collection has per-product modes; captured frames render the AstraZeneca mode only. Imfinzi + Imjudo swaps primary to #ac182e, title to #ac182e, brand surface to #003262, secondary surface #f5e8ea; Fluenz swaps primary to #0074e0, title to #0074e0, brand surface #001663, secondary surface #c6edf9. Applying a product theme is a token swap on palette.accent/headingFg/darkBandBg/lightBandBg, not new modules.",
+  "motifs": [
+    "AstraZeneca logo with gold sunburst mark sits top-left in header and footer and above the branded hero headline",
+    "soft aqua-to-violet gradient imagery as placeholder art; real pages supply photography",
+    "full-bleed alternating white / platinum #ebefee bands with a mulberry #830051 CTA band near the page end",
+    "graphite rgba(63,68,68,0.75) scrim over full-bleed hero images",
+    "mulberry 4px focus ring with a 2px light inner ring on interactive elements",
+    "circular outlined magenta arrow buttons and dot pagination for carousels"
+  ],
+  "design": {
+    "displayName": "OneAZ Design System (AstraZeneca)",
+    "description": "AstraZeneca's OneAZ design system pilot: Lexia slab-serif headings in mulberry over Inter graphite body text, magenta primary actions, platinum band rhythm and a 1180px content column.",
+    "colorNames": {
+      "rgb-208-0-111": "Magenta 600 (primary)",
+      "rgb-131-0-81": "Mulberry 700 (title, brand surface 2)",
+      "rgb-244-52-154": "Magenta hover",
+      "rgb-159-4-87": "Magenta pressed",
+      "rgb-79-85-85": "Graphite 700 (fg default)",
+      "rgb-98-106-106": "Graphite 600 (fg muted)",
+      "rgb-60-66-66": "Graphite 800",
+      "rgb-229-230-230": "Graphite 100 (stroke subtle)",
+      "rgb-176-181-181": "Stroke default",
+      "rgb-235-239-238": "Platinum 100 (surface secondary)",
+      "rgb-249-251-250": "Platinum 50",
+      "rgb-157-176-172": "Platinum 300 (table header)",
+      "rgb-240-171-0": "Gold 500 (brand accent)",
+      "rgb-241-218-230": "Surface highlight",
+      "rgb-255-255-255": "White",
+      "rgba-63-68-68-0-75": "Hero scrim"
+    },
+    "typography": {
+      "headings": "Lexia (licensed slab serif): H1 60/400, H2 48/700, H3 36/700, H4 24/400; mobile H1 42, H2 36, H3 30, H4 22",
+      "body": "Inter 16/24 regular; lede 18/27; small and table text 14/21; captions 12/18"
+    },
+    "narrative": {
+      "northStar": "Clinical clarity with a warm brand voice: serif headings in mulberry, quiet graphite text, one magenta action per moment.",
+      "overview": "OneAZ pages are a single 1180px column of full-width bands. White and platinum sections alternate; a mulberry band closes the story before references and the footer. Headings use Lexia, everything else Inter. Components are flat (no card shadows), with 4px buttons and 8px cards.",
+      "keyCharacteristics": [
+        "Lexia slab-serif headings in mulberry #830051",
+        "Inter body text in graphite #4f5555",
+        "magenta #d0006f primary buttons, 4px radius, 42px tall",
+        "alternating white / platinum #ebefee bands, 40px section top padding",
+        "flat cards on platinum with 8px radius and magenta titles",
+        "striped data tables with a #9db0ac header row"
+      ],
+      "rules": [
+        {
+          "name": "One primary action",
+          "body": "Each band carries at most one magenta primary button; further actions are secondary (outlined) or links.",
+          "section": "Overview"
+        },
+        {
+          "name": "Band rhythm",
+          "body": "Alternate white and platinum sections; use the mulberry band once, for the closing call to action.",
+          "section": "Overview"
+        },
+        {
+          "name": "Serif for headings only",
+          "body": "Lexia is reserved for headings, card and accordion titles; never for body, buttons or UI labels.",
+          "section": "Overview"
+        }
+      ],
+      "dos": [
+        "keep content within the 1180px column with 16px gutters",
+        "use the accordion for abbreviations and references",
+        "show the HCP-only disclaimer above the header and the HCP gate as a modal"
+      ],
+      "donts": [
+        "do not add shadows to cards",
+        "do not set body text in Lexia",
+        "do not use magenta for headings (mulberry is the title colour; magenta is for card titles and actions)"
+      ]
+    }
+  }
+}

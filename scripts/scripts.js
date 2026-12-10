@@ -205,6 +205,8 @@ async function loadLazy(doc) {
  */
 function loadDelayed() {
   import('./consent-check.js');
+  // stardust-module: M21 dialog.hcp-gate — the site-wide HCP self-certification gate
+  import(`${window.hlx.codeBasePath}/scripts/hcp-gate.js`);
   // load anything that can be postponed to the latest here
 }
 

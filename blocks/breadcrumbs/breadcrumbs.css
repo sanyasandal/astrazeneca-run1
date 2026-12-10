@@ -1,0 +1,70 @@
+/* breadcrumbs — kit M17: 12px trail on mobile, 14px from 547px; the caret sits in the gap */
+.breadcrumbs .breadcrumbs-trail ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: var(--type-small-font-size);
+  line-height: var(--type-body-line-height);
+}
+
+.breadcrumbs .breadcrumbs-trail li {
+  position: relative;
+  margin: 0;
+  padding: 0;
+}
+
+/* kit type: the labels 12px / 16px on mobile, 14px / 16px from 547px */
+.breadcrumbs .breadcrumbs-trail li a:any-link,
+.breadcrumbs .breadcrumbs-trail li[aria-current="page"] {
+  font-family: var(--type-family);
+  font-size: 12px;
+  font-weight: var(--type-body-font-weight);
+  line-height: 16px;
+}
+
+.breadcrumbs .breadcrumbs-trail li a:any-link {
+  color: var(--palette-link-fg);
+  text-decoration: underline;
+}
+
+.breadcrumbs .breadcrumbs-trail li a:any-link:hover {
+  color: var(--palette-link-hover-fg);
+}
+
+.breadcrumbs .breadcrumbs-trail li + li::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: -15px;
+  width: 6px;
+  height: 6px;
+  margin: -3px 0 0;
+  border-top: 1px solid currentcolor;
+  border-right: 1px solid currentcolor;
+  transform: rotate(45deg);
+  color: var(--palette-body-fg);
+}
+
+.breadcrumbs .breadcrumbs-trail li[aria-current="page"] {
+  color: var(--palette-accent);
+}
+
+@media (width >= 547px) {
+  .breadcrumbs .breadcrumbs-trail li a:any-link,
+  .breadcrumbs .breadcrumbs-trail li[aria-current="page"] {
+    font-size: var(--type-small-font-size);
+  }
+}
+
+@media (width >= 900px) {
+  .breadcrumbs .breadcrumbs-trail ul {
+    column-gap: 36px;
+  }
+
+  .breadcrumbs .breadcrumbs-trail li + li::before {
+    left: -21px;
+  }
+}

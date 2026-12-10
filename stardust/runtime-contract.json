@@ -1,0 +1,21 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:deploy (runtime-detection probe)",
+    "writtenAt": "2026-12-10T14:00:00Z",
+    "readArtifacts": ["scripts/scripts.js", "scripts/aem.js", "styles/styles.css", "blocks/header/header.js"]
+  },
+  "runtime": "vanilla-eds",
+  "blockWrapperClass": "block",
+  "buttonClasses": ".button / .button.primary / .button.secondary / .button.accent, in p.button-wrapper",
+  "buttonization": "formatted-only",
+  "fragmentScriptPolicy": "inert-innerHTML",
+  "emptySectionCollapse": true,
+  "notes": {
+    "decorateButtons": "scripts.js: p a[href], alone in its <p>, wrapped in <strong> / <em> / both; URL-display links skipped; replaces the emphasis tag with the classed anchor",
+    "wrapTextNodes": "aem.js decorateBlock: a cell whose first element is not P/PRE/UL/OL/PICTURE/TABLE/BLOCKQUOTE/H1-H6, or that leads with a PICTURE followed by anything, is folded into one <p>",
+    "theme": "aem.js decorateTemplateAndTheme: the theme metadata value is added to body as a class (toClassName)",
+    "chrome": "header/footer blocks fetch getMetadata('nav') / getMetadata('footer') else /nav, /footer",
+    "widgets": "buildWidgetAutoBlocks + blocks/widget present (stock)",
+    "loadDelayed": "scripts.js calls loadDelayed() right after loadLazy (no 3 s timeout); it imports consent-check.js"
+  }
+}

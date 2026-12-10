@@ -1,0 +1,3329 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:reskin/figma-donor.mjs",
+    "writtenAt": "2026-12-10T07:55:05Z",
+    "readArtifacts": [
+      "stardust/.work/reskin/figma/zxQQTIE6G89gdm9c2gFgCd/2430910641206695077/nodes.json"
+    ],
+    "synthesizedInputs": []
+  },
+  "body-body": {
+    "value": {
+      "fontFamily": "Inter",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "24px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Inter",
+      "fontPostScriptName": null,
+      "fontStyle": "Regular",
+      "fontWeight": 400,
+      "fontSize": 16,
+      "lineHeightPx": 24,
+      "lineHeightUnit": "PIXELS",
+      "letterSpacing": 0
+    },
+    "node": "I232:1173;11974:36428",
+    "count": 71,
+    "nodes": [
+      "I232:1173;11974:36428",
+      "I232:1173;11974:36429",
+      "I232:1173;11974:36467",
+      "I232:1173;11974:36684",
+      "I232:1736;11974:36428"
+    ],
+    "align": {
+      "left": 3154
+    },
+    "styles": [
+      "Body/Body"
+    ]
+  },
+  "headings-h2": {
+    "value": {
+      "fontFamily": "Lexia",
+      "fontSize": "46px",
+      "fontWeight": "700",
+      "lineHeight": "50px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Lexia",
+      "fontPostScriptName": "Lexia-Bold",
+      "fontStyle": "Bold",
+      "fontWeight": 700,
+      "fontSize": 46,
+      "lineHeightPx": 50,
+      "lineHeightUnit": "PIXELS",
+      "letterSpacing": 0
+    },
+    "node": "I232:1173;11974:36427",
+    "count": 3,
+    "nodes": [
+      "I232:1173;11974:36427",
+      "I232:1736;11974:36427",
+      "I30:423;11974:36427"
+    ],
+    "align": {
+      "left": 23
+    },
+    "styles": [
+      "Headings/H2"
+    ]
+  },
+  "inter-40-600": {
+    "value": {
+      "fontFamily": "Inter",
+      "fontSize": "40px",
+      "fontWeight": "600",
+      "lineHeight": "56px",
+      "letterSpacing": "-1px"
+    },
+    "figma": {
+      "fontFamily": "Inter",
+      "fontPostScriptName": "Inter-SemiBold",
+      "fontStyle": "Semi Bold",
+      "fontWeight": 600,
+      "fontSize": 40,
+      "lineHeightPx": 56,
+      "lineHeightUnit": "FONT_SIZE_%",
+      "letterSpacing": -1
+    },
+    "node": "232:1471",
+    "count": 1,
+    "nodes": [
+      "232:1471"
+    ],
+    "align": {
+      "left": 7
+    },
+    "styles": []
+  },
+  "headings-h4": {
+    "value": {
+      "fontFamily": "Lexia",
+      "fontSize": "26px",
+      "fontWeight": "700",
+      "lineHeight": "34px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Lexia",
+      "fontPostScriptName": "Lexia-Bold",
+      "fontStyle": "Bold",
+      "fontWeight": 700,
+      "fontSize": 26,
+      "lineHeightPx": 34,
+      "lineHeightUnit": "PIXELS",
+      "letterSpacing": 0
+    },
+    "node": "30:425",
+    "count": 9,
+    "nodes": [
+      "30:425",
+      "30:546",
+      "502:2436",
+      "307:3063",
+      "124:2114"
+    ],
+    "align": {
+      "left": 139
+    },
+    "styles": [
+      "Headings/H4"
+    ]
+  },
+  "text-base-font-normal": {
+    "value": {
+      "fontFamily": "Inter",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "24px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Inter",
+      "fontPostScriptName": null,
+      "fontStyle": "Regular",
+      "fontWeight": 400,
+      "fontSize": 16,
+      "lineHeightPx": 24,
+      "lineHeightUnit": "FONT_SIZE_%",
+      "letterSpacing": 0
+    },
+    "node": "I208:76;439:4295",
+    "count": 475,
+    "nodes": [
+      "I208:76;439:4295",
+      "I208:76;439:4301",
+      "I210:304;439:4295",
+      "I210:304;439:4301",
+      "210:347"
+    ],
+    "align": {
+      "left": 31571,
+      "center": 592
+    },
+    "styles": [
+      "text-base/font-normal",
+      "text-base/link-text-normal"
+    ]
+  },
+  "text-5xl-font-bold-title": {
+    "value": {
+      "fontFamily": "Lexia",
+      "fontSize": "48px",
+      "fontWeight": "700",
+      "lineHeight": "57.6px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Lexia",
+      "fontPostScriptName": "Lexia-Bold",
+      "fontStyle": "Bold",
+      "fontWeight": 700,
+      "fontSize": 48,
+      "lineHeightPx": 57.60000228881836,
+      "lineHeightUnit": "INTRINSIC_%",
+      "letterSpacing": 0
+    },
+    "node": "I208:76;439:4296",
+    "count": 45,
+    "nodes": [
+      "I208:76;439:4296",
+      "208:89",
+      "1267:28197",
+      "1267:28310",
+      "I210:304;439:4296"
+    ],
+    "align": {
+      "left": 583,
+      "center": 160
+    },
+    "styles": [
+      "text-5xl/font-bold-title",
+      "Headings/H2"
+    ]
+  },
+  "text-base-font-bold": {
+    "value": {
+      "fontFamily": "Inter",
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "lineHeight": "24px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Inter",
+      "fontPostScriptName": "Inter-Bold",
+      "fontStyle": "Bold",
+      "fontWeight": 700,
+      "fontSize": 16,
+      "lineHeightPx": 24,
+      "lineHeightUnit": "FONT_SIZE_%",
+      "letterSpacing": 0
+    },
+    "node": "I208:76;439:4300",
+    "count": 385,
+    "nodes": [
+      "I208:76;439:4300",
+      "I210:304;439:4300",
+      "I1825:20797;439:4300",
+      "I2296:27662;439:4300",
+      "I2296:27901;439:4300"
+    ],
+    "align": {
+      "left": 1743,
+      "center": 3261
+    },
+    "styles": [
+      "uppercase/text-base/font-bold",
+      "text-base/font-bold",
+      "text-base/link-bold"
+    ]
+  },
+  "text-sm-font-normal": {
+    "value": {
+      "fontFamily": "Inter",
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "lineHeight": "21px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Inter",
+      "fontPostScriptName": null,
+      "fontStyle": "Regular",
+      "fontWeight": 400,
+      "fontSize": 14,
+      "lineHeightPx": 21,
+      "lineHeightUnit": "FONT_SIZE_%",
+      "letterSpacing": 0
+    },
+    "node": "I208:76;439:4303",
+    "count": 790,
+    "nodes": [
+      "I208:76;439:4303",
+      "I210:304;439:4303",
+      "1596:27532",
+      "I1825:20797;439:4303",
+      "1825:20715"
+    ],
+    "align": {
+      "left": 30677,
+      "center": 50
+    },
+    "styles": [
+      "text-sm/font-normal",
+      "text-sm/link-default"
+    ]
+  },
+  "text-sm-font-label-normal": {
+    "value": {
+      "fontFamily": "Inter",
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "lineHeight": "16.94px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Inter",
+      "fontPostScriptName": null,
+      "fontStyle": "Regular",
+      "fontWeight": 400,
+      "fontSize": 14,
+      "lineHeightPx": 16.94318199157715,
+      "lineHeightUnit": "INTRINSIC_%",
+      "letterSpacing": 0
+    },
+    "node": "I1267:28166;439:4340",
+    "count": 92,
+    "nodes": [
+      "I1267:28166;439:4340",
+      "I1267:28166;439:4341",
+      "I1267:28167;439:4345",
+      "I1267:28167;439:4346",
+      "I1267:28168;439:4350"
+    ],
+    "align": {
+      "left": 750
+    },
+    "styles": [
+      "text-sm/font-label-normal"
+    ]
+  },
+  "inter-18-500": {
+    "value": {
+      "fontFamily": "Inter",
+      "fontSize": "18px",
+      "fontWeight": "500",
+      "lineHeight": "28px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Inter",
+      "fontPostScriptName": "Inter-Medium",
+      "fontStyle": "Medium",
+      "fontWeight": 500,
+      "fontSize": 18,
+      "lineHeightPx": 28,
+      "lineHeightUnit": "PIXELS",
+      "letterSpacing": 0
+    },
+    "node": "208:80",
+    "count": 22,
+    "nodes": [
+      "208:80",
+      "208:86",
+      "208:92",
+      "208:98",
+      "208:104"
+    ],
+    "align": {
+      "left": 258
+    },
+    "styles": []
+  },
+  "headings-h1": {
+    "value": {
+      "fontFamily": "Lexia",
+      "fontSize": "60px",
+      "fontWeight": "400",
+      "lineHeight": "76.38px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Lexia",
+      "fontPostScriptName": "Lexia-Regular",
+      "fontStyle": "Regular",
+      "fontWeight": 400,
+      "fontSize": 60,
+      "lineHeightPx": 76.37999725341797,
+      "lineHeightUnit": "INTRINSIC_%",
+      "letterSpacing": 0
+    },
+    "node": "208:83",
+    "count": 16,
+    "nodes": [
+      "208:83",
+      "1267:28191",
+      "1267:28304",
+      "239:2231",
+      "215:1143"
+    ],
+    "align": {
+      "left": 348
+    },
+    "styles": [
+      "Headings/H1",
+      "text-6xl/font-normal-title"
+    ]
+  },
+  "headings-h3": {
+    "value": {
+      "fontFamily": "Lexia",
+      "fontSize": "36px",
+      "fontWeight": "700",
+      "lineHeight": "43.2px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Lexia",
+      "fontPostScriptName": "Lexia-Bold",
+      "fontStyle": "Bold",
+      "fontWeight": 700,
+      "fontSize": 36,
+      "lineHeightPx": 43.20000076293945,
+      "lineHeightUnit": "INTRINSIC_%",
+      "letterSpacing": 0
+    },
+    "node": "208:95",
+    "count": 53,
+    "nodes": [
+      "208:95",
+      "1267:28203",
+      "1267:28316",
+      "118:549",
+      "1097:12532"
+    ],
+    "align": {
+      "left": 529,
+      "center": 512
+    },
+    "styles": [
+      "Headings/H3"
+    ]
+  },
+  "headings-h4-2": {
+    "value": {
+      "fontFamily": "Lexia",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "lineHeight": "28.13px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Lexia",
+      "fontPostScriptName": "Lexia-Regular",
+      "fontStyle": "Regular",
+      "fontWeight": 400,
+      "fontSize": 24,
+      "lineHeightPx": 28.125,
+      "lineHeightUnit": "INTRINSIC_%",
+      "letterSpacing": 0
+    },
+    "node": "208:101",
+    "count": 46,
+    "nodes": [
+      "208:101",
+      "1267:28209",
+      "1267:28322",
+      "118:689",
+      "118:695"
+    ],
+    "align": {
+      "left": 751,
+      "center": 255
+    },
+    "styles": [
+      "Headings/H4"
+    ]
+  },
+  "headings-h5": {
+    "value": {
+      "fontFamily": "Lexia",
+      "fontSize": "20px",
+      "fontWeight": "400",
+      "lineHeight": "23.44px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Lexia",
+      "fontPostScriptName": "Lexia-Regular",
+      "fontStyle": "Regular",
+      "fontWeight": 400,
+      "fontSize": 20,
+      "lineHeightPx": 23.4375,
+      "lineHeightUnit": "INTRINSIC_%",
+      "letterSpacing": 0
+    },
+    "node": "208:107",
+    "count": 4,
+    "nodes": [
+      "208:107",
+      "1267:28215",
+      "1267:28328",
+      "528:6312"
+    ],
+    "align": {
+      "left": 138
+    },
+    "styles": [
+      "Headings/H5"
+    ]
+  },
+  "headings-h6": {
+    "value": {
+      "fontFamily": "Lexia",
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "lineHeight": "16.8px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Lexia",
+      "fontPostScriptName": "Lexia-Bold",
+      "fontStyle": "Bold",
+      "fontWeight": 700,
+      "fontSize": 14,
+      "lineHeightPx": 16.80000114440918,
+      "lineHeightUnit": "INTRINSIC_%",
+      "letterSpacing": 0
+    },
+    "node": "208:113",
+    "count": 57,
+    "nodes": [
+      "208:113",
+      "1267:28221",
+      "1267:28334",
+      "829:12124",
+      "829:12148"
+    ],
+    "align": {
+      "left": 663
+    },
+    "styles": [
+      "Headings/H6"
+    ]
+  },
+  "text-lg-font-normal": {
+    "value": {
+      "fontFamily": "Inter",
+      "fontSize": "18px",
+      "fontWeight": "400",
+      "lineHeight": "27px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Inter",
+      "fontPostScriptName": null,
+      "fontStyle": "Regular",
+      "fontWeight": 400,
+      "fontSize": 18,
+      "lineHeightPx": 27,
+      "lineHeightUnit": "FONT_SIZE_%",
+      "letterSpacing": 0
+    },
+    "node": "210:355",
+    "count": 86,
+    "nodes": [
+      "210:355",
+      "124:2243",
+      "I367:4047;124:2243",
+      "I367:4064;124:2243",
+      "I367:4081;124:2243"
+    ],
+    "align": {
+      "left": 8440,
+      "center": 1152
+    },
+    "styles": [
+      "text-lg/font-normal"
+    ]
+  },
+  "text-xs-font-normal": {
+    "value": {
+      "fontFamily": "Inter",
+      "fontSize": "12px",
+      "fontWeight": "400",
+      "lineHeight": "18px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Inter",
+      "fontPostScriptName": null,
+      "fontStyle": "Regular",
+      "fontWeight": 400,
+      "fontSize": 12,
+      "lineHeightPx": 18,
+      "lineHeightUnit": "FONT_SIZE_%",
+      "letterSpacing": 0
+    },
+    "node": "210:361",
+    "count": 180,
+    "nodes": [
+      "210:361",
+      "I768:13691;367:4047;124:2246;1:278",
+      "471:12353",
+      "471:12368",
+      "471:12383"
+    ],
+    "align": {
+      "left": 6822,
+      "center": 687
+    },
+    "styles": [
+      "text-xs/font-normal",
+      "text-xs/link-default"
+    ]
+  },
+  "text-sm-font-label-medium": {
+    "value": {
+      "fontFamily": "Inter",
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "lineHeight": "16.94px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Inter",
+      "fontPostScriptName": "Inter-Medium",
+      "fontStyle": "Medium",
+      "fontWeight": 500,
+      "fontSize": 14,
+      "lineHeightPx": 16.94318199157715,
+      "lineHeightUnit": "INTRINSIC_%",
+      "letterSpacing": 0
+    },
+    "node": "438:4285",
+    "count": 104,
+    "nodes": [
+      "438:4285",
+      "438:4309",
+      "438:4310",
+      "438:4313",
+      "438:4317"
+    ],
+    "align": {
+      "left": 437,
+      "center": 434
+    },
+    "styles": [
+      "text-sm/font-label-medium"
+    ]
+  },
+  "text-xs-font-medium": {
+    "value": {
+      "fontFamily": "Inter",
+      "fontSize": "12px",
+      "fontWeight": "500",
+      "lineHeight": "18px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Inter",
+      "fontPostScriptName": "Inter-Medium",
+      "fontStyle": "Medium",
+      "fontWeight": 500,
+      "fontSize": 12,
+      "lineHeightPx": 18,
+      "lineHeightUnit": "FONT_SIZE_%",
+      "letterSpacing": 0
+    },
+    "node": "I438:4368;1:224",
+    "count": 173,
+    "nodes": [
+      "I438:4368;1:224",
+      "1:224",
+      "104:1084",
+      "104:1138",
+      "104:1192"
+    ],
+    "align": {
+      "center": 254,
+      "left": 1216
+    },
+    "styles": [
+      "text-xs/font-medium"
+    ]
+  },
+  "text-xl-font-medium": {
+    "value": {
+      "fontFamily": "Inter",
+      "fontSize": "20px",
+      "fontWeight": "500",
+      "lineHeight": "30px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Inter",
+      "fontPostScriptName": "Inter-Medium",
+      "fontStyle": "Medium",
+      "fontWeight": 500,
+      "fontSize": 20,
+      "lineHeightPx": 30,
+      "lineHeightUnit": "FONT_SIZE_%",
+      "letterSpacing": 0
+    },
+    "node": "434:1185",
+    "count": 28,
+    "nodes": [
+      "434:1185",
+      "434:1186",
+      "434:1187",
+      "434:1188",
+      "434:1189"
+    ],
+    "align": {
+      "left": 169,
+      "center": 18
+    },
+    "styles": [
+      "text-xl/font-medium"
+    ]
+  },
+  "text-2xl-font-medium": {
+    "value": {
+      "fontFamily": "Inter",
+      "fontSize": "24px",
+      "fontWeight": "500",
+      "lineHeight": "36px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Inter",
+      "fontPostScriptName": "Inter-Medium",
+      "fontStyle": "Medium",
+      "fontWeight": 500,
+      "fontSize": 24,
+      "lineHeightPx": 36,
+      "lineHeightUnit": "FONT_SIZE_%",
+      "letterSpacing": 0
+    },
+    "node": "434:1199",
+    "count": 13,
+    "nodes": [
+      "434:1199",
+      "624:6869",
+      "434:1197",
+      "434:1191",
+      "661:2577"
+    ],
+    "align": {
+      "left": 161
+    },
+    "styles": [
+      "text-2xl/font-medium"
+    ]
+  },
+  "text-base-font-label-normal": {
+    "value": {
+      "fontFamily": "Inter",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "19.36px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Inter",
+      "fontPostScriptName": null,
+      "fontStyle": "Regular",
+      "fontWeight": 400,
+      "fontSize": 16,
+      "lineHeightPx": 19.363636016845703,
+      "lineHeightUnit": "INTRINSIC_%",
+      "letterSpacing": 0
+    },
+    "node": "434:2113",
+    "count": 25,
+    "nodes": [
+      "434:2113",
+      "434:2118",
+      "624:6870",
+      "624:6872",
+      "434:2115"
+    ],
+    "align": {
+      "left": 355,
+      "right": 38,
+      "center": 26
+    },
+    "styles": [
+      "text-base/font-label-normal"
+    ]
+  },
+  "inter-16-700": {
+    "value": {
+      "fontFamily": "Inter",
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "lineHeight": "24px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Inter",
+      "fontPostScriptName": "Inter-Bold",
+      "fontStyle": "Bold",
+      "fontWeight": 700,
+      "fontSize": 16,
+      "lineHeightPx": 24,
+      "lineHeightUnit": "PIXELS",
+      "letterSpacing": 0
+    },
+    "node": "502:3743",
+    "count": 36,
+    "nodes": [
+      "502:3743",
+      "502:3746",
+      "502:3749",
+      "502:3755",
+      "502:3758"
+    ],
+    "align": {
+      "left": 293,
+      "center": 33
+    },
+    "styles": []
+  },
+  "text-lg-font-bold": {
+    "value": {
+      "fontFamily": "Inter",
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "lineHeight": "23.4px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Inter",
+      "fontPostScriptName": "Inter-Bold",
+      "fontStyle": "Bold",
+      "fontWeight": 700,
+      "fontSize": 18,
+      "lineHeightPx": 23.399999618530273,
+      "lineHeightUnit": "FONT_SIZE_%",
+      "letterSpacing": 0
+    },
+    "node": "I124:2241;124:2266",
+    "count": 5,
+    "nodes": [
+      "I124:2241;124:2266",
+      "124:2266",
+      "124:2268",
+      "124:2270",
+      "124:2272"
+    ],
+    "align": {
+      "left": 27
+    },
+    "styles": [
+      "text-lg/font-bold"
+    ]
+  },
+  "text-2xl-font-normal-title": {
+    "value": {
+      "fontFamily": "Lexia",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "lineHeight": "30.55px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Lexia",
+      "fontPostScriptName": "Lexia-Regular",
+      "fontStyle": "Regular",
+      "fontWeight": 400,
+      "fontSize": 24,
+      "lineHeightPx": 30.552000045776367,
+      "lineHeightUnit": "INTRINSIC_%",
+      "letterSpacing": 0
+    },
+    "node": "367:4359",
+    "count": 72,
+    "nodes": [
+      "367:4359",
+      "I367:4047;367:4359",
+      "I367:4064;367:4359",
+      "I367:4081;367:4359",
+      "I768:13941;367:4047;367:4359"
+    ],
+    "align": {
+      "left": 1556,
+      "center": 390
+    },
+    "styles": [
+      "text-2xl/font-normal-title"
+    ]
+  },
+  "lexia-26-400": {
+    "value": {
+      "fontFamily": "Lexia",
+      "fontSize": "26px",
+      "fontWeight": "400",
+      "lineHeight": "34px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Lexia",
+      "fontPostScriptName": "Lexia-Regular",
+      "fontStyle": "Regular",
+      "fontWeight": 400,
+      "fontSize": 26,
+      "lineHeightPx": 34,
+      "lineHeightUnit": "PIXELS",
+      "letterSpacing": 0
+    },
+    "node": "I768:13640;367:4047;367:4359",
+    "count": 16,
+    "nodes": [
+      "I768:13640;367:4047;367:4359",
+      "I768:13641;367:4047;367:4359",
+      "I768:13642;367:4047;367:4359",
+      "I768:13643;367:4047;367:4359",
+      "I768:13644;367:4047;367:4359"
+    ],
+    "align": {
+      "left": 1320
+    },
+    "styles": []
+  },
+  "inter-18-400": {
+    "value": {
+      "fontFamily": "Inter",
+      "fontSize": "18px",
+      "fontWeight": "400",
+      "lineHeight": "28px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Inter",
+      "fontPostScriptName": null,
+      "fontStyle": "Regular",
+      "fontWeight": 400,
+      "fontSize": 18,
+      "lineHeightPx": 28,
+      "lineHeightUnit": "PIXELS",
+      "letterSpacing": 0
+    },
+    "node": "I768:13643;367:4047;124:2243",
+    "count": 7,
+    "nodes": [
+      "I768:13643;367:4047;124:2243",
+      "I768:13644;367:4047;124:2243",
+      "I768:13645;367:4047;124:2243",
+      "I768:13646;367:4047;124:2243",
+      "I1601:27556;367:4047;124:2243"
+    ],
+    "align": {
+      "left": 651
+    },
+    "styles": []
+  },
+  "headings-h5-2": {
+    "value": {
+      "fontFamily": "Lexia",
+      "fontSize": "24px",
+      "fontWeight": "700",
+      "lineHeight": "28px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Lexia",
+      "fontPostScriptName": "Lexia-Bold",
+      "fontStyle": "Bold",
+      "fontWeight": 700,
+      "fontSize": 24,
+      "lineHeightPx": 28,
+      "lineHeightUnit": "PIXELS",
+      "letterSpacing": 0
+    },
+    "node": "768:13652",
+    "count": 9,
+    "nodes": [
+      "768:13652",
+      "768:13658",
+      "768:13664",
+      "768:13668",
+      "768:13669"
+    ],
+    "align": {
+      "left": 166
+    },
+    "styles": [
+      "Headings/H5"
+    ]
+  },
+  "inter-18-700": {
+    "value": {
+      "fontFamily": "Inter",
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "lineHeight": "28px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Inter",
+      "fontPostScriptName": null,
+      "fontStyle": "Bold Italic",
+      "fontWeight": 700,
+      "fontSize": 18,
+      "lineHeightPx": 28,
+      "lineHeightUnit": "PIXELS",
+      "letterSpacing": 0
+    },
+    "node": "I768:13684;367:4047;124:2241;124:2266",
+    "count": 1,
+    "nodes": [
+      "I768:13684;367:4047;124:2241;124:2266"
+    ],
+    "align": {
+      "left": 5
+    },
+    "styles": []
+  },
+  "lexia-12-400": {
+    "value": {
+      "fontFamily": "Lexia",
+      "fontSize": "12px",
+      "fontWeight": "400",
+      "lineHeight": "16px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Lexia",
+      "fontPostScriptName": "Lexia-Regular",
+      "fontStyle": "Regular",
+      "fontWeight": 400,
+      "fontSize": 12,
+      "lineHeightPx": 16,
+      "lineHeightUnit": "PIXELS",
+      "letterSpacing": 0
+    },
+    "node": "768:13685",
+    "count": 16,
+    "nodes": [
+      "768:13685",
+      "315:3377",
+      "I322:3409;315:3377",
+      "I339:1382;322:3409;315:3377",
+      "I339:1496;322:3409;315:3377"
+    ],
+    "align": {
+      "left": 971
+    },
+    "styles": []
+  },
+  "inter-14-400": {
+    "value": {
+      "fontFamily": "Inter",
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "lineHeight": "18px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Inter",
+      "fontPostScriptName": null,
+      "fontStyle": "Regular",
+      "fontWeight": 400,
+      "fontSize": 14,
+      "lineHeightPx": 18,
+      "lineHeightUnit": "PIXELS",
+      "letterSpacing": 0
+    },
+    "node": "768:13686",
+    "count": 5,
+    "nodes": [
+      "768:13686",
+      "768:13687",
+      "768:13688",
+      "767:18002",
+      "767:18097"
+    ],
+    "align": {
+      "left": 1953
+    },
+    "styles": []
+  },
+  "inter-14-400-2": {
+    "value": {
+      "fontFamily": "Inter",
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "lineHeight": "16px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Inter",
+      "fontPostScriptName": null,
+      "fontStyle": "Regular",
+      "fontWeight": 400,
+      "fontSize": 14,
+      "lineHeightPx": 16,
+      "lineHeightUnit": "PIXELS",
+      "letterSpacing": 0
+    },
+    "node": "354:2370",
+    "count": 27,
+    "nodes": [
+      "354:2370",
+      "354:2374",
+      "354:2378",
+      "I354:2385;354:2370",
+      "I354:2387;354:2370"
+    ],
+    "align": {
+      "left": 318
+    },
+    "styles": []
+  },
+  "inter-12-400": {
+    "value": {
+      "fontFamily": "Inter",
+      "fontSize": "12px",
+      "fontWeight": "400",
+      "lineHeight": "16px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Inter",
+      "fontPostScriptName": null,
+      "fontStyle": "Regular",
+      "fontWeight": 400,
+      "fontSize": 12,
+      "lineHeightPx": 16,
+      "lineHeightUnit": "PIXELS",
+      "letterSpacing": 0
+    },
+    "node": "354:2372",
+    "count": 24,
+    "nodes": [
+      "354:2372",
+      "354:2376",
+      "354:2380",
+      "I354:2399;354:2372",
+      "I354:2401;354:2372"
+    ],
+    "align": {
+      "left": 282
+    },
+    "styles": []
+  },
+  "lexia-48-700": {
+    "value": {
+      "fontFamily": "Lexia",
+      "fontSize": "48px",
+      "fontWeight": "700",
+      "lineHeight": "52.8px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Lexia",
+      "fontPostScriptName": "Lexia-Bold",
+      "fontStyle": "Bold",
+      "fontWeight": 700,
+      "fontSize": 48,
+      "lineHeightPx": 52.79999923706055,
+      "lineHeightUnit": "PIXELS",
+      "letterSpacing": 0
+    },
+    "node": "471:12334",
+    "count": 8,
+    "nodes": [
+      "471:12334",
+      "537:5162",
+      "471:10355",
+      "471:9767",
+      "767:17932"
+    ],
+    "align": {
+      "left": 80
+    },
+    "styles": []
+  },
+  "inter-14-700": {
+    "value": {
+      "fontFamily": "Inter",
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "lineHeight": "16.94px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Inter",
+      "fontPostScriptName": "Inter-Bold",
+      "fontStyle": "Bold",
+      "fontWeight": 700,
+      "fontSize": 14,
+      "lineHeightPx": 16.94318199157715,
+      "lineHeightUnit": "INTRINSIC_%",
+      "letterSpacing": 0
+    },
+    "node": "471:12337",
+    "count": 9,
+    "nodes": [
+      "471:12337",
+      "537:5165",
+      "471:10358",
+      "471:9770",
+      "767:17935"
+    ],
+    "align": {
+      "left": 246
+    },
+    "styles": []
+  },
+  "inter-34-300": {
+    "value": {
+      "fontFamily": "Inter",
+      "fontSize": "34px",
+      "fontWeight": "300",
+      "lineHeight": "34px",
+      "letterSpacing": "-1.5px"
+    },
+    "figma": {
+      "fontFamily": "Inter",
+      "fontPostScriptName": null,
+      "fontStyle": "Regular",
+      "fontWeight": 300,
+      "fontSize": 34,
+      "lineHeightPx": 34,
+      "lineHeightUnit": "PIXELS",
+      "letterSpacing": -1.5
+    },
+    "node": "471:12342",
+    "count": 10,
+    "nodes": [
+      "471:12342",
+      "537:5170",
+      "767:18263",
+      "471:10363",
+      "471:9775"
+    ],
+    "align": {
+      "left": 50
+    },
+    "styles": []
+  },
+  "inter-12-400-2": {
+    "value": {
+      "fontFamily": "Inter",
+      "fontSize": "12px",
+      "fontWeight": "400",
+      "lineHeight": "14.52px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Inter",
+      "fontPostScriptName": null,
+      "fontStyle": "Regular",
+      "fontWeight": 400,
+      "fontSize": 12,
+      "lineHeightPx": 14.522727012634277,
+      "lineHeightUnit": "INTRINSIC_%",
+      "letterSpacing": 0
+    },
+    "node": "471:12344",
+    "count": 32,
+    "nodes": [
+      "471:12344",
+      "471:12429",
+      "471:12431",
+      "537:5172",
+      "537:5236"
+    ],
+    "align": {
+      "left": 683
+    },
+    "styles": []
+  },
+  "inter-16-600": {
+    "value": {
+      "fontFamily": "Inter",
+      "fontSize": "16px",
+      "fontWeight": "600",
+      "lineHeight": "24px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Inter",
+      "fontPostScriptName": "Inter-Bold",
+      "fontStyle": "Bold",
+      "fontWeight": 600,
+      "fontSize": 16,
+      "lineHeightPx": 24,
+      "lineHeightUnit": "PIXELS",
+      "letterSpacing": 0
+    },
+    "node": "471:12349",
+    "count": 42,
+    "nodes": [
+      "471:12349",
+      "471:12425",
+      "471:12470",
+      "471:12497",
+      "537:5177"
+    ],
+    "align": {
+      "left": 548
+    },
+    "styles": []
+  },
+  "inter-6-900000095367432-400": {
+    "value": {
+      "fontFamily": "Inter",
+      "fontSize": "6.9px",
+      "fontWeight": "400",
+      "lineHeight": "7.84px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Inter",
+      "fontPostScriptName": null,
+      "fontStyle": "Regular",
+      "fontWeight": 400,
+      "fontSize": 6.900000095367432,
+      "lineHeightPx": 7.840000152587891,
+      "lineHeightUnit": "PIXELS",
+      "letterSpacing": 0
+    },
+    "node": "471:12357",
+    "count": 3,
+    "nodes": [
+      "471:12357",
+      "471:12361",
+      "471:12365"
+    ],
+    "align": {
+      "left": 36
+    },
+    "styles": []
+  },
+  "inter-12-899999618530273-400": {
+    "value": {
+      "fontFamily": "Inter",
+      "fontSize": "12.9px",
+      "fontWeight": "400",
+      "lineHeight": "14.72px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Inter",
+      "fontPostScriptName": null,
+      "fontStyle": "Regular",
+      "fontWeight": 400,
+      "fontSize": 12.899999618530273,
+      "lineHeightPx": 14.720000267028809,
+      "lineHeightUnit": "PIXELS",
+      "letterSpacing": 0
+    },
+    "node": "471:12372",
+    "count": 3,
+    "nodes": [
+      "471:12372",
+      "471:12376",
+      "471:12380"
+    ],
+    "align": {
+      "left": 36
+    },
+    "styles": []
+  },
+  "inter-11-800000190734863-400": {
+    "value": {
+      "fontFamily": "Inter",
+      "fontSize": "11.8px",
+      "fontWeight": "400",
+      "lineHeight": "15.68px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Inter",
+      "fontPostScriptName": null,
+      "fontStyle": "Regular",
+      "fontWeight": 400,
+      "fontSize": 11.800000190734863,
+      "lineHeightPx": 15.680000305175781,
+      "lineHeightUnit": "PIXELS",
+      "letterSpacing": 0
+    },
+    "node": "471:12387",
+    "count": 7,
+    "nodes": [
+      "471:12387",
+      "471:12391",
+      "471:12395",
+      "471:12526",
+      "471:12530"
+    ],
+    "align": {
+      "left": 127
+    },
+    "styles": []
+  },
+  "inter-8-600000381469727-400": {
+    "value": {
+      "fontFamily": "Inter",
+      "fontSize": "8.6px",
+      "fontWeight": "400",
+      "lineHeight": "11.52px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Inter",
+      "fontPostScriptName": null,
+      "fontStyle": "Regular",
+      "fontWeight": 400,
+      "fontSize": 8.600000381469727,
+      "lineHeightPx": 11.520000457763672,
+      "lineHeightUnit": "PIXELS",
+      "letterSpacing": 0
+    },
+    "node": "471:12479",
+    "count": 4,
+    "nodes": [
+      "471:12479",
+      "471:12483",
+      "471:12487",
+      "471:12491"
+    ],
+    "align": {
+      "left": 51
+    },
+    "styles": []
+  },
+  "inter-14-700-2": {
+    "value": {
+      "fontFamily": "Inter",
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "lineHeight": "21px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Inter",
+      "fontPostScriptName": "Inter-Bold",
+      "fontStyle": "Bold",
+      "fontWeight": 700,
+      "fontSize": 14,
+      "lineHeightPx": 21,
+      "lineHeightUnit": "PIXELS",
+      "letterSpacing": 0
+    },
+    "node": "471:12521",
+    "count": 1,
+    "nodes": [
+      "471:12521"
+    ],
+    "align": {
+      "left": 159
+    },
+    "styles": []
+  },
+  "text-5xl-font-bold-title-2": {
+    "value": {
+      "fontFamily": "Lexia",
+      "fontSize": "48px",
+      "fontWeight": "700",
+      "lineHeight": "61.1px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Lexia",
+      "fontPostScriptName": "Lexia-Bold",
+      "fontStyle": "Bold",
+      "fontWeight": 700,
+      "fontSize": 48,
+      "lineHeightPx": 61.104000091552734,
+      "lineHeightUnit": "INTRINSIC_%",
+      "letterSpacing": 0
+    },
+    "node": "I1562:25846;439:4296",
+    "count": 2,
+    "nodes": [
+      "I1562:25846;439:4296",
+      "I1562:26148;439:4296"
+    ],
+    "align": {
+      "left": 18
+    },
+    "styles": [
+      "text-5xl/font-bold-title"
+    ]
+  },
+  "inter-14-500": {
+    "value": {
+      "fontFamily": "Inter",
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "lineHeight": "24px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Inter",
+      "fontPostScriptName": "Inter-Medium",
+      "fontStyle": "Medium",
+      "fontWeight": 500,
+      "fontSize": 14,
+      "lineHeightPx": 24,
+      "lineHeightUnit": "PIXELS",
+      "letterSpacing": 0
+    },
+    "node": "I1562:26101;12349:10219",
+    "count": 12,
+    "nodes": [
+      "I1562:26101;12349:10219",
+      "I1562:26101;12349:10220",
+      "I1562:26102;12349:10234",
+      "I1562:26102;12349:10235",
+      "I1562:26103;12349:10252"
+    ],
+    "align": {
+      "left": 76
+    },
+    "styles": []
+  },
+  "text-base-font-medium": {
+    "value": {
+      "fontFamily": "Inter",
+      "fontSize": "16px",
+      "fontWeight": "500",
+      "lineHeight": "24px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Inter",
+      "fontPostScriptName": "Inter-Medium",
+      "fontStyle": "Medium",
+      "fontWeight": 500,
+      "fontSize": 16,
+      "lineHeightPx": 24,
+      "lineHeightUnit": "FONT_SIZE_%",
+      "letterSpacing": 0
+    },
+    "node": "537:1263",
+    "count": 65,
+    "nodes": [
+      "537:1263",
+      "I537:1641;537:1263",
+      "I537:2405;537:1263",
+      "I537:2222;537:1263",
+      "I537:2407;537:1263"
+    ],
+    "align": {
+      "left": 917
+    },
+    "styles": [
+      "text-base/font-medium"
+    ]
+  },
+  "inter-16-500": {
+    "value": {
+      "fontFamily": "Inter",
+      "fontSize": "16px",
+      "fontWeight": "500",
+      "lineHeight": "24px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Inter",
+      "fontPostScriptName": null,
+      "fontStyle": "Regular",
+      "fontWeight": 500,
+      "fontSize": 16,
+      "lineHeightPx": 24,
+      "lineHeightUnit": "PIXELS",
+      "letterSpacing": 0
+    },
+    "node": "537:5246",
+    "count": 4,
+    "nodes": [
+      "537:5246",
+      "537:5265",
+      "537:5287",
+      "537:5312"
+    ],
+    "align": {
+      "left": 200
+    },
+    "styles": []
+  },
+  "inter-14-400-3": {
+    "value": {
+      "fontFamily": "Inter",
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "lineHeight": "22px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Inter",
+      "fontPostScriptName": null,
+      "fontStyle": "Regular",
+      "fontWeight": 400,
+      "fontSize": 14,
+      "lineHeightPx": 22,
+      "lineHeightUnit": "PIXELS",
+      "letterSpacing": 0
+    },
+    "node": "470:196",
+    "count": 1,
+    "nodes": [
+      "470:196"
+    ],
+    "align": {
+      "left": 453
+    },
+    "styles": []
+  },
+  "text-base-font-normal-title": {
+    "value": {
+      "fontFamily": "Lexia",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "18.75px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Lexia",
+      "fontPostScriptName": "Lexia-Regular",
+      "fontStyle": "Regular",
+      "fontWeight": 400,
+      "fontSize": 16,
+      "lineHeightPx": 18.75,
+      "lineHeightUnit": "INTRINSIC_%",
+      "letterSpacing": 0
+    },
+    "node": "I767:13110;721:86691;721:86180;721:86089",
+    "count": 524,
+    "nodes": [
+      "I767:13110;721:86691;721:86180;721:86089",
+      "I767:13111;721:86691;721:86180;721:86089",
+      "I767:13112;721:86691;721:86180;721:86089",
+      "I767:13113;721:86691;721:86180;721:86089",
+      "I767:13114;721:86691;721:86180;721:86089"
+    ],
+    "align": {
+      "left": 8897
+    },
+    "styles": [
+      "text-base/font-normal-title"
+    ]
+  },
+  "inter-7-911110877990723-400": {
+    "value": {
+      "fontFamily": "Inter",
+      "fontSize": "7.91px",
+      "fontWeight": "400",
+      "lineHeight": "11.87px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Inter",
+      "fontPostScriptName": null,
+      "fontStyle": "Regular",
+      "fontWeight": 400,
+      "fontSize": 7.911110877990723,
+      "lineHeightPx": 11.866666793823242,
+      "lineHeightUnit": "FONT_SIZE_%",
+      "letterSpacing": 0
+    },
+    "node": "I471:10675;339:2022",
+    "count": 9,
+    "nodes": [
+      "I471:10675;339:2022",
+      "I471:10675;339:2024",
+      "I471:10675;339:2025",
+      "I471:10675;339:2026",
+      "I471:10675;339:2027"
+    ],
+    "align": {
+      "left": 263
+    },
+    "styles": []
+  },
+  "inter-5-933333396911621-500": {
+    "value": {
+      "fontFamily": "Inter",
+      "fontSize": "5.93px",
+      "fontWeight": "500",
+      "lineHeight": "8.9px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Inter",
+      "fontPostScriptName": "Inter-Medium",
+      "fontStyle": "Medium",
+      "fontWeight": 500,
+      "fontSize": 5.933333396911621,
+      "lineHeightPx": 8.899999618530273,
+      "lineHeightUnit": "FONT_SIZE_%",
+      "letterSpacing": 0
+    },
+    "node": "I471:10675;339:2041",
+    "count": 1,
+    "nodes": [
+      "I471:10675;339:2041"
+    ],
+    "align": {
+      "left": 15
+    },
+    "styles": []
+  },
+  "inter-8-400": {
+    "value": {
+      "fontFamily": "Inter",
+      "fontSize": "8px",
+      "fontWeight": "400",
+      "lineHeight": "12px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Inter",
+      "fontPostScriptName": null,
+      "fontStyle": "Regular",
+      "fontWeight": 400,
+      "fontSize": 8,
+      "lineHeightPx": 12,
+      "lineHeightUnit": "FONT_SIZE_%",
+      "letterSpacing": 0
+    },
+    "node": "I471:10741;339:2190",
+    "count": 9,
+    "nodes": [
+      "I471:10741;339:2190",
+      "I471:10741;339:2192",
+      "I471:10741;339:2193",
+      "I471:10741;339:2194",
+      "I471:10741;339:2195"
+    ],
+    "align": {
+      "left": 263
+    },
+    "styles": []
+  },
+  "inter-6-500": {
+    "value": {
+      "fontFamily": "Inter",
+      "fontSize": "6px",
+      "fontWeight": "500",
+      "lineHeight": "9px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Inter",
+      "fontPostScriptName": "Inter-Medium",
+      "fontStyle": "Medium",
+      "fontWeight": 500,
+      "fontSize": 6,
+      "lineHeightPx": 9,
+      "lineHeightUnit": "FONT_SIZE_%",
+      "letterSpacing": 0
+    },
+    "node": "I471:10741;339:2209",
+    "count": 1,
+    "nodes": [
+      "I471:10741;339:2209"
+    ],
+    "align": {
+      "left": 15
+    },
+    "styles": []
+  },
+  "inter-7-978663444519043-400": {
+    "value": {
+      "fontFamily": "Inter",
+      "fontSize": "7.98px",
+      "fontWeight": "400",
+      "lineHeight": "11.97px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Inter",
+      "fontPostScriptName": null,
+      "fontStyle": "Regular",
+      "fontWeight": 400,
+      "fontSize": 7.978663444519043,
+      "lineHeightPx": 11.967994689941406,
+      "lineHeightUnit": "FONT_SIZE_%",
+      "letterSpacing": 0
+    },
+    "node": "I471:10807;339:2223",
+    "count": 9,
+    "nodes": [
+      "I471:10807;339:2223",
+      "I471:10807;339:2252",
+      "I471:10807;339:2253",
+      "I471:10807;339:2254",
+      "I471:10807;339:2255"
+    ],
+    "align": {
+      "left": 263
+    },
+    "styles": []
+  },
+  "inter-5-983997344970703-500": {
+    "value": {
+      "fontFamily": "Inter",
+      "fontSize": "5.98px",
+      "fontWeight": "500",
+      "lineHeight": "8.98px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Inter",
+      "fontPostScriptName": "Inter-Medium",
+      "fontStyle": "Medium",
+      "fontWeight": 500,
+      "fontSize": 5.983997344970703,
+      "lineHeightPx": 8.975996017456055,
+      "lineHeightUnit": "FONT_SIZE_%",
+      "letterSpacing": 0
+    },
+    "node": "I471:10807;339:2243",
+    "count": 1,
+    "nodes": [
+      "I471:10807;339:2243"
+    ],
+    "align": {
+      "left": 15
+    },
+    "styles": []
+  },
+  "inter-7-599999904632568-400": {
+    "value": {
+      "fontFamily": "Inter",
+      "fontSize": "7.6px",
+      "fontWeight": "400",
+      "lineHeight": "7.59px",
+      "letterSpacing": "-0.33px"
+    },
+    "figma": {
+      "fontFamily": "Inter",
+      "fontPostScriptName": null,
+      "fontStyle": "Regular",
+      "fontWeight": 400,
+      "fontSize": 7.599999904632568,
+      "lineHeightPx": 7.590000152587891,
+      "lineHeightUnit": "PIXELS",
+      "letterSpacing": -0.33000001311302185
+    },
+    "node": "471:10557",
+    "count": 1,
+    "nodes": [
+      "471:10557"
+    ],
+    "align": {
+      "left": 11
+    },
+    "styles": []
+  },
+  "inter-4-300000190734863-400": {
+    "value": {
+      "fontFamily": "Inter",
+      "fontSize": "4.3px",
+      "fontWeight": "400",
+      "lineHeight": "6.6px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Inter",
+      "fontPostScriptName": null,
+      "fontStyle": "Regular",
+      "fontWeight": 400,
+      "fontSize": 4.300000190734863,
+      "lineHeightPx": 6.599999904632568,
+      "lineHeightUnit": "PIXELS",
+      "letterSpacing": 0
+    },
+    "node": "471:10562",
+    "count": 1,
+    "nodes": [
+      "471:10562"
+    ],
+    "align": {
+      "left": 74
+    },
+    "styles": []
+  },
+  "inter-4-599999904632568-400": {
+    "value": {
+      "fontFamily": "Inter",
+      "fontSize": "4.6px",
+      "fontWeight": "400",
+      "lineHeight": "7.59px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Inter",
+      "fontPostScriptName": null,
+      "fontStyle": "Regular",
+      "fontWeight": 400,
+      "fontSize": 4.599999904632568,
+      "lineHeightPx": 7.590000152587891,
+      "lineHeightUnit": "PIXELS",
+      "letterSpacing": 0
+    },
+    "node": "471:10565",
+    "count": 7,
+    "nodes": [
+      "471:10565",
+      "471:10567",
+      "471:10569",
+      "471:10571",
+      "471:10574"
+    ],
+    "align": {
+      "left": 106
+    },
+    "styles": []
+  },
+  "inter-3-299999952316284-400": {
+    "value": {
+      "fontFamily": "Inter",
+      "fontSize": "3.3px",
+      "fontWeight": "400",
+      "lineHeight": "3.99px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Inter",
+      "fontPostScriptName": null,
+      "fontStyle": "Regular",
+      "fontWeight": 400,
+      "fontSize": 3.299999952316284,
+      "lineHeightPx": 3.9937498569488525,
+      "lineHeightUnit": "INTRINSIC_%",
+      "letterSpacing": 0
+    },
+    "node": "471:10580",
+    "count": 1,
+    "nodes": [
+      "471:10580"
+    ],
+    "align": {
+      "left": 30
+    },
+    "styles": []
+  },
+  "lexia-12-500": {
+    "value": {
+      "fontFamily": "Lexia",
+      "fontSize": "12px",
+      "fontWeight": "500",
+      "lineHeight": "16px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Lexia",
+      "fontPostScriptName": "Lexia-Medium",
+      "fontStyle": "Medium",
+      "fontWeight": 500,
+      "fontSize": 12,
+      "lineHeightPx": 16,
+      "lineHeightUnit": "PIXELS",
+      "letterSpacing": 0
+    },
+    "node": "315:3379",
+    "count": 86,
+    "nodes": [
+      "315:3379",
+      "I315:3357;315:3273;315:3256;315:3251;315:3245",
+      "I315:3357;315:3273;315:3259;315:3249;315:3245",
+      "I315:3357;315:3273;315:3262;315:3249;315:3245",
+      "I315:3357;315:3273;315:3269;315:3249;315:3245"
+    ],
+    "align": {
+      "left": 292
+    },
+    "styles": []
+  },
+  "lexia-14-400": {
+    "value": {
+      "fontFamily": "Lexia",
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "lineHeight": "16px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Lexia",
+      "fontPostScriptName": "Lexia-Regular",
+      "fontStyle": "Regular",
+      "fontWeight": 400,
+      "fontSize": 14,
+      "lineHeightPx": 16,
+      "lineHeightUnit": "PIXELS",
+      "letterSpacing": 0
+    },
+    "node": "I315:2767;315:2978;315:2945",
+    "count": 49,
+    "nodes": [
+      "I315:2767;315:2978;315:2945",
+      "I315:2768;315:2978;315:2945",
+      "I315:2769;315:2993;315:2945",
+      "I315:2978;315:2945",
+      "I315:2993;315:2945"
+    ],
+    "align": {
+      "center": 478
+    },
+    "styles": []
+  },
+  "inter-12-600": {
+    "value": {
+      "fontFamily": "Inter",
+      "fontSize": "12px",
+      "fontWeight": "600",
+      "lineHeight": "14.52px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Inter",
+      "fontPostScriptName": "Inter-SemiBold",
+      "fontStyle": "Semi Bold",
+      "fontWeight": 600,
+      "fontSize": 12,
+      "lineHeightPx": 14.522727012634277,
+      "lineHeightUnit": "INTRINSIC_%",
+      "letterSpacing": 0
+    },
+    "node": "339:1880",
+    "count": 6,
+    "nodes": [
+      "339:1880",
+      "339:1881",
+      "339:1882",
+      "339:1883",
+      "354:4403"
+    ],
+    "align": {
+      "left": 139
+    },
+    "styles": []
+  },
+  "text-base-font-normal-title-2": {
+    "value": {
+      "fontFamily": "Lexia",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "20.37px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Lexia",
+      "fontPostScriptName": "Lexia-Regular",
+      "fontStyle": "Regular",
+      "fontWeight": 400,
+      "fontSize": 16,
+      "lineHeightPx": 20.368000030517578,
+      "lineHeightUnit": "INTRINSIC_%",
+      "letterSpacing": 0
+    },
+    "node": "I354:4348;354:4334;155:8659;155:8307",
+    "count": 15,
+    "nodes": [
+      "I354:4348;354:4334;155:8659;155:8307",
+      "I354:4348;354:4338;155:8659;155:8307",
+      "I354:4348;354:4342;155:8659;155:8307",
+      "I354:4334;155:8659;155:8307",
+      "I354:4338;155:8659;155:8307"
+    ],
+    "align": {
+      "center": 18,
+      "left": 154
+    },
+    "styles": [
+      "text-base/font-normal-title"
+    ]
+  },
+  "lexia-5-400000095367432-400": {
+    "value": {
+      "fontFamily": "Lexia",
+      "fontSize": "5.4px",
+      "fontWeight": "400",
+      "lineHeight": "6.87px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Lexia",
+      "fontPostScriptName": "Lexia-Regular",
+      "fontStyle": "Regular",
+      "fontWeight": 400,
+      "fontSize": 5.400000095367432,
+      "lineHeightPx": 6.874200344085693,
+      "lineHeightUnit": "INTRINSIC_%",
+      "letterSpacing": 0
+    },
+    "node": "471:9791",
+    "count": 8,
+    "nodes": [
+      "471:9791",
+      "471:9794",
+      "471:10034",
+      "471:10037",
+      "471:10084"
+    ],
+    "align": {
+      "left": 108
+    },
+    "styles": []
+  },
+  "lexia-5-900000095367432-700": {
+    "value": {
+      "fontFamily": "Lexia",
+      "fontSize": "5.9px",
+      "fontWeight": "700",
+      "lineHeight": "7.08px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Lexia",
+      "fontPostScriptName": "Lexia-Bold",
+      "fontStyle": "Bold",
+      "fontWeight": 700,
+      "fontSize": 5.900000095367432,
+      "lineHeightPx": 7.080000400543213,
+      "lineHeightUnit": "INTRINSIC_%",
+      "letterSpacing": 0
+    },
+    "node": "471:9797",
+    "count": 4,
+    "nodes": [
+      "471:9797",
+      "471:10040",
+      "471:10090",
+      "471:10232"
+    ],
+    "align": {
+      "left": 8
+    },
+    "styles": []
+  },
+  "lexia-5-900000095367432-400": {
+    "value": {
+      "fontFamily": "Lexia",
+      "fontSize": "5.9px",
+      "fontWeight": "400",
+      "lineHeight": "7.51px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Lexia",
+      "fontPostScriptName": "Lexia-Regular",
+      "fontStyle": "Regular",
+      "fontWeight": 400,
+      "fontSize": 5.900000095367432,
+      "lineHeightPx": 7.510700225830078,
+      "lineHeightUnit": "INTRINSIC_%",
+      "letterSpacing": 0
+    },
+    "node": "471:9800",
+    "count": 12,
+    "nodes": [
+      "471:9800",
+      "471:9803",
+      "471:9806",
+      "471:10043",
+      "471:10046"
+    ],
+    "align": {
+      "left": 24
+    },
+    "styles": []
+  },
+  "inter-11-300000190734863-400": {
+    "value": {
+      "fontFamily": "Inter",
+      "fontSize": "11.3px",
+      "fontWeight": "400",
+      "lineHeight": "11.27px",
+      "letterSpacing": "-0.49px"
+    },
+    "figma": {
+      "fontFamily": "Inter",
+      "fontPostScriptName": null,
+      "fontStyle": "Regular",
+      "fontWeight": 400,
+      "fontSize": 11.300000190734863,
+      "lineHeightPx": 11.270000457763672,
+      "lineHeightUnit": "PIXELS",
+      "letterSpacing": -0.49000000953674316
+    },
+    "node": "471:9810",
+    "count": 5,
+    "nodes": [
+      "471:9810",
+      "471:9841",
+      "471:10053",
+      "471:10103",
+      "471:10245"
+    ],
+    "align": {
+      "left": 55
+    },
+    "styles": []
+  },
+  "inter-6-900000095367432-700": {
+    "value": {
+      "fontFamily": "Inter",
+      "fontSize": "6.9px",
+      "fontWeight": "700",
+      "lineHeight": "8.35px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Inter",
+      "fontPostScriptName": "Inter-Bold",
+      "fontStyle": "Bold",
+      "fontWeight": 700,
+      "fontSize": 6.900000095367432,
+      "lineHeightPx": 8.350567817687988,
+      "lineHeightUnit": "INTRINSIC_%",
+      "letterSpacing": 0
+    },
+    "node": "471:9821",
+    "count": 3,
+    "nodes": [
+      "471:9821",
+      "471:10064",
+      "471:10114"
+    ],
+    "align": {
+      "left": 15
+    },
+    "styles": []
+  },
+  "lexia-6-900000095367432-400": {
+    "value": {
+      "fontFamily": "Lexia",
+      "fontSize": "6.9px",
+      "fontWeight": "400",
+      "lineHeight": "8.78px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Lexia",
+      "fontPostScriptName": "Lexia-Regular",
+      "fontStyle": "Regular",
+      "fontWeight": 400,
+      "fontSize": 6.900000095367432,
+      "lineHeightPx": 8.783699989318848,
+      "lineHeightUnit": "INTRINSIC_%",
+      "letterSpacing": 0
+    },
+    "node": "471:9824",
+    "count": 12,
+    "nodes": [
+      "471:9824",
+      "471:9828",
+      "471:9832",
+      "471:10067",
+      "471:10071"
+    ],
+    "align": {
+      "left": 116
+    },
+    "styles": []
+  },
+  "inter-20-700000762939453-400": {
+    "value": {
+      "fontFamily": "Inter",
+      "fontSize": "20.7px",
+      "fontWeight": "400",
+      "lineHeight": "20.7px",
+      "letterSpacing": "-0.9px"
+    },
+    "figma": {
+      "fontFamily": "Inter",
+      "fontPostScriptName": null,
+      "fontStyle": "Regular",
+      "fontWeight": 400,
+      "fontSize": 20.700000762939453,
+      "lineHeightPx": 20.700000762939453,
+      "lineHeightUnit": "PIXELS",
+      "letterSpacing": -0.8999999761581421
+    },
+    "node": "471:9859",
+    "count": 1,
+    "nodes": [
+      "471:9859"
+    ],
+    "align": {
+      "left": 11
+    },
+    "styles": []
+  },
+  "text-sm-font-normal-title": {
+    "value": {
+      "fontFamily": "Lexia",
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "lineHeight": "16.41px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Lexia",
+      "fontPostScriptName": "Lexia-Regular",
+      "fontStyle": "Regular",
+      "fontWeight": 400,
+      "fontSize": 14,
+      "lineHeightPx": 16.40625,
+      "lineHeightUnit": "INTRINSIC_%",
+      "letterSpacing": 0
+    },
+    "node": "471:9885",
+    "count": 48,
+    "nodes": [
+      "471:9885",
+      "471:9889",
+      "471:9893",
+      "471:9895",
+      "22:340"
+    ],
+    "align": {
+      "left": 410
+    },
+    "styles": [
+      "text-sm/font-normal-title"
+    ]
+  },
+  "lexia-12-400-2": {
+    "value": {
+      "fontFamily": "Lexia",
+      "fontSize": "12px",
+      "fontWeight": "400",
+      "lineHeight": "15.28px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Lexia",
+      "fontPostScriptName": "Lexia-Regular",
+      "fontStyle": "Regular",
+      "fontWeight": 400,
+      "fontSize": 12,
+      "lineHeightPx": 15.276000022888184,
+      "lineHeightUnit": "INTRINSIC_%",
+      "letterSpacing": 0
+    },
+    "node": "471:9905",
+    "count": 7,
+    "nodes": [
+      "471:9905",
+      "471:9921",
+      "471:9924",
+      "471:9927",
+      "471:9933"
+    ],
+    "align": {
+      "left": 14
+    },
+    "styles": []
+  },
+  "lexia-12-700": {
+    "value": {
+      "fontFamily": "Lexia",
+      "fontSize": "12px",
+      "fontWeight": "700",
+      "lineHeight": "14.4px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Lexia",
+      "fontPostScriptName": "Lexia-Bold",
+      "fontStyle": "Bold",
+      "fontWeight": 700,
+      "fontSize": 12,
+      "lineHeightPx": 14.40000057220459,
+      "lineHeightUnit": "INTRINSIC_%",
+      "letterSpacing": 0
+    },
+    "node": "471:9908",
+    "count": 4,
+    "nodes": [
+      "471:9908",
+      "471:9918",
+      "471:9930",
+      "471:9939"
+    ],
+    "align": {
+      "left": 8
+    },
+    "styles": []
+  },
+  "lexia-13-400": {
+    "value": {
+      "fontFamily": "Lexia",
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "lineHeight": "36px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Lexia",
+      "fontPostScriptName": "Lexia-Regular",
+      "fontStyle": "Regular",
+      "fontWeight": 400,
+      "fontSize": 13,
+      "lineHeightPx": 36,
+      "lineHeightUnit": "PIXELS",
+      "letterSpacing": 0
+    },
+    "node": "471:9952",
+    "count": 3,
+    "nodes": [
+      "471:9952",
+      "471:9954",
+      "471:9956"
+    ],
+    "align": {
+      "center": 18
+    },
+    "styles": []
+  },
+  "inter-5-900000095367432-400": {
+    "value": {
+      "fontFamily": "Inter",
+      "fontSize": "5.9px",
+      "fontWeight": "400",
+      "lineHeight": "7.14px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Inter",
+      "fontPostScriptName": null,
+      "fontStyle": "Regular",
+      "fontWeight": 400,
+      "fontSize": 5.900000095367432,
+      "lineHeightPx": 7.140340805053711,
+      "lineHeightUnit": "INTRINSIC_%",
+      "letterSpacing": 0
+    },
+    "node": "471:9962",
+    "count": 2,
+    "nodes": [
+      "471:9962",
+      "471:10031"
+    ],
+    "align": {
+      "center": 148
+    },
+    "styles": []
+  },
+  "lexia-7-800000190734863-400": {
+    "value": {
+      "fontFamily": "Lexia",
+      "fontSize": "7.8px",
+      "fontWeight": "400",
+      "lineHeight": "9.93px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Lexia",
+      "fontPostScriptName": "Lexia-Regular",
+      "fontStyle": "Regular",
+      "fontWeight": 400,
+      "fontSize": 7.800000190734863,
+      "lineHeightPx": 9.929400444030762,
+      "lineHeightUnit": "INTRINSIC_%",
+      "letterSpacing": 0
+    },
+    "node": "471:10131",
+    "count": 80,
+    "nodes": [
+      "471:10131",
+      "471:10133",
+      "471:10135",
+      "471:10137",
+      "471:10139"
+    ],
+    "align": {
+      "left": 1360
+    },
+    "styles": []
+  },
+  "inter-7-800000190734863-700": {
+    "value": {
+      "fontFamily": "Inter",
+      "fontSize": "7.8px",
+      "fontWeight": "700",
+      "lineHeight": "9.44px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Inter",
+      "fontPostScriptName": "Inter-Bold",
+      "fontStyle": "Bold",
+      "fontWeight": 700,
+      "fontSize": 7.800000190734863,
+      "lineHeightPx": 9.439772605895996,
+      "lineHeightUnit": "INTRINSIC_%",
+      "letterSpacing": 0
+    },
+    "node": "471:10216",
+    "count": 2,
+    "nodes": [
+      "471:10216",
+      "471:8865"
+    ],
+    "align": {
+      "left": 34
+    },
+    "styles": []
+  },
+  "lexia-6-400000095367432-400": {
+    "value": {
+      "fontFamily": "Lexia",
+      "fontSize": "6.4px",
+      "fontWeight": "400",
+      "lineHeight": "17.64px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Lexia",
+      "fontPostScriptName": "Lexia-Regular",
+      "fontStyle": "Regular",
+      "fontWeight": 400,
+      "fontSize": 6.400000095367432,
+      "lineHeightPx": 17.639999389648438,
+      "lineHeightUnit": "PIXELS",
+      "letterSpacing": 0
+    },
+    "node": "471:10276",
+    "count": 3,
+    "nodes": [
+      "471:10276",
+      "471:10278",
+      "471:10280"
+    ],
+    "align": {
+      "center": 18
+    },
+    "styles": []
+  },
+  "inter-14-700-3": {
+    "value": {
+      "fontFamily": "Inter",
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "lineHeight": "18px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Inter",
+      "fontPostScriptName": "Inter-Bold",
+      "fontStyle": "Bold",
+      "fontWeight": 700,
+      "fontSize": 14,
+      "lineHeightPx": 18,
+      "lineHeightUnit": "PIXELS",
+      "letterSpacing": 0
+    },
+    "node": "767:17955",
+    "count": 12,
+    "nodes": [
+      "767:17955",
+      "767:17964",
+      "767:17977",
+      "767:17986",
+      "767:17996"
+    ],
+    "align": {
+      "left": 60
+    },
+    "styles": []
+  },
+  "text-base-font-bold-title": {
+    "value": {
+      "fontFamily": "Lexia",
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "lineHeight": "19.2px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Lexia",
+      "fontPostScriptName": "Lexia-Bold",
+      "fontStyle": "Bold",
+      "fontWeight": 700,
+      "fontSize": 16,
+      "lineHeightPx": 19.200000762939453,
+      "lineHeightUnit": "INTRINSIC_%",
+      "letterSpacing": 0
+    },
+    "node": "I721:86541;721:86180;721:86093",
+    "count": 41,
+    "nodes": [
+      "I721:86541;721:86180;721:86093",
+      "I767:19117;721:86180;721:86093",
+      "I721:86563;721:86180;721:86093",
+      "I767:19119;721:86180;721:86093",
+      "I721:86585;721:86180;721:86093"
+    ],
+    "align": {
+      "left": 697
+    },
+    "styles": [
+      "text-base/font-bold-title"
+    ]
+  },
+  "inter-12-500": {
+    "value": {
+      "fontFamily": "Inter",
+      "fontSize": "12px",
+      "fontWeight": "500",
+      "lineHeight": "18px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Inter",
+      "fontPostScriptName": null,
+      "fontStyle": "Regular",
+      "fontWeight": 500,
+      "fontSize": 12,
+      "lineHeightPx": 18,
+      "lineHeightUnit": "PIXELS",
+      "letterSpacing": 0
+    },
+    "node": "721:111183",
+    "count": 10,
+    "nodes": [
+      "721:111183",
+      "721:111201",
+      "721:111221",
+      "721:111239",
+      "721:111257"
+    ],
+    "align": {
+      "left": 80
+    },
+    "styles": []
+  },
+  "lexia-16-400": {
+    "value": {
+      "fontFamily": "Lexia",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "20px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Lexia",
+      "fontPostScriptName": "Lexia-Regular",
+      "fontStyle": "Regular",
+      "fontWeight": 400,
+      "fontSize": 16,
+      "lineHeightPx": 20,
+      "lineHeightUnit": "PIXELS",
+      "letterSpacing": 0
+    },
+    "node": "721:111185",
+    "count": 23,
+    "nodes": [
+      "721:111185",
+      "721:111203",
+      "721:111223",
+      "721:111241",
+      "721:111259"
+    ],
+    "align": {
+      "left": 367
+    },
+    "styles": []
+  },
+  "lexia-16-700": {
+    "value": {
+      "fontFamily": "Lexia",
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "lineHeight": "20px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Lexia",
+      "fontPostScriptName": "Lexia-Bold",
+      "fontStyle": "Bold",
+      "fontWeight": 700,
+      "fontSize": 16,
+      "lineHeightPx": 20,
+      "lineHeightUnit": "PIXELS",
+      "letterSpacing": 0
+    },
+    "node": "721:111277",
+    "count": 2,
+    "nodes": [
+      "721:111277",
+      "721:111548"
+    ],
+    "align": {
+      "left": 34
+    },
+    "styles": []
+  },
+  "inter-12-500-2": {
+    "value": {
+      "fontFamily": "Inter",
+      "fontSize": "12px",
+      "fontWeight": "500",
+      "lineHeight": "14.52px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Inter",
+      "fontPostScriptName": null,
+      "fontStyle": "Regular",
+      "fontWeight": 500,
+      "fontSize": 12,
+      "lineHeightPx": 14.522727012634277,
+      "lineHeightUnit": "INTRINSIC_%",
+      "letterSpacing": 0
+    },
+    "node": "721:111485",
+    "count": 2,
+    "nodes": [
+      "721:111485",
+      "721:111508"
+    ],
+    "align": {
+      "left": 6
+    },
+    "styles": []
+  },
+  "text-base-font-semibold": {
+    "value": {
+      "fontFamily": "Inter",
+      "fontSize": "16px",
+      "fontWeight": "600",
+      "lineHeight": "24px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Inter",
+      "fontPostScriptName": "Inter-SemiBold",
+      "fontStyle": "Semi Bold",
+      "fontWeight": 600,
+      "fontSize": 16,
+      "lineHeightPx": 24,
+      "lineHeightUnit": "FONT_SIZE_%",
+      "letterSpacing": 0
+    },
+    "node": "447:3998",
+    "count": 7,
+    "nodes": [
+      "447:3998",
+      "447:4116",
+      "447:4156",
+      "447:4171",
+      "447:4175"
+    ],
+    "align": {
+      "left": 102
+    },
+    "styles": [
+      "text-base/font-semibold"
+    ]
+  },
+  "text-sm-font-medium": {
+    "value": {
+      "fontFamily": "Inter",
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "lineHeight": "21px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Inter",
+      "fontPostScriptName": "Inter-Medium",
+      "fontStyle": "Medium",
+      "fontWeight": 500,
+      "fontSize": 14,
+      "lineHeightPx": 21,
+      "lineHeightUnit": "FONT_SIZE_%",
+      "letterSpacing": 0
+    },
+    "node": "121:1367",
+    "count": 10,
+    "nodes": [
+      "121:1367",
+      "121:1368",
+      "121:1362",
+      "121:1363",
+      "121:1357"
+    ],
+    "align": {
+      "left": 38,
+      "center": 68
+    },
+    "styles": [
+      "text-sm/font-medium"
+    ]
+  },
+  "lexia-6-162577152252197-400": {
+    "value": {
+      "fontFamily": "Lexia",
+      "fontSize": "6.16px",
+      "fontWeight": "400",
+      "lineHeight": "7.22px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Lexia",
+      "fontPostScriptName": "Lexia-Regular",
+      "fontStyle": "Regular",
+      "fontWeight": 400,
+      "fontSize": 6.162577152252197,
+      "lineHeightPx": 7.221770286560059,
+      "lineHeightUnit": "INTRINSIC_%",
+      "letterSpacing": 0
+    },
+    "node": "I471:15146;155:8920;155:8885;155:8659;155:8307",
+    "count": 40,
+    "nodes": [
+      "I471:15146;155:8920;155:8885;155:8659;155:8307",
+      "I471:15146;155:8920;155:8888;155:8660;155:8307",
+      "I471:15146;155:8920;155:8891;155:8659;155:8307",
+      "I471:15146;155:8920;155:8894;155:8659;155:8307",
+      "I471:15146;155:8920;155:8897;155:8659;155:8307"
+    ],
+    "align": {
+      "left": 680
+    },
+    "styles": []
+  },
+  "inter-6-162577152252197-700": {
+    "value": {
+      "fontFamily": "Inter",
+      "fontSize": "6.16px",
+      "fontWeight": "700",
+      "lineHeight": "9.24px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Inter",
+      "fontPostScriptName": "Inter-Bold",
+      "fontStyle": "Bold",
+      "fontWeight": 700,
+      "fontSize": 6.162577152252197,
+      "lineHeightPx": 9.243865966796875,
+      "lineHeightUnit": "FONT_SIZE_%",
+      "letterSpacing": 0
+    },
+    "node": "I471:15146;155:9096;1:270",
+    "count": 1,
+    "nodes": [
+      "I471:15146;155:9096;1:270"
+    ],
+    "align": {
+      "center": 17
+    },
+    "styles": []
+  },
+  "lexia-8-533333778381348-400": {
+    "value": {
+      "fontFamily": "Lexia",
+      "fontSize": "8.53px",
+      "fontWeight": "400",
+      "lineHeight": "10px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Lexia",
+      "fontPostScriptName": "Lexia-Regular",
+      "fontStyle": "Regular",
+      "fontWeight": 400,
+      "fontSize": 8.533333778381348,
+      "lineHeightPx": 10.000000953674316,
+      "lineHeightUnit": "INTRINSIC_%",
+      "letterSpacing": 0
+    },
+    "node": "I471:9372;155:11143;155:8885;155:8659;155:8307",
+    "count": 23,
+    "nodes": [
+      "I471:9372;155:11143;155:8885;155:8659;155:8307",
+      "I471:9372;155:11143;155:8888;155:8660;155:8307",
+      "I471:9372;155:11143;155:8891;155:8659;155:8307",
+      "I471:9372;155:11143;155:8894;155:8659;155:8307",
+      "I471:9372;155:11143;155:8897;155:8659;155:8307"
+    ],
+    "align": {
+      "left": 391
+    },
+    "styles": []
+  },
+  "inter-8-533333778381348-700": {
+    "value": {
+      "fontFamily": "Inter",
+      "fontSize": "8.53px",
+      "fontWeight": "700",
+      "lineHeight": "12.8px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Inter",
+      "fontPostScriptName": "Inter-Bold",
+      "fontStyle": "Bold",
+      "fontWeight": 700,
+      "fontSize": 8.533333778381348,
+      "lineHeightPx": 12.80000114440918,
+      "lineHeightUnit": "FONT_SIZE_%",
+      "letterSpacing": 0
+    },
+    "node": "I471:9372;155:9957;1:270",
+    "count": 2,
+    "nodes": [
+      "I471:9372;155:9957;1:270",
+      "I471:9433;155:9957;1:270"
+    ],
+    "align": {
+      "center": 34
+    },
+    "styles": []
+  },
+  "inter-6-40000057220459-500": {
+    "value": {
+      "fontFamily": "Inter",
+      "fontSize": "6.4px",
+      "fontWeight": "500",
+      "lineHeight": "9.6px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Inter",
+      "fontPostScriptName": "Inter-Medium",
+      "fontStyle": "Medium",
+      "fontWeight": 500,
+      "fontSize": 6.40000057220459,
+      "lineHeightPx": 9.600000381469727,
+      "lineHeightUnit": "FONT_SIZE_%",
+      "letterSpacing": 0
+    },
+    "node": "I471:9504;155:12787;1:260",
+    "count": 1,
+    "nodes": [
+      "I471:9504;155:12787;1:260"
+    ],
+    "align": {
+      "center": 4
+    },
+    "styles": []
+  },
+  "inter-8-533333778381348-600": {
+    "value": {
+      "fontFamily": "Inter",
+      "fontSize": "8.53px",
+      "fontWeight": "600",
+      "lineHeight": "12.8px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Inter",
+      "fontPostScriptName": "Inter-SemiBold",
+      "fontStyle": "Semi Bold",
+      "fontWeight": 600,
+      "fontSize": 8.533333778381348,
+      "lineHeightPx": 12.80000114440918,
+      "lineHeightUnit": "FONT_SIZE_%",
+      "letterSpacing": 0
+    },
+    "node": "I471:9504;155:11143;157:13382",
+    "count": 1,
+    "nodes": [
+      "I471:9504;155:11143;157:13382"
+    ],
+    "align": {
+      "left": 18
+    },
+    "styles": []
+  },
+  "lexia-5-300000190734863-400": {
+    "value": {
+      "fontFamily": "Lexia",
+      "fontSize": "5.3px",
+      "fontWeight": "400",
+      "lineHeight": "6.75px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Lexia",
+      "fontPostScriptName": "Lexia-Regular",
+      "fontStyle": "Regular",
+      "fontWeight": 400,
+      "fontSize": 5.300000190734863,
+      "lineHeightPx": 6.7469000816345215,
+      "lineHeightUnit": "INTRINSIC_%",
+      "letterSpacing": 0
+    },
+    "node": "471:9079",
+    "count": 9,
+    "nodes": [
+      "471:9079",
+      "471:9081",
+      "471:9083",
+      "471:9086",
+      "471:9088"
+    ],
+    "align": {
+      "left": 207
+    },
+    "styles": []
+  },
+  "inter-5-300000190734863-700": {
+    "value": {
+      "fontFamily": "Inter",
+      "fontSize": "5.3px",
+      "fontWeight": "700",
+      "lineHeight": "6.41px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Inter",
+      "fontPostScriptName": "Inter-Bold",
+      "fontStyle": "Bold",
+      "fontWeight": 700,
+      "fontSize": 5.300000190734863,
+      "lineHeightPx": 6.4142045974731445,
+      "lineHeightUnit": "INTRINSIC_%",
+      "letterSpacing": 0
+    },
+    "node": "471:9101",
+    "count": 1,
+    "nodes": [
+      "471:9101"
+    ],
+    "align": {
+      "left": 18
+    },
+    "styles": []
+  },
+  "text-xs-font-semibold": {
+    "value": {
+      "fontFamily": "Inter",
+      "fontSize": "12px",
+      "fontWeight": "600",
+      "lineHeight": "18px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Inter",
+      "fontPostScriptName": "Inter-SemiBold",
+      "fontStyle": "Semi Bold",
+      "fontWeight": 600,
+      "fontSize": 12,
+      "lineHeightPx": 18,
+      "lineHeightUnit": "FONT_SIZE_%",
+      "letterSpacing": 0
+    },
+    "node": "1214:333",
+    "count": 34,
+    "nodes": [
+      "1214:333",
+      "1214:334",
+      "1214:335",
+      "1214:336",
+      "1214:337"
+    ],
+    "align": {
+      "left": 68
+    },
+    "styles": [
+      "text-xs/font-semibold"
+    ]
+  },
+  "headings-h2-2": {
+    "value": {
+      "fontFamily": "Lexia",
+      "fontSize": "46px",
+      "fontWeight": "400",
+      "lineHeight": "50px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Lexia",
+      "fontPostScriptName": "Lexia-Regular",
+      "fontStyle": "Regular",
+      "fontWeight": 400,
+      "fontSize": 46,
+      "lineHeightPx": 50,
+      "lineHeightUnit": "PIXELS",
+      "letterSpacing": 0
+    },
+    "node": "I1081:55013;11974:36427",
+    "count": 1,
+    "nodes": [
+      "I1081:55013;11974:36427"
+    ],
+    "align": {
+      "left": 10
+    },
+    "styles": [
+      "Headings/H2"
+    ]
+  },
+  "text-2xl-font-normal": {
+    "value": {
+      "fontFamily": "Inter",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "lineHeight": "36px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Inter",
+      "fontPostScriptName": null,
+      "fontStyle": "Regular",
+      "fontWeight": 400,
+      "fontSize": 24,
+      "lineHeightPx": 36,
+      "lineHeightUnit": "FONT_SIZE_%",
+      "letterSpacing": 0
+    },
+    "node": "1081:55014",
+    "count": 1,
+    "nodes": [
+      "1081:55014"
+    ],
+    "align": {
+      "left": 10
+    },
+    "styles": [
+      "text-2xl/font-normal"
+    ]
+  },
+  "text-4xl-font-normal-title": {
+    "value": {
+      "fontFamily": "Lexia",
+      "fontSize": "36px",
+      "fontWeight": "400",
+      "lineHeight": "45.83px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Lexia",
+      "fontPostScriptName": "Lexia-Regular",
+      "fontStyle": "Regular",
+      "fontWeight": 400,
+      "fontSize": 36,
+      "lineHeightPx": 45.827999114990234,
+      "lineHeightUnit": "INTRINSIC_%",
+      "letterSpacing": 0
+    },
+    "node": "239:2044",
+    "count": 9,
+    "nodes": [
+      "239:2044",
+      "239:2052",
+      "239:2060",
+      "I533:10622;239:2044",
+      "I533:10638;239:2044"
+    ],
+    "align": {
+      "left": 163
+    },
+    "styles": [
+      "text-4xl/font-normal-title"
+    ]
+  },
+  "text-sm-font-normal-title-2": {
+    "value": {
+      "fontFamily": "Lexia",
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "lineHeight": "17.82px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Lexia",
+      "fontPostScriptName": "Lexia-Regular",
+      "fontStyle": "Regular",
+      "fontWeight": 400,
+      "fontSize": 14,
+      "lineHeightPx": 17.82200050354004,
+      "lineHeightUnit": "INTRINSIC_%",
+      "letterSpacing": 0
+    },
+    "node": "I533:10608;78:3869;22:356",
+    "count": 28,
+    "nodes": [
+      "I533:10608;78:3869;22:356",
+      "I533:10608;78:3871;22:340",
+      "I533:10608;528:6538;22:340",
+      "I533:10608;528:6540;22:340",
+      "I533:10608;528:6542;22:340"
+    ],
+    "align": {
+      "left": 318
+    },
+    "styles": [
+      "text-sm/font-normal-title"
+    ]
+  },
+  "text-xs-font-thin": {
+    "value": {
+      "fontFamily": "Inter",
+      "fontSize": "12px",
+      "fontWeight": "300",
+      "lineHeight": "18px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Inter",
+      "fontPostScriptName": "Inter-Light",
+      "fontStyle": "Light",
+      "fontWeight": 300,
+      "fontSize": 12,
+      "lineHeightPx": 18,
+      "lineHeightUnit": "FONT_SIZE_%",
+      "letterSpacing": 0
+    },
+    "node": "471:14878",
+    "count": 5,
+    "nodes": [
+      "471:14878",
+      "471:14885",
+      "471:14892",
+      "471:14899",
+      "471:14908"
+    ],
+    "align": {
+      "left": 95
+    },
+    "styles": [
+      "text-xs/font-thin"
+    ]
+  },
+  "inter-12-700": {
+    "value": {
+      "fontFamily": "Inter",
+      "fontSize": "12px",
+      "fontWeight": "700",
+      "lineHeight": "18px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Inter",
+      "fontPostScriptName": "Inter-Bold",
+      "fontStyle": "Bold",
+      "fontWeight": 700,
+      "fontSize": 12,
+      "lineHeightPx": 18,
+      "lineHeightUnit": "PIXELS",
+      "letterSpacing": 0
+    },
+    "node": "471:14929",
+    "count": 7,
+    "nodes": [
+      "471:14929",
+      "471:14932",
+      "471:14935",
+      "471:14938",
+      "471:14941"
+    ],
+    "align": {
+      "left": 409
+    },
+    "styles": []
+  },
+  "inter-15-699999809265137-400": {
+    "value": {
+      "fontFamily": "Inter",
+      "fontSize": "15.7px",
+      "fontWeight": "400",
+      "lineHeight": "19px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Inter",
+      "fontPostScriptName": null,
+      "fontStyle": "Regular",
+      "fontWeight": 400,
+      "fontSize": 15.699999809265137,
+      "lineHeightPx": 19.000568389892578,
+      "lineHeightUnit": "INTRINSIC_%",
+      "letterSpacing": 0
+    },
+    "node": "471:9578",
+    "count": 10,
+    "nodes": [
+      "471:9578",
+      "471:9590",
+      "471:9598",
+      "471:9600",
+      "471:9602"
+    ],
+    "align": {
+      "left": 167
+    },
+    "styles": []
+  },
+  "inter-15-699999809265137-700": {
+    "value": {
+      "fontFamily": "Inter",
+      "fontSize": "15.7px",
+      "fontWeight": "700",
+      "lineHeight": "19px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Inter",
+      "fontPostScriptName": "Inter-Bold",
+      "fontStyle": "Bold",
+      "fontWeight": 700,
+      "fontSize": 15.699999809265137,
+      "lineHeightPx": 19.000568389892578,
+      "lineHeightUnit": "INTRINSIC_%",
+      "letterSpacing": 0
+    },
+    "node": "471:9609",
+    "count": 1,
+    "nodes": [
+      "471:9609"
+    ],
+    "align": {
+      "left": 9
+    },
+    "styles": []
+  },
+  "inter-20-400": {
+    "value": {
+      "fontFamily": "Inter",
+      "fontSize": "20px",
+      "fontWeight": "400",
+      "lineHeight": "32px",
+      "letterSpacing": "normal"
+    },
+    "figma": {
+      "fontFamily": "Inter",
+      "fontPostScriptName": null,
+      "fontStyle": "Regular",
+      "fontWeight": 400,
+      "fontSize": 20,
+      "lineHeightPx": 32,
+      "lineHeightUnit": "PIXELS",
+      "letterSpacing": 0
+    },
+    "node": "1794:17857",
+    "count": 6,
+    "nodes": [
+      "1794:17857",
+      "1696:31324",
+      "1696:31326",
+      "1696:31328",
+      "1696:31342"
+    ],
+    "align": {
+      "left": 1401
+    },
+    "styles": []
+  }
+}

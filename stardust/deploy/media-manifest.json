@@ -1,0 +1,135 @@
+[
+  {
+    "file": "stardust/reskin/pages/assets/img/www.myastrazeneca.co.uk/content/experience-fragments/intelligentcontent/portals/hcp/gb/en/search_header/Header2/master/_jcr_content/root/image_copy.coreimg.png/1741261226223/logo-az.png",
+    "source": "https://www.myastrazeneca.co.uk/content/experience-fragments/intelligentcontent/portals/hcp/gb/en/search_header/Header2/master/_jcr_content/root/image_copy.coreimg.png/1741261226223/logo-az.png",
+    "name": "logo-az.png"
+  },
+  {
+    "file": "stardust/reskin/pages/assets/img/www.myastrazeneca.co.uk/content/intelligentcontent/portals/hcp/gb/en/home/imfinzi/bladder-cancer/_jcr_content/root/container/container_812666210_/container/teaser_copy_copy_cop.coreimg.jpeg/1782998595179/bladder-hero.jpeg",
+    "source": "https://www.myastrazeneca.co.uk/content/intelligentcontent/portals/hcp/gb/en/home/imfinzi/bladder-cancer/_jcr_content/root/container/container_812666210_/container/teaser_copy_copy_cop.coreimg.jpeg/1782998595179/bladder-hero.jpeg",
+    "name": "bladder-hero.jpeg"
+  },
+  {
+    "file": "stardust/deploy/media/imfinzi-logo.png",
+    "source": "https://www.myastrazeneca.co.uk/content/dam/intelligentcontent/portals/hcp/gb/en/images/imfinzi-bladder/imfinzi-logo.svg",
+    "name": "imfinzi-logo.png",
+    "rasterizedFrom": "stardust/reskin/pages/assets/img/www.myastrazeneca.co.uk/content/dam/intelligentcontent/portals/hcp/gb/en/images/imfinzi-bladder/imfinzi-logo.svg"
+  },
+  {
+    "file": "stardust/reskin/pages/assets/img/www.myastrazeneca.co.uk/content/intelligentcontent/portals/hcp/gb/en/home/imfinzi/bladder-cancer/_jcr_content/root/container/container_490190465/container/container/columncontrol/par1/image.coreimg.svg/1758616970619/pie-chart-50.svg",
+    "source": "https://www.myastrazeneca.co.uk/content/intelligentcontent/portals/hcp/gb/en/home/imfinzi/bladder-cancer/_jcr_content/root/container/container_490190465/container/container/columncontrol/par1/image.coreimg.svg/1758616970619/pie-chart-50.svg",
+    "name": "pie-chart-50.svg"
+  },
+  {
+    "file": "stardust/reskin/pages/assets/img/www.myastrazeneca.co.uk/content/intelligentcontent/portals/hcp/gb/en/home/imfinzi/bladder-cancer/_jcr_content/root/container/container_490190465/container/container/columncontrol_copy/par1/image.coreimg.svg/1758617829620/pie-chart-40.svg",
+    "source": "https://www.myastrazeneca.co.uk/content/intelligentcontent/portals/hcp/gb/en/home/imfinzi/bladder-cancer/_jcr_content/root/container/container_490190465/container/container/columncontrol_copy/par1/image.coreimg.svg/1758617829620/pie-chart-40.svg",
+    "name": "pie-chart-40.svg"
+  },
+  {
+    "file": "stardust/deploy/media/target-v2.png",
+    "source": "https://www.myastrazeneca.co.uk/content/intelligentcontent/portals/hcp/gb/en/home/imfinzi/bladder-cancer/_jcr_content/root/container/container_490190465/container/container/columncontrol_copy_c/par1/image.coreimg.svg/1758717590272/target-v2.svg",
+    "name": "target-v2.png",
+    "rasterizedFrom": "stardust/reskin/pages/assets/img/www.myastrazeneca.co.uk/content/intelligentcontent/portals/hcp/gb/en/home/imfinzi/bladder-cancer/_jcr_content/root/container/container_490190465/container/container/columncontrol_copy_c/par1/image.coreimg.svg/1758717590272/target-v2.svg"
+  },
+  {
+    "file": "stardust/reskin/pages/assets/img/www.myastrazeneca.co.uk/content/intelligentcontent/portals/hcp/gb/en/home/imfinzi/bladder-cancer/_jcr_content/root/container/container_1736365044/container/image.coreimg.png/1760013699811/graph-1.png",
+    "source": "https://www.myastrazeneca.co.uk/content/intelligentcontent/portals/hcp/gb/en/home/imfinzi/bladder-cancer/_jcr_content/root/container/container_1736365044/container/image.coreimg.png/1760013699811/graph-1.png",
+    "name": "graph-1.png"
+  },
+  {
+    "file": "stardust/reskin/pages/assets/img/www.myastrazeneca.co.uk/content/intelligentcontent/portals/hcp/gb/en/home/imfinzi/gastrointestinal-cancer/imfinzi-hcc-why-stride/_jcr_content/root/container/container_812666210_/container/teaser_copy_copy_cop.coreimg.png/1750327790244/banner-image.png",
+    "source": "https://www.myastrazeneca.co.uk/content/intelligentcontent/portals/hcp/gb/en/home/imfinzi/gastrointestinal-cancer/imfinzi-hcc-why-stride/_jcr_content/root/container/container_812666210_/container/teaser_copy_copy_cop.coreimg.png/1750327790244/banner-image.png",
+    "name": "banner-image.png"
+  },
+  {
+    "file": "stardust/reskin/pages/assets/img/www.myastrazeneca.co.uk/content/dam/intelligentcontent/portals/hcp/gb/en/images/imfinzi-gi/images/imfinzi-v2.svg",
+    "source": "https://www.myastrazeneca.co.uk/content/dam/intelligentcontent/portals/hcp/gb/en/images/imfinzi-gi/images/imfinzi-v2.svg",
+    "name": "imfinzi-v2.svg"
+  },
+  {
+    "file": "stardust/reskin/pages/assets/img/www.myastrazeneca.co.uk/content/dam/intelligentcontent/portals/hcp/gb/en/images/imfinzi-gi/images/imjudov2.svg",
+    "source": "https://www.myastrazeneca.co.uk/content/dam/intelligentcontent/portals/hcp/gb/en/images/imfinzi-gi/images/imjudov2.svg",
+    "name": "imjudov2.svg"
+  },
+  {
+    "file": "stardust/reskin/pages/assets/img/www.myastrazeneca.co.uk/content/intelligentcontent/portals/hcp/gb/en/home/imfinzi/gastrointestinal-cancer/imfinzi-hcc-why-stride/_jcr_content/root/container/container_406831208/container/container/teaser.coreimg.png/1791280904125/group1157.png",
+    "source": "https://www.myastrazeneca.co.uk/content/intelligentcontent/portals/hcp/gb/en/home/imfinzi/gastrointestinal-cancer/imfinzi-hcc-why-stride/_jcr_content/root/container/container_406831208/container/container/teaser.coreimg.png/1791280904125/group1157.png",
+    "name": "group1157.png"
+  },
+  {
+    "file": "stardust/reskin/pages/assets/img/www.myastrazeneca.co.uk/content/intelligentcontent/portals/hcp/gb/en/home/imfinzi/gastrointestinal-cancer/imfinzi-hcc-why-stride/_jcr_content/root/container/container_406831208/container/container_copy/teaser.coreimg.png/1791281068050/group1131.png",
+    "source": "https://www.myastrazeneca.co.uk/content/intelligentcontent/portals/hcp/gb/en/home/imfinzi/gastrointestinal-cancer/imfinzi-hcc-why-stride/_jcr_content/root/container/container_406831208/container/container_copy/teaser.coreimg.png/1791281068050/group1131.png",
+    "name": "group1131.png"
+  },
+  {
+    "file": "stardust/reskin/pages/assets/img/www.myastrazeneca.co.uk/content/intelligentcontent/portals/hcp/gb/en/home/imfinzi/gastrointestinal-cancer/imfinzi-hcc-why-stride/_jcr_content/root/container/container_406831208/container/teaser_copy.coreimg.png/1791281161463/group1132.png",
+    "source": "https://www.myastrazeneca.co.uk/content/intelligentcontent/portals/hcp/gb/en/home/imfinzi/gastrointestinal-cancer/imfinzi-hcc-why-stride/_jcr_content/root/container/container_406831208/container/teaser_copy.coreimg.png/1791281161463/group1132.png",
+    "name": "group1132.png"
+  },
+  {
+    "file": "stardust/reskin/pages/assets/img/www.myastrazeneca.co.uk/content/intelligentcontent/portals/hcp/gb/en/home/imfinzi/gastrointestinal-cancer/imfinzi-hcc-why-stride/_jcr_content/root/container/container_406831208/container/container_copy_copy/teaser.coreimg.png/1791281218438/group1133.png",
+    "source": "https://www.myastrazeneca.co.uk/content/intelligentcontent/portals/hcp/gb/en/home/imfinzi/gastrointestinal-cancer/imfinzi-hcc-why-stride/_jcr_content/root/container/container_406831208/container/container_copy_copy/teaser.coreimg.png/1791281218438/group1133.png",
+    "name": "group1133.png"
+  },
+  {
+    "file": "stardust/reskin/pages/assets/img/www.myastrazeneca.co.uk/content/intelligentcontent/portals/hcp/gb/en/home/imfinzi/gastrointestinal-cancer/imfinzi-hcc-why-stride/_jcr_content/root/container/container_406831208/container/teaser_copy_1006555261.coreimg.png/1791281309429/imz-safety-new.png",
+    "source": "https://www.myastrazeneca.co.uk/content/intelligentcontent/portals/hcp/gb/en/home/imfinzi/gastrointestinal-cancer/imfinzi-hcc-why-stride/_jcr_content/root/container/container_406831208/container/teaser_copy_1006555261.coreimg.png/1791281309429/imz-safety-new.png",
+    "name": "imz-safety-new.png"
+  },
+  {
+    "file": "stardust/reskin/pages/assets/img/www.myastrazeneca.co.uk/content/intelligentcontent/portals/hcp/gb/en/home/fluenz/_jcr_content/root/container/container/container_1545338200/teaser.coreimg.jpeg/1748357345000/updated-hero-banner.jpeg",
+    "source": "https://www.myastrazeneca.co.uk/content/intelligentcontent/portals/hcp/gb/en/home/fluenz/_jcr_content/root/container/container/container_1545338200/teaser.coreimg.jpeg/1748357345000/updated-hero-banner.jpeg",
+    "name": "updated-hero-banner.jpeg"
+  },
+  {
+    "file": "stardust/deploy/media/fluenz-logo.png",
+    "source": "https://www.myastrazeneca.co.uk/content/dam/intelligentcontent/portals/hcp/gb/en/images/fluenz/fluenz-logo.svg",
+    "name": "fluenz-logo.png",
+    "rasterizedFrom": "stardust/reskin/pages/assets/img/www.myastrazeneca.co.uk/content/dam/intelligentcontent/portals/hcp/gb/en/images/fluenz/fluenz-logo.svg"
+  },
+  {
+    "file": "stardust/reskin/pages/assets/img/www.myastrazeneca.co.uk/content/dam/intelligentcontent/portals/hcp/gb/en/images/fluenz/homepage/child-banner.png",
+    "source": "https://www.myastrazeneca.co.uk/content/dam/intelligentcontent/portals/hcp/gb/en/images/fluenz/homepage/child-banner.png",
+    "name": "child-banner.png"
+  },
+  {
+    "file": "stardust/reskin/pages/assets/img/www.myastrazeneca.co.uk/content/dam/intelligentcontent/portals/hcp/gb/en/images/fluenz/homepage/women-banner.png",
+    "source": "https://www.myastrazeneca.co.uk/content/dam/intelligentcontent/portals/hcp/gb/en/images/fluenz/homepage/women-banner.png",
+    "name": "women-banner.png"
+  },
+  {
+    "file": "stardust/reskin/pages/assets/img/www.myastrazeneca.co.uk/content/intelligentcontent/portals/hcp/gb/en/home/fluenz/_jcr_content/root/container/container_927452195/container/container_1927135703/teaser.coreimg.png/1750258238000/children-playing-banner.png",
+    "source": "https://www.myastrazeneca.co.uk/content/intelligentcontent/portals/hcp/gb/en/home/fluenz/_jcr_content/root/container/container_927452195/container/container_1927135703/teaser.coreimg.png/1750258238000/children-playing-banner.png",
+    "name": "children-playing-banner.png"
+  },
+  {
+    "file": "stardust/reskin/pages/assets/img/www.myastrazeneca.co.uk/content/dam/intelligentcontent/portals/hcp/gb/en/images/fluenz/homepage/desktop-laptop-banner.png",
+    "source": "https://www.myastrazeneca.co.uk/content/dam/intelligentcontent/portals/hcp/gb/en/images/fluenz/homepage/desktop-laptop-banner.png",
+    "name": "desktop-laptop-banner.png"
+  },
+  {
+    "file": "stardust/reskin/pages/assets/img/www.myastrazeneca.co.uk/content/dam/intelligentcontent/portals/hcp/gb/en/images/fluenz/homepage/women-meeting.png",
+    "source": "https://www.myastrazeneca.co.uk/content/dam/intelligentcontent/portals/hcp/gb/en/images/fluenz/homepage/women-meeting.png",
+    "name": "women-meeting.png"
+  },
+  {
+    "file": "stardust/reskin/pages/assets/img/www.myastrazeneca.co.uk/content/dam/intelligentcontent/portals/hcp/gb/en/images/fluenz/homepage/implementation-pack.png",
+    "source": "https://www.myastrazeneca.co.uk/content/dam/intelligentcontent/portals/hcp/gb/en/images/fluenz/homepage/implementation-pack.png",
+    "name": "implementation-pack.png"
+  },
+  {
+    "file": "stardust/reskin/pages/assets/img/www.myastrazeneca.co.uk/content/dam/intelligentcontent/portals/hcp/gb/en/images/fluenz/supportive-resources/Photo_of_sticker_sheet.png",
+    "source": "https://www.myastrazeneca.co.uk/content/dam/intelligentcontent/portals/hcp/gb/en/images/fluenz/supportive-resources/Photo_of_sticker_sheet.png",
+    "name": "photo-of-sticker-sheet.png"
+  },
+  {
+    "file": "stardust/reskin/pages/assets/img/www.myastrazeneca.co.uk/content/dam/intelligentcontent/portals/hcp/gb/en/images/fluenz/homepage/parent-and-carer.png",
+    "source": "https://www.myastrazeneca.co.uk/content/dam/intelligentcontent/portals/hcp/gb/en/images/fluenz/homepage/parent-and-carer.png",
+    "name": "parent-and-carer.png"
+  },
+  {
+    "file": "stardust/reskin/pages/assets/img/www.myastrazeneca.co.uk/content/dam/intelligentcontent/portals/hcp/gb/en/images/fluenz/homepage/get-into-touch.png",
+    "source": "https://www.myastrazeneca.co.uk/content/dam/intelligentcontent/portals/hcp/gb/en/images/fluenz/homepage/get-into-touch.png",
+    "name": "get-into-touch.png"
+  }
+]

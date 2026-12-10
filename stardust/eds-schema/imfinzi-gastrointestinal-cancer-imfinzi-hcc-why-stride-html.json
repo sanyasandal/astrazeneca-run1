@@ -1,0 +1,535 @@
+{
+ "source": "file:///Users/ssandal/repos/dummy_repos/astrazeneca-run1/stardust/reskin/pages/imfinzi-gastrointestinal-cancer-imfinzi-hcc-why-stride-html.html",
+ "width": 1280,
+ "profile": "eds",
+ "sections": [
+  {
+   "section": "band",
+   "slot": "s01",
+   "items": [
+    {
+     "role": "cta",
+     "order": 0,
+     "text": "IMFINZI (durvalumab) UK Prescribing Information",
+     "href": "https://medicines.astrazeneca.co.uk/content/dam/multibrand/uk/en/prescribinginformation/IMFINZI_UK_PI.pdf"
+    },
+    {
+     "role": "cta",
+     "order": 1,
+     "text": "IMJUDO (tremelimumab) ▼ UK Prescribing Information",
+     "href": "https://medicines.astrazeneca.co.uk/content/dam/multibrand/uk/en/prescribinginformation/IMJUDO_UK_PI.pdf"
+    },
+    {
+     "role": "cta",
+     "order": 2,
+     "text": "Adverse Event Reporting",
+     "href": "#abbreviations-and-references"
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 3,
+   "repeats": [
+    {
+     "unitSelector": "P.aux",
+     "count": 3,
+     "unit": {
+      "headings": 0,
+      "ctas": 1,
+      "imgs": 0,
+      "textRuns": 1
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "band",
+   "slot": "s02",
+   "items": [
+    {
+     "role": "cta",
+     "order": 0,
+     "text": "AstraZeneca UK",
+     "href": "https://www.myastrazeneca.co.uk/"
+    },
+    {
+     "role": "cta",
+     "order": 1,
+     "text": "IMFINZI (durvalumab)",
+     "href": "https://www.myastrazeneca.co.uk/imfinzi/gastrointestinal-cancer.html"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "Why STRIDE?"
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 1,
+   "repeats": [
+    {
+     "unitSelector": "LI.",
+     "count": 3,
+     "unit": {
+      "headings": 0,
+      "ctas": 1,
+      "imgs": 0,
+      "textRuns": 1
+     },
+     "uniform": false
+    }
+   ]
+  },
+  {
+   "section": "band",
+   "slot": "s03",
+   "items": [
+    {
+     "role": "cta",
+     "order": 0,
+     "text": "Home",
+     "href": "https://www.myastrazeneca.co.uk/imfinzi/gastrointestinal-cancer.html"
+    },
+    {
+     "role": "cta",
+     "order": 1,
+     "text": "Biliary tract cancer",
+     "href": "https://www.myastrazeneca.co.uk/imfinzi/bladder-cancer/clinical-data.html"
+    },
+    {
+     "role": "cta",
+     "order": 2,
+     "text": "Hepatocellular carcinoma",
+     "href": "https://www.myastrazeneca.co.uk/imfinzi/bladder-cancer/dosing.html"
+    },
+    {
+     "role": "cta",
+     "order": 3,
+     "text": "Gastric or gastro-oesophageal junction adenocarcinoma",
+     "href": "https://www.myastrazeneca.co.uk/imfinzi/gastrointestinal-cancer/imfinzi-hcc-why-stride.html#"
+    },
+    {
+     "role": "cta",
+     "order": 4,
+     "text": "Resources",
+     "href": "https://www.myastrazeneca.co.uk/imfinzi/bladder-cancer/resources.html"
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 1,
+   "repeats": [
+    {
+     "unitSelector": "LI.",
+     "count": 5,
+     "unit": {
+      "headings": 0,
+      "ctas": 1,
+      "imgs": 0,
+      "textRuns": 1
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "band",
+   "slot": "s04",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Find your STRIDE"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "with the only 1L uHCC treatment regimen with up to 5-year phase 3 long-term OS data"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "1,2"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "(STRIDE = Single Tremelimumab Regular Interval Durvalumab)"
+    }
+   ],
+   "imgCount": 3,
+   "editableTexts": 3,
+   "repeats": [
+    {
+     "unitSelector": "A.",
+     "count": 2,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 1,
+      "textRuns": 0
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "band",
+   "slot": "s05",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "UK Therapeutic Indications:"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "IMFINZI (durvalumab): IMFINZI in combination with tremelimumab is indicated for the first line treatment of adults with advanced or unresectable hepatocellular carcinoma (HCC)."
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "3"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "IMJUDO (tremelimumab): IMJUDO in combination with durvalumab is indicated for the first line treatment of adults with advanced or unresectable hepatocellular carcinoma (HCC)."
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "4"
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 3,
+   "repeats": []
+  },
+  {
+   "section": "band",
+   "slot": "s06",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "5 reasons to prescribe STRIDE: The only 1L uHCC treatment regimen with up to 5-year phase 3 long-term OS data"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "1,2"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "STRIDE (Single Tremelimumab Regular Interval Durvalumab) offers a with a single priming dose of IMJUDO (tremelimumab) anti–CTLA-4 therapy with"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "dual IO regimen"
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "IMFINZI (durvalumab) anti-PD-L1 therapy, followed by IMFINZI monotherapy every four weeks to enhance the antitumour response."
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "3-5"
+    },
+    {
+     "role": "heading",
+     "order": 6,
+     "text": "In the ITT population, OS rates were statistically significantly higher with STRIDE (30.7%) vs with Sorafenib (20.2%) at 3 years. [HR: 0.78, 96.02% CI, 0.65-0.93; P=0.0035]"
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "met the primary endpoint of versus sorafenib during the HIMALAYA trial*."
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "STRIDE"
+    },
+    {
+     "role": "body",
+     "order": 9,
+     "text": "statistically significant improvement in overall survival"
+    },
+    {
+     "role": "body",
+     "order": 10,
+     "text": "5"
+    },
+    {
+     "role": "body",
+     "order": 11,
+     "text": "(19.6%) vs 1 in 10 with sorafenib (9.4%) – demonstrated in the longest planned follow up phase 3 study in uHCC so far."
+    },
+    {
+     "role": "body",
+     "order": 12,
+     "text": "1 in 5 patients were alive at 5 years with STRIDE"
+    },
+    {
+     "role": "body",
+     "order": 13,
+     "text": "1"
+    },
+    {
+     "role": "body",
+     "order": 14,
+     "text": "Exploratory analysis; Not formally tested for statistical significance."
+    },
+    {
+     "role": "body",
+     "order": 15,
+     "text": "1"
+    },
+    {
+     "role": "body",
+     "order": 16,
+     "text": "vs sorafenib."
+    },
+    {
+     "role": "body",
+     "order": 17,
+     "text": "STRIDE OS improvement was observed across most subgroups, including cardiovascular and metabolic comorbidities"
+    },
+    {
+     "role": "body",
+     "order": 18,
+     "text": "1,6"
+    },
+    {
+     "role": "body",
+     "order": 19,
+     "text": "(Exploratory analysis; OS subgroup analysis was not formally tested for statistical significance)."
+    },
+    {
+     "role": "heading",
+     "order": 20,
+     "text": "The incidence of any grade imAE was 35.8% in the STRIDE arm (n=388) vs. 8.0% in the sorafenib arm (n=374)."
+    },
+    {
+     "role": "body",
+     "order": 21,
+     "text": "the known safety profiles of each agent, and no new safety signals were identified."
+    },
+    {
+     "role": "body",
+     "order": 22,
+     "text": "The incidence, frequency, and severity of the adverse events for STRIDE and IMFINZI were consistent with"
+    },
+    {
+     "role": "body",
+     "order": 23,
+     "text": "5"
+    },
+    {
+     "role": "body",
+     "order": 24,
+     "text": "The majority of imAEs that occurred in the STRIDE arm were of low grade (Grade 1 or 2)."
+    },
+    {
+     "role": "body",
+     "order": 25,
+     "text": "5"
+    },
+    {
+     "role": "body",
+     "order": 26,
+     "text": "5"
+    }
+   ],
+   "imgCount": 5,
+   "editableTexts": 6,
+   "repeats": [
+    {
+     "unitSelector": "DIV.card",
+     "count": 5,
+     "unit": {
+      "headings": 1,
+      "ctas": 0,
+      "imgs": 1,
+      "textRuns": 4
+     },
+     "uniform": false
+    }
+   ]
+  },
+  {
+   "section": "band",
+   "slot": "s07",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "to minimise the risks associated with the use of these medicines before making any prescribing decisions."
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Please refer to the SmPC for further information"
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 1,
+   "repeats": []
+  },
+  {
+   "section": "band",
+   "slot": "s08",
+   "items": [
+    {
+     "role": "body",
+     "order": 0,
+     "text": "*HIMALAYA was a global, randomised, open-label, multi-centre, Phase III trial evaluating Imfinzi (durvalumab) monotherapy and the STRIDE regimen (Single Tremelimumab Regular Interval Durvalumab) versus sorafenib. The trial included a total of 1171 patients with unresectable hepatocellular carcinoma who had notreceived prior systemic treatment. Patients were randomly assigned to one of three treatment arms: tremelimumab (300 mg, one dose) in combination with durvalumab (1500 mg, one dose) followed by durvalumab (1500mg, every 4 weeks), durvalumab monotherapy, or sorafenib (400 mg twice daily). The primary endpoint was overall survival for STRIDE versus sorafenib. Overall survival was defined as time from date of randomisation until death from any cause."
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "5"
+    },
+    {
+     "role": "heading",
+     "order": 2,
+     "text": "Abbreviations and References"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": ", first line; , cytotoxic T lymphocyte-associated protein 4; , immunotherapy; , overall survival; , programmed death ligand 1; , single tremelimumab regular interval durvalumab; , treatment-related adverse event; , advanced or unresectable hepatocellular carcinoma; , summary of product characteristics; , hazard ratio; , confidence interval; , immune-mediated adverse event."
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "1L"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "CTLA-4"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "IO"
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "OS"
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "PD-L1"
+    },
+    {
+     "role": "body",
+     "order": 9,
+     "text": "STRIDE"
+    },
+    {
+     "role": "body",
+     "order": 10,
+     "text": "TRAE"
+    },
+    {
+     "role": "body",
+     "order": 11,
+     "text": "uHCC"
+    },
+    {
+     "role": "body",
+     "order": 12,
+     "text": "SmPC"
+    },
+    {
+     "role": "body",
+     "order": 13,
+     "text": "HR"
+    },
+    {
+     "role": "body",
+     "order": 14,
+     "text": "CI"
+    },
+    {
+     "role": "body",
+     "order": 15,
+     "text": "imAE"
+    },
+    {
+     "role": "body",
+     "order": 16,
+     "text": "Rimassa L, et al. Poster presented at ESMO 2024. Barcelona, Spain. Presentation #947MO."
+    },
+    {
+     "role": "body",
+     "order": 17,
+     "text": "Data on file, REF-196190, AstraZeneca Pharmaceuticals LP."
+    },
+    {
+     "role": "body",
+     "order": 18,
+     "text": "IMFINZI, Summary of Product Characteristics."
+    },
+    {
+     "role": "body",
+     "order": 19,
+     "text": "IMJUDO, Summary of Product Characteristics."
+    },
+    {
+     "role": "body",
+     "order": 20,
+     "text": "Abou-Alfa GK, et al. NEJM Evid. 2022;1(8) (including Supplementary Appendix and Protocol)."
+    },
+    {
+     "role": "body",
+     "order": 21,
+     "text": "Lau G, et al. Poster presented at ASCO 2023. Chicago, IL."
+    },
+    {
+     "role": "body",
+     "order": 22,
+     "text": "GB-68076 | July 2025"
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 5,
+   "repeats": []
+  },
+  {
+   "section": "band",
+   "slot": "s09",
+   "items": [
+    {
+     "role": "body",
+     "order": 0,
+     "text": "Adverse events should be reported. Reporting forms and information can be found at or search for MHRA Yellow Card in the Google Play or Apple App Store. Adverse events should also be reported to AstraZeneca by visiting or by calling ‌‌‌0‌‌‌8‌‌‌‌‌0‌‌‌‌0‌‌‌ ‌‌7‌‌‌‌‌‌8‌‌‌3‌‌‌ ‌‌0‌‌‌‌‌0‌‌‌‌3‌‌‌‌3‌‌‌."
+    },
+    {
+     "role": "cta",
+     "order": 1,
+     "text": "http://www.mhra.gov.uk/yellowcard",
+     "href": "http://www.mhra.gov.uk/yellowcard"
+    },
+    {
+     "role": "cta",
+     "order": 2,
+     "text": "https://contactazmedical.astrazeneca.com/",
+     "href": "https://contactazmedical.astrazeneca.com/"
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 1,
+   "repeats": []
+  }
+ ]
+}

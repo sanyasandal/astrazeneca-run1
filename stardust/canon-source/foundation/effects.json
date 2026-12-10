@@ -1,0 +1,481 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:reskin/figma-donor.mjs",
+    "writtenAt": "2026-12-10T07:55:05Z",
+    "readArtifacts": [
+      "stardust/.work/reskin/figma/zxQQTIE6G89gdm9c2gFgCd/2430910641206695077/nodes.json"
+    ],
+    "synthesizedInputs": []
+  },
+  "focus-ring": {
+    "value": "rgb(131, 0, 81) 0px 0px 0px 4px, rgb(248, 248, 248) 0px 0px 0px 2px",
+    "figma": [
+      {
+        "type": "DROP_SHADOW",
+        "visible": true,
+        "color": {
+          "r": 0.5137255191802979,
+          "g": 0,
+          "b": 0.3176470696926117,
+          "a": 1
+        },
+        "blendMode": "NORMAL",
+        "offset": {
+          "x": 0,
+          "y": 0
+        },
+        "radius": 0,
+        "spread": 4,
+        "showShadowBehindNode": false,
+        "boundVariables": {
+          "radius": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:4b86e4da065af0279230f020a1fcd52c4ad54fe3/8330:155"
+          },
+          "spread": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:2d25290730da74b4dd004dfc6c214bea786814a5/8330:156"
+          },
+          "color": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:3d8b5c8b169eedf58b87468ade64f9842f07e51c/8581:70"
+          },
+          "offsetX": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:03e2be318693c60c408f910b6012eefa81495442/8330:152"
+          },
+          "offsetY": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:b5aaaa4556c72aded35efed41e612fbaea0cd649/8330:150"
+          }
+        }
+      },
+      {
+        "type": "DROP_SHADOW",
+        "visible": true,
+        "color": {
+          "r": 0.9725490212440491,
+          "g": 0.9725490212440491,
+          "b": 0.9725490212440491,
+          "a": 1
+        },
+        "blendMode": "NORMAL",
+        "offset": {
+          "x": 0,
+          "y": 0
+        },
+        "radius": 0,
+        "spread": 2,
+        "showShadowBehindNode": false,
+        "boundVariables": {
+          "radius": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:4b86e4da065af0279230f020a1fcd52c4ad54fe3/8330:155"
+          },
+          "spread": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:26051b8d8f12bec48c5165519b0cc4ca10c942ba/8330:158"
+          },
+          "color": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:f9c2ab069d710e8b84bd9515273920c6455e3bbd/8581:99"
+          },
+          "offsetX": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:03e2be318693c60c408f910b6012eefa81495442/8330:152"
+          },
+          "offsetY": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:b5aaaa4556c72aded35efed41e612fbaea0cd649/8330:150"
+          }
+        }
+      }
+    ],
+    "node": "89:377",
+    "count": 38,
+    "nodes": [
+      "89:377",
+      "89:381",
+      "89:385",
+      "89:389",
+      "89:391"
+    ],
+    "styles": [
+      "Focus ring"
+    ]
+  },
+  "shadow-0-0-0-1": {
+    "value": "rgb(229, 230, 230) 0px 0px 0px 1px",
+    "figma": [
+      {
+        "type": "DROP_SHADOW",
+        "visible": true,
+        "color": {
+          "r": 0.8980392217636108,
+          "g": 0.9019607901573181,
+          "b": 0.9019607901573181,
+          "a": 1
+        },
+        "blendMode": "NORMAL",
+        "offset": {
+          "x": 0,
+          "y": 0
+        },
+        "radius": 0,
+        "spread": 1,
+        "showShadowBehindNode": false
+      }
+    ],
+    "node": "471:12354",
+    "count": 20,
+    "nodes": [
+      "471:12354",
+      "471:12369",
+      "471:12384",
+      "471:12476",
+      "471:12523"
+    ],
+    "styles": []
+  },
+  "shadow-0-0-0-3-x2": {
+    "value": "rgb(131, 0, 81) 0px 0px 0px 3px, rgb(255, 255, 255) 0px 0px 0px 2px",
+    "figma": [
+      {
+        "type": "DROP_SHADOW",
+        "visible": true,
+        "color": {
+          "r": 0.5137255191802979,
+          "g": 0,
+          "b": 0.3176470696926117,
+          "a": 1
+        },
+        "blendMode": "NORMAL",
+        "offset": {
+          "x": 0,
+          "y": 0
+        },
+        "radius": 0,
+        "spread": 3,
+        "showShadowBehindNode": false
+      },
+      {
+        "type": "DROP_SHADOW",
+        "visible": true,
+        "color": {
+          "r": 1,
+          "g": 1,
+          "b": 1,
+          "a": 1
+        },
+        "blendMode": "NORMAL",
+        "offset": {
+          "x": 0,
+          "y": 0
+        },
+        "radius": 0,
+        "spread": 2,
+        "showShadowBehindNode": false
+      }
+    ],
+    "node": "537:5194",
+    "count": 14,
+    "nodes": [
+      "537:5194",
+      "537:5197",
+      "537:5211",
+      "537:5216",
+      "537:5258"
+    ],
+    "styles": []
+  },
+  "shadow-md": {
+    "value": "rgba(0, 0, 0, 0.1) 0px 4px 6px -1px",
+    "figma": [
+      {
+        "type": "DROP_SHADOW",
+        "visible": true,
+        "color": {
+          "r": 0,
+          "g": 0,
+          "b": 0,
+          "a": 0.10000000149011612
+        },
+        "blendMode": "NORMAL",
+        "offset": {
+          "x": 0,
+          "y": 4
+        },
+        "radius": 6,
+        "spread": -1,
+        "showShadowBehindNode": false,
+        "boundVariables": {
+          "radius": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:a086f81c75eaf3ffec797735b854c260d460ba4a/8041:2334"
+          },
+          "spread": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:e205f33ab8fa8d1056773152c50a58fc953d36c2/8041:2333"
+          },
+          "color": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:9070c1d4e4e6c4ac6ffa2900610ec3a4570a43bc/8306:361"
+          },
+          "offsetY": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:91247b38ad6b71bf777e4bb7ef0880d2da5f0ec4/8041:2332"
+          }
+        }
+      }
+    ],
+    "node": "354:4348",
+    "count": 10,
+    "nodes": [
+      "354:4348",
+      "354:4347",
+      "537:5778",
+      "126:4902",
+      "I126:4740;126:4902"
+    ],
+    "styles": [
+      "Shadow/md"
+    ]
+  },
+  "shadow-0-2-4-0": {
+    "value": "rgba(0, 0, 0, 0.12) 0px 2px 4px 0px",
+    "figma": [
+      {
+        "type": "DROP_SHADOW",
+        "visible": true,
+        "color": {
+          "r": 0,
+          "g": 0,
+          "b": 0,
+          "a": 0.11999999731779099
+        },
+        "blendMode": "NORMAL",
+        "offset": {
+          "x": 0,
+          "y": 2
+        },
+        "radius": 4,
+        "showShadowBehindNode": false
+      }
+    ],
+    "node": "471:9950",
+    "count": 2,
+    "nodes": [
+      "471:9950",
+      "471:10274"
+    ],
+    "styles": []
+  },
+  "shadow-sm": {
+    "value": "rgba(0, 0, 0, 0.05) 0px 1px 2px 0px",
+    "figma": [
+      {
+        "type": "DROP_SHADOW",
+        "visible": true,
+        "color": {
+          "r": 0,
+          "g": 0,
+          "b": 0,
+          "a": 0.05000000074505806
+        },
+        "blendMode": "NORMAL",
+        "offset": {
+          "x": 0,
+          "y": 1
+        },
+        "radius": 2,
+        "showShadowBehindNode": false,
+        "boundVariables": {
+          "radius": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:91166b06c69f1e42373b9a3fce7ec6cdcaddf424/8041:2330"
+          },
+          "spread": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:ab51d39c21bcd42cabc899ca66dbbff0763e307a/8041:2331"
+          },
+          "color": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:dcc9d14cf9fcb89e4e4022fdd136e56ee7a35478/8306:360"
+          },
+          "offsetY": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:d0e1ae89c3729ecbcab25b002da45aca374eb0ea/8041:2329"
+          }
+        }
+      }
+    ],
+    "node": "I721:86472;721:86168",
+    "count": 39,
+    "nodes": [
+      "I721:86472;721:86168",
+      "I767:19111;721:86168",
+      "I721:86493;721:86168",
+      "I767:19113;721:86168",
+      "I721:86514;721:86168"
+    ],
+    "styles": [
+      "Shadow/sm"
+    ]
+  },
+  "shadow-0-0-0-1-2": {
+    "value": "rgb(131, 0, 81) 0px 0px 0px 1px inset",
+    "figma": [
+      {
+        "type": "INNER_SHADOW",
+        "visible": true,
+        "color": {
+          "r": 0.5137255191802979,
+          "g": 0,
+          "b": 0.3176470696926117,
+          "a": 1
+        },
+        "blendMode": "NORMAL",
+        "offset": {
+          "x": 0,
+          "y": 0
+        },
+        "radius": 0,
+        "spread": 1
+      }
+    ],
+    "node": "721:111214",
+    "count": 1,
+    "nodes": [
+      "721:111214"
+    ],
+    "styles": []
+  },
+  "shadow-0-2-6-0": {
+    "value": "rgba(0, 0, 0, 0.15) 0px 2px 6px 0px",
+    "figma": [
+      {
+        "type": "DROP_SHADOW",
+        "visible": true,
+        "color": {
+          "r": 0,
+          "g": 0,
+          "b": 0,
+          "a": 0.15000000596046448
+        },
+        "blendMode": "NORMAL",
+        "offset": {
+          "x": 0,
+          "y": 2
+        },
+        "radius": 6,
+        "showShadowBehindNode": false
+      }
+    ],
+    "node": "721:111250",
+    "count": 1,
+    "nodes": [
+      "721:111250"
+    ],
+    "styles": []
+  },
+  "shadow-lg": {
+    "value": "rgba(0, 0, 0, 0.15) 0px 10px 15px -3px",
+    "figma": [
+      {
+        "type": "DROP_SHADOW",
+        "visible": true,
+        "color": {
+          "r": 0,
+          "g": 0,
+          "b": 0,
+          "a": 0.15000000596046448
+        },
+        "blendMode": "NORMAL",
+        "offset": {
+          "x": 0,
+          "y": 10
+        },
+        "radius": 15,
+        "spread": -3,
+        "showShadowBehindNode": false,
+        "boundVariables": {
+          "radius": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:15b042057c78b43c36944b40480b9d8e4cb4d623/8041:2337"
+          },
+          "spread": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:9f3d6c6acd8706a63d4689d82881b727b1937598/8041:2336"
+          },
+          "color": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:07c2a72b7ed1a83e5fcfd5d4d1e4711ccbe02551/8306:362"
+          },
+          "offsetY": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:f0582c4c2913bcb13c8aff2ff34047a53a844cdb/8041:2335"
+          }
+        }
+      }
+    ],
+    "node": "533:10107",
+    "count": 2,
+    "nodes": [
+      "533:10107",
+      "533:10635"
+    ],
+    "styles": [
+      "Shadow/lg"
+    ]
+  },
+  "shadow-0-4-6-1-x2": {
+    "value": "rgba(29, 41, 61, 0.1) 0px 4px 6px -1px, rgba(29, 41, 61, 0.1) 0px 2px 4px -2px",
+    "figma": [
+      {
+        "type": "DROP_SHADOW",
+        "visible": true,
+        "color": {
+          "r": 0.11372549086809158,
+          "g": 0.16078431904315948,
+          "b": 0.239215686917305,
+          "a": 0.10000000149011612
+        },
+        "blendMode": "NORMAL",
+        "offset": {
+          "x": 0,
+          "y": 4
+        },
+        "radius": 6,
+        "spread": -1,
+        "showShadowBehindNode": true
+      },
+      {
+        "type": "DROP_SHADOW",
+        "visible": true,
+        "color": {
+          "r": 0.11372549086809158,
+          "g": 0.16078431904315948,
+          "b": 0.239215686917305,
+          "a": 0.10000000149011612
+        },
+        "blendMode": "NORMAL",
+        "offset": {
+          "x": 0,
+          "y": 2
+        },
+        "radius": 4,
+        "spread": -2,
+        "showShadowBehindNode": true
+      }
+    ],
+    "node": "1562:26279",
+    "count": 4,
+    "nodes": [
+      "1562:26279",
+      "1562:26283",
+      "1562:26287",
+      "1562:26291"
+    ],
+    "styles": []
+  }
+}

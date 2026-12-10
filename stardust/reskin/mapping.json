@@ -1,0 +1,206 @@
+{
+  "_note": "Phase 3 record for stardust/reskin/mapping.md. Pages built in the captured AstraZeneca mode; product themes are EDS theme overrides (reskin/themes/).",
+  "chrome": {
+    "model": "stardust/reskin/content-model/_chrome",
+    "header": [
+      "s02"
+    ],
+    "footer": [
+      "s03"
+    ],
+    "navAlign": "center"
+  },
+  "blocks": {
+    "M17": "breadcrumbs",
+    "M16": "links",
+    "M11c": "cards"
+  },
+  "pages": {
+    "imfinzi-bladder-cancer-html": {
+      "template": "imfinzi-bladder-cancer-html",
+      "slots": {
+        "s01": {
+          "module": "M16",
+          "width": "wide"
+        },
+        "s02": {
+          "module": "M17",
+          "width": "wide"
+        },
+        "s03": {
+          "module": "M16",
+          "width": "wide"
+        },
+        "s04": {
+          "module": "M3",
+          "layout": "split",
+          "width": "wide",
+          "tone": "light",
+          "heading": "display"
+        },
+        "s05": {
+          "module": "M4",
+          "width": "wide"
+        },
+        "s06": {
+          "module": "M11c",
+          "layout": "cards",
+          "columns": 1,
+          "width": "wide",
+          "heading": "h2"
+        },
+        "s07": {
+          "module": "M6",
+          "width": "wide",
+          "tone": "light",
+          "heading": "h3"
+        },
+        "s08": {
+          "module": "M5",
+          "width": "wide",
+          "tone": "dark",
+          "heading": "h3"
+        },
+        "s09": {
+          "module": "M5",
+          "width": "wide",
+          "tone": "dark"
+        },
+        "s10": {
+          "module": "M4",
+          "width": "wide"
+        },
+        "s11": {
+          "module": "M10",
+          "width": "wide",
+          "behaviour": "accordion",
+          "heading": "h3"
+        },
+        "s12": {
+          "module": "M8",
+          "width": "wide"
+        }
+      }
+    },
+    "imfinzi-gastrointestinal-cancer-imfinzi-hcc-why-stride-html": {
+      "template": "imfinzi-bladder-cancer-html",
+      "slots": {
+        "s01": {
+          "module": "M16",
+          "width": "wide"
+        },
+        "s02": {
+          "module": "M17",
+          "width": "wide"
+        },
+        "s03": {
+          "module": "M16",
+          "width": "wide"
+        },
+        "s04": {
+          "module": "M3",
+          "layout": "split",
+          "width": "wide",
+          "tone": "light",
+          "heading": "display"
+        },
+        "s05": {
+          "module": "M4",
+          "width": "wide",
+          "heading": "h2"
+        },
+        "s06": {
+          "module": "M11c",
+          "layout": "cards",
+          "columns": 1,
+          "width": "wide",
+          "heading": "h2"
+        },
+        "s07": {
+          "module": "M5",
+          "width": "wide",
+          "tone": "dark",
+          "heading": "h3"
+        },
+        "s08": {
+          "module": "M10",
+          "width": "wide",
+          "behaviour": "accordion",
+          "heading": "h3"
+        },
+        "s09": {
+          "module": "M8",
+          "width": "wide"
+        }
+      }
+    },
+    "fluenz-html": {
+      "template": "fluenz-html",
+      "slots": {
+        "s01": {
+          "module": "M16",
+          "width": "wide"
+        },
+        "s02": {
+          "module": "M17",
+          "width": "wide"
+        },
+        "s03": {
+          "module": "M16",
+          "width": "wide"
+        },
+        "s04": {
+          "module": "M3",
+          "layout": "split",
+          "width": "wide",
+          "tone": "light",
+          "heading": "display"
+        },
+        "s05": {
+          "module": "M4",
+          "width": "wide",
+          "heading": "h2"
+        },
+        "s06": {
+          "module": "M11",
+          "layout": "cards",
+          "columns": 2,
+          "width": "wide",
+          "heading": "h3"
+        },
+        "s07": {
+          "module": "M7",
+          "layout": "split",
+          "width": "wide",
+          "heading": "h3"
+        },
+        "s08": {
+          "module": "M11",
+          "layout": "cards",
+          "columns": 3,
+          "width": "wide",
+          "heading": "h3",
+          "dropped": {
+            "tabs": "the kit Cards Container shows every card: the source carousel two pages of three are one 3-up grid of six; the page-dot labels stay as captured text"
+          }
+        },
+        "s09": {
+          "module": "M11",
+          "layout": "cards",
+          "columns": 2,
+          "width": "wide"
+        },
+        "s10": {
+          "module": "M10",
+          "width": "wide",
+          "behaviour": "accordion",
+          "heading": "h3"
+        },
+        "s11": {
+          "module": "M8",
+          "width": "wide"
+        }
+      }
+    }
+  }
+}

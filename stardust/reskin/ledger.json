@@ -1,0 +1,180 @@
+{
+  "delivery": {
+    "scope": "subset",
+    "pages": [
+      "imfinzi-bladder-cancer-html",
+      "imfinzi-gastrointestinal-cancer-imfinzi-hcc-why-stride-html",
+      "fluenz-html"
+    ],
+    "requestedBy": "user",
+    "reason": "can we please migrate these three pages to EDS (user chose: just the 3 pages)",
+    "at": "2026-12-10T07:48:20Z"
+  },
+  "pages": {
+    "imfinzi-bladder-cancer-html": {
+      "residuals": [],
+      "flags": [
+        "donor-tokens coverage.absent type.eyebrow: the kit has no eyebrow (probe SKIP)",
+        "donor-tokens coverage.absent cards.primary.height: sample-frame height, content-driven (probe SKIP)",
+        "donor-tokens coverage.absent cards.primary.lineHeight: card title carries its own line-height (probe SKIP)",
+        "Lexia (licensed) substituted by self-hosted Roboto Slab (Apache-2.0); Inter self-hosted (OFL) — curation-rules familyEquivalence",
+        "Source images fetched through a real Chrome page (CDN 403s non-browser clients) and fed to stream-render --localize-images via a preloaded fetch shim (stardust/.work/fetch-shim.mjs); same URLs, same bytes",
+        "HCP disclaimer strip (chrome M1b) not in the local render: stream-render header rows are link-only and refuse its text; carried in the EDS header",
+        "Product theme applied in EDS only (user decision); local and Figma gates run in the captured AstraZeneca mode"
+      ],
+      "gates": {
+        "reskin-dom-equality": {
+          "verdict": "PASS",
+          "report": "stardust/reskin/reports/imfinzi-bladder-cancer-html-content-gate.md"
+        },
+        "reskin-slot-coverage": {
+          "verdict": "PASS",
+          "report": "stardust/reskin/reports/imfinzi-bladder-cancer-html-slot-coverage.md"
+        },
+        "reskin-donor-probe": {
+          "verdict": "PASS",
+          "report": "stardust/reskin/reports/imfinzi-bladder-cancer-html-donor-probe.md"
+        },
+        "mobile-adapt-static": {
+          "verdict": "PASS"
+        },
+        "mobile-adapt-runtime": {
+          "verdict": "PASS"
+        },
+        "figma": {
+          "regime": "local",
+          "figmaVersion": "2430910641206695077",
+          "join": "PASS",
+          "geometry": "PASS 40/40",
+          "ramp": "PASS 241/241",
+          "pixel": "s01 n/a: frame content differs, s02 n/a: frame content differs, s03 n/a: frame content differs, s04 n/a: frame content differs, s05 n/a: frame content differs, s06 n/a: frame content differs, s07 n/a: frame content differs, s08 n/a: frame content differs, s09 n/a: frame content differs, s10 n/a: frame content differs, s11 n/a: frame content differs, s12 n/a: frame content differs",
+          "register": "mandated 12 · waived 0 · unmandated 0 · out-of-kit 0 · conflict 2 · pre-existing 0",
+          "coverage": "text styles 31/31 · image sizes 1/1 · widths 375,720,1440 · waived 0",
+          "coverageExcused": 0,
+          "literals": 0,
+          "invocation": "figma-gate.mjs all --page imfinzi-bladder-cancer-html --url stardust/reskin/pages/imfinzi-bladder-cancer-html.html --dir stardust"
+        }
+      },
+      "status": "gated",
+      "prototypeSha": "53b58b423248",
+      "prototypePath": "stardust/reskin/pages/imfinzi-bladder-cancer-html.html",
+      "recordedAt": "2026-12-10T09:25:07Z",
+      "eyeball": {
+        "verdict": "pass",
+        "note": "1440 and 375 vs OneAZ Product Details (1554:16825): platinum branded hero with product logo, mulberry Text Container bands, platinum light band for the NIAGARA infographic, icon list rows, accordion references, bordered AE banner, kit header/footer. Mobile stacks image > logo > copy as the kit mobile hero. Long h3 statements set large at the kit mobile H3 (30px), faithful to the ramp.",
+        "at": "2026-12-10T09:25:41Z"
+      }
+    },
+    "imfinzi-gastrointestinal-cancer-imfinzi-hcc-why-stride-html": {
+      "residuals": [],
+      "flags": [
+        "donor-tokens coverage.absent type.eyebrow: the kit has no eyebrow (probe SKIP)",
+        "donor-tokens coverage.absent cards.primary.height: sample-frame height, content-driven (probe SKIP)",
+        "donor-tokens coverage.absent cards.primary.lineHeight: card title carries its own line-height (probe SKIP)",
+        "Lexia (licensed) substituted by self-hosted Roboto Slab (Apache-2.0); Inter self-hosted (OFL) — curation-rules familyEquivalence",
+        "Source images fetched through a real Chrome page (CDN 403s non-browser clients) and fed to stream-render --localize-images via a preloaded fetch shim (stardust/.work/fetch-shim.mjs); same URLs, same bytes",
+        "HCP disclaimer strip (chrome M1b) not in the local render: stream-render header rows are link-only and refuse its text; carried in the EDS header",
+        "Product theme applied in EDS only (user decision); local and Figma gates run in the captured AstraZeneca mode",
+        "SOURCE GARBAGE (carried verbatim): sub-nav links 'Biliary tract cancer', 'Hepatocellular carcinoma', 'Resources' point at /imfinzi/bladder-cancer/* pages; 'Gastric…' links to '#'; PI link text carries a literal ▼ marker"
+      ],
+      "gates": {
+        "reskin-dom-equality": {
+          "verdict": "PASS",
+          "report": "stardust/reskin/reports/imfinzi-gastrointestinal-cancer-imfinzi-hcc-why-stride-html-content-gate.md"
+        },
+        "reskin-slot-coverage": {
+          "verdict": "PASS",
+          "report": "stardust/reskin/reports/imfinzi-gastrointestinal-cancer-imfinzi-hcc-why-stride-html-slot-coverage.md"
+        },
+        "reskin-donor-probe": {
+          "verdict": "PASS",
+          "report": "stardust/reskin/reports/imfinzi-gastrointestinal-cancer-imfinzi-hcc-why-stride-html-donor-probe.md"
+        },
+        "mobile-adapt-static": {
+          "verdict": "PASS"
+        },
+        "mobile-adapt-runtime": {
+          "verdict": "PASS"
+        },
+        "figma": {
+          "regime": "local",
+          "figmaVersion": "2430910641206695077",
+          "join": "PASS",
+          "geometry": "PASS 34/34",
+          "ramp": "PASS 217/217",
+          "pixel": "s01 n/a: frame content differs, s02 n/a: frame content differs, s03 n/a: frame content differs, s04 n/a: frame content differs, s05 n/a: frame content differs, s06 n/a: frame content differs, s07 n/a: frame content differs, s08 n/a: frame content differs, s09 n/a: frame content differs",
+          "register": "mandated 9 · waived 0 · unmandated 0 · out-of-kit 0 · conflict 2 · pre-existing 0",
+          "coverage": "text styles 27/27 · image sizes 1/1 · widths 375,720,1440 · waived 0",
+          "coverageExcused": 0,
+          "literals": 0,
+          "invocation": "figma-gate.mjs all --page imfinzi-gastrointestinal-cancer-imfinzi-hcc-why-stride-html --url stardust/reskin/pages/imfinzi-gastrointestinal-cancer-imfinzi-hcc-why-stride-html.html --dir stardust"
+        }
+      },
+      "status": "gated",
+      "prototypeSha": "660492e972c3",
+      "prototypePath": "stardust/reskin/pages/imfinzi-gastrointestinal-cancer-imfinzi-hcc-why-stride-html.html",
+      "recordedAt": "2026-12-10T09:25:08Z",
+      "eyeball": {
+        "verdict": "pass",
+        "note": "1440 and 375 vs Product Details: branded hero with Imfinzi + Imjudo logos, 5 icon list rows, mulberry SmPC band, references accordion, AE banner.",
+        "at": "2026-12-10T09:25:41Z"
+      }
+    },
+    "fluenz-html": {
+      "residuals": [],
+      "flags": [
+        "donor-tokens coverage.absent type.eyebrow: the kit has no eyebrow (probe SKIP)",
+        "donor-tokens coverage.absent cards.primary.height: sample-frame height, content-driven (probe SKIP)",
+        "donor-tokens coverage.absent cards.primary.lineHeight: card title carries its own line-height (probe SKIP)",
+        "Lexia (licensed) substituted by self-hosted Roboto Slab (Apache-2.0); Inter self-hosted (OFL) — curation-rules familyEquivalence",
+        "Source images fetched through a real Chrome page (CDN 403s non-browser clients) and fed to stream-render --localize-images via a preloaded fetch shim (stardust/.work/fetch-shim.mjs); same URLs, same bytes",
+        "HCP disclaimer strip (chrome M1b) not in the local render: stream-render header rows are link-only and refuse its text; carried in the EDS header",
+        "Product theme applied in EDS only (user decision); local and Figma gates run in the captured AstraZeneca mode",
+        "SOURCE: the page has no h1 (hero headline is an h2); carousel page-dot labels 'first'/'second' are in the source innerText and carried as text"
+      ],
+      "gates": {
+        "reskin-dom-equality": {
+          "verdict": "PASS",
+          "report": "stardust/reskin/reports/fluenz-html-content-gate.md"
+        },
+        "reskin-slot-coverage": {
+          "verdict": "PASS",
+          "report": "stardust/reskin/reports/fluenz-html-slot-coverage.md"
+        },
+        "reskin-donor-probe": {
+          "verdict": "PASS",
+          "report": "stardust/reskin/reports/fluenz-html-donor-probe.md"
+        },
+        "mobile-adapt-static": {
+          "verdict": "PASS"
+        },
+        "mobile-adapt-runtime": {
+          "verdict": "PASS"
+        },
+        "figma": {
+          "regime": "local",
+          "figmaVersion": "2430910641206695077",
+          "join": "PASS",
+          "geometry": "PASS 41/41",
+          "ramp": "PASS 343/343",
+          "pixel": "s01 n/a: frame content differs, s02 n/a: frame content differs, s03 n/a: frame content differs, s04 n/a: frame content differs, s05 n/a: frame content differs, s06 n/a: frame content differs, s07 n/a: frame content differs, s08 n/a: frame content differs, s09 n/a: frame content differs, s10 n/a: frame content differs, s11 n/a: frame content differs",
+          "register": "mandated 11 · waived 0 · unmandated 0 · out-of-kit 0 · conflict 2 · pre-existing 0",
+          "coverage": "text styles 48/48 · image sizes 4/4 · widths 375,391,1440 · waived 0",
+          "coverageExcused": 0,
+          "literals": 0,
+          "invocation": "figma-gate.mjs all --page fluenz-html --url stardust/reskin/pages/fluenz-html.html --dir stardust"
+        }
+      },
+      "status": "gated",
+      "prototypeSha": "8b00283a4f6b",
+      "prototypePath": "stardust/reskin/pages/fluenz-html.html",
+      "recordedAt": "2026-12-10T09:25:09Z",
+      "eyeball": {
+        "verdict": "pass",
+        "note": "1440 and 375 vs Product Details / Cards Container: branded hero, Text Container with button, 2-up and 3-up card grids (carousel paging dropped with a why), Teaser Text+Image, text-only tiles, accordion, AE banner.",
+        "at": "2026-12-10T09:25:41Z"
+      }
+    }
+  },
+  "handoff": {}
+}
