@@ -20,7 +20,9 @@ export default function decorate(block) {
     row.classList.add('columns-row');
     [...row.children].forEach((col) => {
       const pic = col.querySelector('picture, img');
-      const onlyPic = pic && !col.textContent.trim() && col.querySelectorAll('picture, img').length === 1;
+      // a delivered <picture> wraps its own <img>: count pictures, else bare images
+      const pics = col.querySelectorAll('picture').length || col.querySelectorAll('img').length;
+      const onlyPic = pic && !col.textContent.trim() && pics === 1;
       col.classList.add(onlyPic ? 'columns-img-col' : 'columns-body-col');
     });
   });

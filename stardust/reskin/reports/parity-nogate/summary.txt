@@ -1,0 +1,6 @@
+imfinzi-bladder-cancer-html @1440 0.1% Δh 0 PASS
+imfinzi-bladder-cancer-html @360 0.25% Δh 40 PASS
+imfinzi-gastrointestinal-cancer-imfinzi-hcc-why-stride-html @1440 0.04% Δh 0 PASS
+imfinzi-gastrointestinal-cancer-imfinzi-hcc-why-stride-html @360 0.15% Δh 40 PASS
+fluenz-html @1440 2.13% Δh 0 PASS
+fluenz-html @360 0.26% Δh 40 PASS
