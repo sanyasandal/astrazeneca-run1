@@ -5,6 +5,8 @@
  * Authoring: one cell holding ONE list (EW5: a trail is one editable unit) — each ancestor
  * an <li> with its link, the current page the last <li> as plain text.
  *
+ * @variants block: small (default) — small: the trail's line box at the small type
+ *
  * Decode tier: template-slotted — the authored <ul> is MOVED into a labelled <nav>; the
  * last item is marked aria-current="page". The landmark's accessible name is the
  * aria-label attribute (no visible words are added).

@@ -170,11 +170,33 @@ for (const s of model.sections) {
   }
 }
 
+// R5 — the HCP disclaimer strip (chrome slot s01, kit M1b): stream-render's header rows are link-only and refuse
+// its text, so it is rendered here from the chrome model, as the first row of the header (the EDS nav document's
+// first section), its paragraph rebuilt with inline() like R2.
+const chromeModel = JSON.parse(readFileSync(join(mapping.chrome.model, 'content-model.json'), 'utf8'));
+const disc = chromeModel.sections.find((x) => x.slot === 's01');
+let r5 = 0;
+if (disc && !(mapping.chrome.header || []).includes('s01')) {
+  const para = (disc.ordered || []).find((n) => n.kind === 'paragraph');
+  if (!para) throw new Error('R5: chrome s01 has no paragraph');
+  const built = inline(para.children || []);
+  if (norm(unesc(built)) !== norm(para.text)) throw new Error('R5: disclaimer rebuild does not reproduce its text');
+  const open = '<header class="site-header" data-canon="header">';
+  if (!html.includes(open)) throw new Error('R5: no site header');
+  html = html.replace(/<div class="disclaimer-bar"[\s\S]*?<\/div><\/div>\n?/, '');
+  html = html.replace(open, `${open}\n  <div class="disclaimer-bar" data-module="M1b"><div class="container"><p>${built}</p></div></div>\n`);
+  r5 = 1;
+}
+
 // R4 — kit module patterns, donor tokens only.
 const CSS = `<style data-renderer="oneaz">
   /* Donor faces, self-hosted (curation-rules familyEquivalence): Inter (OFL), Roboto Slab for licensed Lexia (Apache-2.0) */
   @font-face { font-family: "Inter"; src: url("../../../fonts/inter-latin.woff2") format("woff2"); font-weight: 100 900; font-style: normal; font-display: swap; }
   @font-face { font-family: "Roboto Slab"; src: url("../../../fonts/roboto-slab-latin.woff2") format("woff2"); font-weight: 100 900; font-style: normal; font-display: swap; }
+  /* M1b Header Disclaimer: full-width platinum strip, one centred line, underlined link (R5) */
+  .site-header .disclaimer-bar { background: var(--palette-light-band-bg); text-align: center; font-size: var(--type-small-font-size); line-height: var(--type-small-line-height); padding: 8px 0; }
+  .site-header .disclaimer-bar p { margin: 0; }
+  .site-header .disclaimer-bar a { color: inherit; text-decoration: underline; }
   /* M16 In-page navigation (Links), M17 Breadcrumb: one horizontal row of links */
   .site-main [data-module="M16"] .flow, .site-main [data-module="M17"] .flow { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 24px; font-size: var(--body-sm); }
   .site-main [data-module="M16"] .flow > *, .site-main [data-module="M17"] .flow > * { margin: 0; }
@@ -265,4 +287,4 @@ const CSS = `<style data-renderer="oneaz">
 html = html.replace(/<style data-renderer="oneaz">[\s\S]*?<\/style>\s*/, '');
 html = html.includes('<style data-figma-type') ? html.replace('<style data-figma-type', `${CSS}\n<style data-figma-type`) : html.replace('</head>', `${CSS}\n</head>`);
 writeFileSync(page, html);
-console.log(`oneaz: ${slug} — R0 chrome ${mapping.chrome?.model}, R1 ${r1} logo heading(s), R2 ${r2} heading(s) rebuilt, R3 ${r3} "#" link(s), R4 module CSS; sha ${createHash('sha256').update(html).digest('hex').slice(0, 12)}`);
+console.log(`oneaz: ${slug} — R0 chrome ${mapping.chrome?.model}, R1 ${r1} logo heading(s), R2 ${r2} heading(s) rebuilt, R3 ${r3} "#" link(s), R4 module CSS, R5 disclaimer ${r5}; sha ${createHash('sha256').update(html).digest('hex').slice(0, 12)}`);

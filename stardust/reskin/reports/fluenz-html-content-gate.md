@@ -2,7 +2,7 @@
 
 - Source: https://www.myastrazeneca.co.uk/fluenz.html (scopes: `#container-e158d33995!,#bread-crumb-container!,.container--customMenu!,#container-79773d4b84 > .aem-Grid,#container-7a9893008a!`, normalize: `/Users/ssandal/repos/dummy_repos/astrazeneca-run1/stardust/reskin/normalize/fluenz-html.mjs`)
 - Rendered: stardust/reskin/pages/fluenz-html.html (scope: `main`)
-- Generated: 2026-12-10T09:23:53.237Z
+- Generated: 2026-12-10T10:43:49.110Z
 - Measurement normalisation (measured only, page restored): source — 0 details opened, 2 aria-controls panels revealed, optional words counted 90/90, optional images counted 3/3; rendered — 1 details opened, 0 fragments resolved, 0 modals resolved, optional words counted 19/19, optional images counted 0/0
 
 ## Primary checks (gating)

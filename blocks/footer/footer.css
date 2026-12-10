@@ -11,8 +11,9 @@ footer {
 
 footer .footer-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  grid-template-areas: "brand" "legal" "links" "social";
+  grid-template:
+    "brand brand" auto
+    "links social" auto / minmax(0, 1fr) auto;
   gap: 0;
   box-sizing: content-box;
   max-width: var(--layout-container-max-width);
@@ -28,10 +29,6 @@ footer .footer-brand {
   grid-area: brand;
 }
 
-footer .footer-legal {
-  grid-area: legal;
-}
-
 footer .footer-links {
   grid-area: links;
   margin-top: 40px;
@@ -39,10 +36,6 @@ footer .footer-links {
 
 footer .footer-grid p {
   margin: 16px 0;
-}
-
-footer .footer-legal p {
-  margin-top: 0;
 }
 
 /* the logo sits on the first line box, as an inline image */
@@ -76,8 +69,7 @@ footer a:any-link {
   text-decoration: none;
 }
 
-footer .footer-brand a:any-link,
-footer .footer-legal a:any-link {
+footer .footer-brand a:any-link {
   text-decoration: underline;
 }
 
@@ -88,6 +80,7 @@ footer a:any-link:hover {
 /* kit M2 social icon row */
 footer .footer-social {
   grid-area: social;
+  margin-top: 40px;
 }
 
 footer .footer-social ul {
@@ -126,11 +119,12 @@ footer .footer-social-label {
   footer .footer-grid {
     grid-template:
       "brand links" auto
-      "legal social" 1fr / minmax(0, 1fr) minmax(0, 2fr);
+      "brand social" 1fr / minmax(0, 1fr) minmax(0, 2fr);
     column-gap: 40px;
   }
 
-  footer .footer-links {
+  footer .footer-links,
+  footer .footer-social {
     margin-top: 0;
   }
 

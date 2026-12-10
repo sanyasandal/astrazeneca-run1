@@ -2,7 +2,7 @@
 
 - Source: https://www.myastrazeneca.co.uk/imfinzi/gastrointestinal-cancer/imfinzi-hcc-why-stride.html (scopes: `#container-d804daf5a8!,#bread-crumb-container!,.container--customMenu!,#why-stride > .aem-Grid`, normalize: `/Users/ssandal/repos/dummy_repos/astrazeneca-run1/stardust/reskin/normalize/imfinzi-gastrointestinal-cancer-imfinzi-hcc-why-stride-html.mjs`)
 - Rendered: stardust/reskin/pages/imfinzi-gastrointestinal-cancer-imfinzi-hcc-why-stride-html.html (scope: `main`, widths: 1440,360)
-- Generated: 2026-12-10T09:23:40.470Z
+- Generated: 2026-12-10T10:42:32.960Z
 
 | Check | Status | Findings |
 |---|---|---|

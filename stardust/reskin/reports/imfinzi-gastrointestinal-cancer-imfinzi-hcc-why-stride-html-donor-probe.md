@@ -3,7 +3,7 @@
 - Tokens: stardust/reskin/donor-tokens.json
 - Rendered: stardust/reskin/pages/imfinzi-gastrointestinal-cancer-imfinzi-hcc-why-stride-html.html
 - Spec: default (rendered-page conventions)
-- Generated: 2026-12-10T09:23:29.369Z
+- Generated: 2026-12-10T10:42:21.203Z
 
 ## Assertions — 10/10 pass (5 skipped)
 

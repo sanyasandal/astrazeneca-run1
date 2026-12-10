@@ -3,7 +3,7 @@
 - Tokens: stardust/reskin/donor-tokens.json
 - Rendered: stardust/reskin/pages/fluenz-html.html
 - Spec: default (rendered-page conventions)
-- Generated: 2026-12-10T09:24:00.723Z
+- Generated: 2026-12-10T10:43:56.756Z
 
 ## Assertions — 15/15 pass
 

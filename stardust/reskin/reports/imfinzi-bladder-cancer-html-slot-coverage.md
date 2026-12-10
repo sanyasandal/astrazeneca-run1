@@ -2,7 +2,7 @@
 
 - Model: stardust/reskin/content-model/imfinzi-bladder-cancer-html/content-model.json
 - Rendered: stardust/reskin/pages/imfinzi-bladder-cancer-html.html (scope: `main`)
-- Generated: 2026-12-10T09:21:45.753Z
+- Generated: 2026-12-10T10:40:42.682Z
 - Measurement normalisation (measured only, page restored): 1 details opened, 0 dialogs opened, 0 aria-controls panels revealed, 0 fragments resolved, 0 modals resolved — slot text passes as shown or opened
 
 ## slot-coverage — 29/29 pass

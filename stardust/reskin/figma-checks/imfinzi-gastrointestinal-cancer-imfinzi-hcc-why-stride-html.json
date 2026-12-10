@@ -259,22 +259,26 @@
         {
           "id": "t1",
           "selector": "li:not(:nth-child(4)) a",
+          "previewSelector": ".links-list > ul > li:not(:nth-child(4)) a",
           "node": "I541:10742;541:10717"
         },
         {
           "id": "t2",
           "selector": "li:not(:nth-child(4)) a",
+          "previewSelector": ".links-list > ul > li:not(:nth-child(4)) a",
           "node": "I541:10785;541:10717",
           "width": 375
         },
         {
           "id": "t3",
           "selector": "li:nth-child(4) a",
+          "previewSelector": ".links-list > ul > li:nth-child(4) a",
           "node": "I541:10734;541:10719"
         },
         {
           "id": "t4",
           "selector": "li:nth-child(4) a",
+          "previewSelector": ".links-list > ul > li:nth-child(4) a",
           "node": "I541:10776;541:10719",
           "width": 375
         }
@@ -308,18 +312,21 @@
         {
           "id": "g2",
           "selector": ".split-img",
+          "previewSelector": ".hero-media img",
           "measure": "width",
           "node": "1554:16597"
         },
         {
           "id": "g3",
           "selector": ".panel > .flow",
+          "previewSelector": ".hero-copy",
           "measure": "width",
           "node": "1554:16590"
         },
         {
           "id": "g4",
           "selector": ".panel > .flow, .panel > .split-img",
+          "previewSelector": ".hero-copy, .hero-media",
           "measure": "gapX",
           "nodes": [
             "1554:16590",
@@ -329,6 +336,7 @@
         {
           "id": "g5",
           "selector": ".split-img",
+          "previewSelector": ".hero-media img",
           "measure": "width",
           "node": "1554:16612",
           "width": 375
@@ -343,6 +351,7 @@
         {
           "id": "t2",
           "selector": ".flow > p",
+          "previewSelector": ".hero-copy p",
           "node": "1554:16595"
         },
         {
@@ -354,6 +363,7 @@
         {
           "id": "t4",
           "selector": ".flow > p",
+          "previewSelector": ".hero-copy p",
           "node": "1554:16618",
           "width": 375
         }
@@ -369,12 +379,14 @@
         {
           "id": "g1",
           "selector": ".flow",
+          "previewSelector": ".default-content-wrapper > :first-child",
           "measure": "width",
           "node": "876:20806"
         },
         {
           "id": "g2",
           "selector": ".flow",
+          "previewSelector": ".default-content-wrapper > :first-child",
           "measure": "width",
           "node": "928:6741",
           "width": 375
@@ -433,6 +445,7 @@
         {
           "id": "g3",
           "selector": ".card:first-of-type > .media, .card:first-of-type > .heading",
+          "previewSelector": ".card:first-of-type .card-media, .card:first-of-type .card-body",
           "measure": "gapX",
           "nodes": [
             "I721:89331;721:86169",
@@ -515,12 +528,14 @@
         {
           "id": "g1",
           "selector": ".accordion-item > summary",
+          "previewSelector": ".accordion-head",
           "measure": "paddingTop",
           "node": "118:568"
         },
         {
           "id": "g2",
           "selector": ".accordion-item > summary",
+          "previewSelector": ".accordion-head",
           "measure": "paddingBottom",
           "node": "118:568"
         },
@@ -533,6 +548,7 @@
         {
           "id": "g4",
           "selector": ".accordion-item > summary",
+          "previewSelector": ".accordion-head",
           "measure": "paddingTop",
           "node": "118:693",
           "width": 375
@@ -615,24 +631,28 @@
         {
           "id": "g1",
           "selector": ".panel",
+          "previewSelector": ".default-content-wrapper > p",
           "measure": "width",
           "node": "124:2375"
         },
         {
           "id": "g2",
           "selector": ".panel",
+          "previewSelector": ".default-content-wrapper > p",
           "measure": "paddingTop",
           "node": "124:2375"
         },
         {
           "id": "g3",
           "selector": ".panel",
+          "previewSelector": ".default-content-wrapper > p",
           "measure": "paddingLeft",
           "node": "124:2375"
         },
         {
           "id": "g4",
           "selector": ".panel",
+          "previewSelector": ".default-content-wrapper > p",
           "measure": "paddingLeft",
           "node": "124:2393",
           "width": 375
@@ -642,11 +662,13 @@
         {
           "id": "t1",
           "selector": ".flow > p",
+          "previewSelector": ".default-content-wrapper p",
           "node": "340:1444"
         },
         {
           "id": "t2",
           "selector": ".flow > p",
+          "previewSelector": ".default-content-wrapper p",
           "node": "340:1440",
           "width": 375
         }

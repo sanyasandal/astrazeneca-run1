@@ -53,9 +53,10 @@ export default function decorate(block) {
     lcp.loading = 'eager';
     lcp.fetchPriority = 'high';
   }
-  // DOM order = the source's image order (hero image, then the logos); the grid places them
+  // DOM order = the reskin page's (copy, hero image, then the logos — the source's image order);
+  // the grid places them: logo over copy on the left, the image on the right / first on mobile
+  panel.append(copy);
   if (media.children.length) panel.append(media);
   if (logo.children.length) panel.append(logo);
-  panel.append(copy);
   block.replaceChildren(panel);
 }

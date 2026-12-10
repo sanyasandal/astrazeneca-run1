@@ -1,0 +1,439 @@
+[
+ {
+  "label": "page bg",
+  "selector": "body",
+  "property": "backgroundColor",
+  "value": "rgb(255, 255, 255)"
+ },
+ {
+  "label": "body fg",
+  "selector": "body",
+  "property": "color",
+  "value": "rgb(79, 85, 85)"
+ },
+ {
+  "label": "font-family token string",
+  "selector": "body",
+  "property": "fontFamily",
+  "value": "\"Inter\", Arial, sans-serif",
+  "compare": "firstFamily",
+  "served": true
+ },
+ {
+  "label": "body font size",
+  "selector": "body",
+  "property": "fontSize",
+  "value": "16px"
+ },
+ {
+  "label": "heading color",
+  "selector": "main :is(h2, :where([role=\"heading\"][aria-level=\"2\"]))",
+  "property": "color",
+  "value": "rgb(131, 0, 81)",
+  "onPageBg": true,
+  "pageLevel": true
+ },
+ {
+  "label": "primary button bg (theme fluenz)",
+  "selector": "main a.button.primary",
+  "property": "backgroundColor",
+  "value": "rgb(0, 116, 224)"
+ },
+ {
+  "label": "primary button fg",
+  "selector": "main a.button.primary",
+  "property": "color",
+  "value": "rgb(255, 255, 255)"
+ },
+ {
+  "label": "primary button radius",
+  "selector": "main a.button.primary",
+  "property": "borderRadius",
+  "value": "4px"
+ },
+ {
+  "label": "primary button padding (±2px)",
+  "selector": "main a.button.primary",
+  "property": "padding",
+  "value": "0px 16px",
+  "tolerancePx": 2
+ },
+ {
+  "label": "primary button font size",
+  "selector": "main a.button.primary",
+  "property": "fontSize",
+  "value": "16px"
+ },
+ {
+  "label": ":root --heading-font-family",
+  "selector": ":root",
+  "property": "--heading-font-family",
+  "value": "\"Roboto Slab\", Georgia, serif"
+ },
+ {
+  "label": ":root --body-font-family",
+  "selector": ":root",
+  "property": "--body-font-family",
+  "value": "\"Inter\", Arial, sans-serif"
+ },
+ {
+  "label": ":root --heading-xxl",
+  "selector": ":root",
+  "property": "--heading-xxl",
+  "value": "60px"
+ },
+ {
+  "label": ":root --heading-xl",
+  "selector": ":root",
+  "property": "--heading-xl",
+  "value": "48px"
+ },
+ {
+  "label": ":root --heading-lg",
+  "selector": ":root",
+  "property": "--heading-lg",
+  "value": "36px"
+ },
+ {
+  "label": ":root --heading-md",
+  "selector": ":root",
+  "property": "--heading-md",
+  "value": "24px"
+ },
+ {
+  "label": ":root --body",
+  "selector": ":root",
+  "property": "--body",
+  "value": "16px"
+ },
+ {
+  "label": ":root --body-sm",
+  "selector": ":root",
+  "property": "--body-sm",
+  "value": "14px"
+ },
+ {
+  "label": ":root --line-height-heading",
+  "selector": ":root",
+  "property": "--line-height-heading",
+  "value": "76.38px"
+ },
+ {
+  "label": ":root --line-height-body",
+  "selector": ":root",
+  "property": "--line-height-body",
+  "value": "24px"
+ },
+ {
+  "label": ":root --color-bg",
+  "selector": ":root",
+  "property": "--color-bg",
+  "value": "rgb(255, 255, 255)"
+ },
+ {
+  "label": ":root --color-fg",
+  "selector": ":root",
+  "property": "--color-fg",
+  "value": "rgb(79, 85, 85)"
+ },
+ {
+  "label": ":root --color-accent",
+  "selector": ":root",
+  "property": "--color-accent",
+  "value": "rgb(208, 0, 111)"
+ },
+ {
+  "label": ":root --section-padding",
+  "selector": ":root",
+  "property": "--section-padding",
+  "value": "40px"
+ },
+ {
+  "label": ":root --max-width",
+  "selector": ":root",
+  "property": "--max-width",
+  "value": "1180px"
+ },
+ {
+  "label": ":root --radius",
+  "selector": ":root",
+  "property": "--radius",
+  "value": "4px"
+ },
+ {
+  "label": ":root --card-bg",
+  "selector": ":root",
+  "property": "--card-bg",
+  "value": "rgb(235, 239, 238)"
+ },
+ {
+  "label": ":root --card-radius",
+  "selector": ":root",
+  "property": "--card-radius",
+  "value": "8px"
+ },
+ {
+  "label": ":root --card-padding",
+  "selector": ":root",
+  "property": "--card-padding",
+  "value": "24px"
+ },
+ {
+  "label": ":root --card-title-color",
+  "selector": ":root",
+  "property": "--card-title-color",
+  "value": "rgb(208, 0, 111)"
+ },
+ {
+  "label": ":root --button-height",
+  "selector": ":root",
+  "property": "--button-height",
+  "value": "42px"
+ },
+ {
+  "label": ":root --section-padding-mobile",
+  "selector": ":root",
+  "property": "--section-padding-mobile",
+  "value": "20px"
+ },
+ {
+  "label": ":root --gutter-mobile",
+  "selector": ":root",
+  "property": "--gutter-mobile",
+  "value": "16px"
+ },
+ {
+  "label": ":root --type-display-size",
+  "selector": ":root",
+  "property": "--type-display-size",
+  "value": "60px"
+ },
+ {
+  "label": ":root --type-display-line-height",
+  "selector": ":root",
+  "property": "--type-display-line-height",
+  "value": "76.38px"
+ },
+ {
+  "label": ":root --type-display-weight",
+  "selector": ":root",
+  "property": "--type-display-weight",
+  "value": "400"
+ },
+ {
+  "label": ":root --type-display-letter-spacing",
+  "selector": ":root",
+  "property": "--type-display-letter-spacing",
+  "value": "normal"
+ },
+ {
+  "label": ":root --type-h2-size",
+  "selector": ":root",
+  "property": "--type-h2-size",
+  "value": "48px"
+ },
+ {
+  "label": ":root --type-h2-line-height",
+  "selector": ":root",
+  "property": "--type-h2-line-height",
+  "value": "57.6px"
+ },
+ {
+  "label": ":root --type-h2-weight",
+  "selector": ":root",
+  "property": "--type-h2-weight",
+  "value": "700"
+ },
+ {
+  "label": ":root --type-h2-letter-spacing",
+  "selector": ":root",
+  "property": "--type-h2-letter-spacing",
+  "value": "normal"
+ },
+ {
+  "label": ":root --type-h3-size",
+  "selector": ":root",
+  "property": "--type-h3-size",
+  "value": "36px"
+ },
+ {
+  "label": ":root --type-h3-line-height",
+  "selector": ":root",
+  "property": "--type-h3-line-height",
+  "value": "43.2px"
+ },
+ {
+  "label": ":root --type-h3-weight",
+  "selector": ":root",
+  "property": "--type-h3-weight",
+  "value": "700"
+ },
+ {
+  "label": ":root --type-h3-letter-spacing",
+  "selector": ":root",
+  "property": "--type-h3-letter-spacing",
+  "value": "normal"
+ },
+ {
+  "label": ":root --type-h4-size",
+  "selector": ":root",
+  "property": "--type-h4-size",
+  "value": "24px"
+ },
+ {
+  "label": ":root --type-h4-line-height",
+  "selector": ":root",
+  "property": "--type-h4-line-height",
+  "value": "28.13px"
+ },
+ {
+  "label": ":root --type-h4-weight",
+  "selector": ":root",
+  "property": "--type-h4-weight",
+  "value": "400"
+ },
+ {
+  "label": ":root --type-h4-letter-spacing",
+  "selector": ":root",
+  "property": "--type-h4-letter-spacing",
+  "value": "normal"
+ },
+ {
+  "label": ":root --type-body-size",
+  "selector": ":root",
+  "property": "--type-body-size",
+  "value": "16px"
+ },
+ {
+  "label": ":root --type-body-line-height",
+  "selector": ":root",
+  "property": "--type-body-line-height",
+  "value": "24px"
+ },
+ {
+  "label": ":root --type-body-weight",
+  "selector": ":root",
+  "property": "--type-body-weight",
+  "value": "400"
+ },
+ {
+  "label": ":root --type-body-letter-spacing",
+  "selector": ":root",
+  "property": "--type-body-letter-spacing",
+  "value": "normal"
+ },
+ {
+  "label": ":root --type-lede-size",
+  "selector": ":root",
+  "property": "--type-lede-size",
+  "value": "18px"
+ },
+ {
+  "label": ":root --type-lede-line-height",
+  "selector": ":root",
+  "property": "--type-lede-line-height",
+  "value": "27px"
+ },
+ {
+  "label": ":root --type-lede-weight",
+  "selector": ":root",
+  "property": "--type-lede-weight",
+  "value": "400"
+ },
+ {
+  "label": ":root --type-lede-letter-spacing",
+  "selector": ":root",
+  "property": "--type-lede-letter-spacing",
+  "value": "normal"
+ },
+ {
+  "label": ":root --type-small-size",
+  "selector": ":root",
+  "property": "--type-small-size",
+  "value": "14px"
+ },
+ {
+  "label": ":root --type-small-line-height",
+  "selector": ":root",
+  "property": "--type-small-line-height",
+  "value": "21px"
+ },
+ {
+  "label": ":root --type-small-weight",
+  "selector": ":root",
+  "property": "--type-small-weight",
+  "value": "400"
+ },
+ {
+  "label": ":root --type-small-letter-spacing",
+  "selector": ":root",
+  "property": "--type-small-letter-spacing",
+  "value": "normal"
+ },
+ {
+  "label": ":root --type-table-size",
+  "selector": ":root",
+  "property": "--type-table-size",
+  "value": "14px"
+ },
+ {
+  "label": ":root --type-table-line-height",
+  "selector": ":root",
+  "property": "--type-table-line-height",
+  "value": "21px"
+ },
+ {
+  "label": ":root --type-table-weight",
+  "selector": ":root",
+  "property": "--type-table-weight",
+  "value": "400"
+ },
+ {
+  "label": ":root --type-table-letter-spacing",
+  "selector": ":root",
+  "property": "--type-table-letter-spacing",
+  "value": "normal"
+ },
+ {
+  "label": "theme fluenz --palette-accent",
+  "selector": "body",
+  "property": "--palette-accent",
+  "value": "rgb(0, 116, 224)"
+ },
+ {
+  "label": "theme fluenz --palette-accent-hover",
+  "selector": "body",
+  "property": "--palette-accent-hover",
+  "value": "rgb(64, 163, 255)"
+ },
+ {
+  "label": "theme fluenz --palette-heading-fg",
+  "selector": "body",
+  "property": "--palette-heading-fg",
+  "value": "rgb(0, 116, 224)"
+ },
+ {
+  "label": "theme fluenz --palette-dark-band-bg",
+  "selector": "body",
+  "property": "--palette-dark-band-bg",
+  "value": "rgb(0, 116, 224)"
+ },
+ {
+  "label": "theme fluenz --palette-light-band-bg",
+  "selector": "body",
+  "property": "--palette-light-band-bg",
+  "value": "rgb(198, 237, 249)"
+ },
+ {
+  "label": "theme fluenz --palette-link-hover-fg",
+  "selector": "body",
+  "property": "--palette-link-hover-fg",
+  "value": "rgb(0, 116, 224)"
+ },
+ {
+  "label": "theme fluenz h1/h2 colour",
+  "selector": "main :is(h1, h2, h3)",
+  "property": "color",
+  "value": "rgb(0, 116, 224)"
+ }
+]

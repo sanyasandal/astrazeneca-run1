@@ -52,6 +52,11 @@
   color: var(--palette-accent);
 }
 
+/* variant small: the trail's line box at the small type (the source list's small text) */
+.breadcrumbs.small .breadcrumbs-trail ul {
+  line-height: var(--type-small-line-height);
+}
+
 @media (width >= 547px) {
   .breadcrumbs .breadcrumbs-trail li a:any-link,
   .breadcrumbs .breadcrumbs-trail li[aria-current="page"] {

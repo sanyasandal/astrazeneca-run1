@@ -63,6 +63,12 @@
   display: none;
 }
 
+/* the gates' measure state (html[data-stardust-measure]) shows collapsed panels, as the reskin
+   page's <details> keep a box while closed */
+html[data-stardust-measure] .accordion .accordion-panel[hidden] {
+  display: block;
+}
+
 .accordion .accordion-panel :is(p, li) {
   font-family: var(--type-family);
   font-size: var(--type-body-font-size);

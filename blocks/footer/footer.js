@@ -4,15 +4,15 @@ import { loadFragment } from '../fragment/fragment.js';
 /*
  * footer — kit M2 Footer (OneAZ). The footer document (default /footer, per page via the
  * `footer` metadata row) is template-slotted by its fixed section contract, in order:
- *   1. brand — the logo and the portal description paragraph        → .footer-brand
- *   2. links  — one list of legal / site links                       → .footer-links
- *   3. social — one list of social links, the network's name as text  → .footer-social
- *   4. legal  — the copyright and job-code line                      → .footer-legal
- * Desktop: brand over legal in the left third, the links in two columns on the right with
- * the social icon row under them (kit M2). A social link shows its network's icon; its
- * authored text stays in the DOM, visually hidden, as the accessible name.
+ *   1. brand  — the logo, the portal description and the copyright / job-code line → .footer-brand
+ *   2. links  — one list of legal / site links                                     → .footer-links
+ *   3. social — one list of social links, the network's name as text               → .footer-social
+ * Desktop: brand in the left third, the links in two columns on the right with the social icon
+ * row under them (kit M2); mobile: brand, then the links with the icons beside them. A social
+ * link shows its network's icon; its authored text stays in the DOM, visually hidden, as the
+ * accessible name.
  */
-const ROLES = ['brand', 'links', 'social', 'legal'];
+const ROLES = ['brand', 'links', 'social'];
 
 const ICONS = {
   linkedin: '<svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>',

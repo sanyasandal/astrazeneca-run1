@@ -2,7 +2,7 @@
 
 - Source: https://www.myastrazeneca.co.uk/imfinzi/bladder-cancer.html (scopes: `#top-tagrisso-wrap!,#bread-crumb-container!,.container--customMenu!,#imfinzi-bladder > .aem-Grid,#container-1d84e934c5!`, normalize: `/Users/ssandal/repos/dummy_repos/astrazeneca-run1/stardust/reskin/normalize/imfinzi-bladder-cancer-html.mjs`)
 - Rendered: stardust/reskin/pages/imfinzi-bladder-cancer-html.html (scope: `main`, widths: 1440,360)
-- Generated: 2026-12-10T09:22:00.708Z
+- Generated: 2026-12-10T10:40:57.433Z
 
 | Check | Status | Findings |
 |---|---|---|

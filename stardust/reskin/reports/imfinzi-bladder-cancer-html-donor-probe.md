@@ -3,7 +3,7 @@
 - Tokens: stardust/reskin/donor-tokens.json
 - Rendered: stardust/reskin/pages/imfinzi-bladder-cancer-html.html
 - Spec: default (rendered-page conventions)
-- Generated: 2026-12-10T09:21:49.127Z
+- Generated: 2026-12-10T10:40:46.026Z
 
 ## Assertions — 15/15 pass
 

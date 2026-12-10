@@ -2,7 +2,7 @@
 
 - Source: https://www.myastrazeneca.co.uk/imfinzi/bladder-cancer.html (scopes: `#top-tagrisso-wrap!,#bread-crumb-container!,.container--customMenu!,#imfinzi-bladder > .aem-Grid,#container-1d84e934c5!`, normalize: `/Users/ssandal/repos/dummy_repos/astrazeneca-run1/stardust/reskin/normalize/imfinzi-bladder-cancer-html.mjs`)
 - Rendered: stardust/reskin/pages/imfinzi-bladder-cancer-html.html (scope: `main`)
-- Generated: 2026-12-10T09:21:41.851Z
+- Generated: 2026-12-10T10:40:38.677Z
 - Measurement normalisation (measured only, page restored): source — 0 details opened, optional words counted 0/0, optional images counted 0/0; rendered — 1 details opened, 0 fragments resolved, 0 modals resolved, optional words counted 145/145, optional images counted 0/0
 
 ## Primary checks (gating)

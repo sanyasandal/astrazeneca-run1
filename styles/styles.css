@@ -280,8 +280,8 @@ body {
   --link-color: var(--palette-link-fg);
   --link-hover-color: var(--palette-link-hover-fg);
 
-  /* chrome reservation: disclaimer strip + header row (measured, a few px over) */
-  --nav-height: 148px;
+  /* chrome reservation: disclaimer strip + header row, the measured heights (= the reskin header) */
+  --nav-height: 144px;
 
   display: none;
   margin: 0;
@@ -291,13 +291,13 @@ body {
 
 @media (width >= 600px) {
   body {
-    --nav-height: 126px;
+    --nav-height: 123px;
   }
 }
 
 @media (width >= 900px) {
   body {
-    --nav-height: 120px;
+    --nav-height: 118px;
   }
 }
 
@@ -569,6 +569,12 @@ main .cards-container .default-content-wrapper :is(h2, h3, h4, h5, h6) {
   margin-bottom: 24px;
 }
 
+/* a note list after a card grid reads at the small type (kit M11: the trailing note) */
+main .cards-container .default-content-wrapper :is(ul, ol) {
+  font-size: var(--type-small-font-size);
+  line-height: var(--type-small-line-height);
+}
+
 /* the job code / footnotes after an accordion read as body copy */
 main .accordion-container .default-content-wrapper p {
   margin: 0 0 16px;
@@ -617,15 +623,13 @@ main .section.cta-band a.button:any-link {
   }
 }
 
-/* section style: banner (kit M8 Teaser / Banner, the bordered adverse-event panel) */
-main .section.banner {
-  padding-inline: var(--layout-gutter);
-}
-
-main .section.banner > .default-content-wrapper {
-  box-sizing: border-box;
-  max-width: var(--layout-container-max-width);
-  padding: 40px;
+/* section style: banner (kit M8 Teaser / Banner, the bordered adverse-event panel) — the
+   wrapper keeps the 1180px container with its gutters; the notice paragraph is the panel
+   (1px graphite border, 4px radius, 40px padding; its bottom padding carries the kit's
+   16px paragraph gap) */
+main .section.banner .default-content-wrapper p {
+  margin: 0;
+  padding: 40px 40px 56px;
   border: 1px solid var(--palette-body-fg);
   border-radius: var(--radii-button);
   text-align: center;

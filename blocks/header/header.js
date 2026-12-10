@@ -118,7 +118,7 @@ function decorateSections(navSections) {
     back.type = 'button';
     back.className = 'nav-back';
     back.setAttribute('aria-label', 'Back');
-    li.prepend(back);
+    button.after(back); // after the item's own button: the item is labelled by it, not by Back
     back.addEventListener('click', () => {
       toggleAllNavSections(navSections, false);
       button.focus();

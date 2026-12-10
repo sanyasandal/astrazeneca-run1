@@ -2,7 +2,7 @@
 
 - Model: stardust/reskin/content-model/fluenz-html/content-model.json
 - Rendered: stardust/reskin/pages/fluenz-html.html (scope: `main`)
-- Generated: 2026-12-10T09:23:57.329Z
+- Generated: 2026-12-10T10:43:53.353Z
 - Measurement normalisation (measured only, page restored): 1 details opened, 0 dialogs opened, 0 aria-controls panels revealed, 0 fragments resolved, 0 modals resolved — slot text passes as shown or opened
 
 ## slot-coverage — 48/48 pass

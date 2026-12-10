@@ -214,8 +214,15 @@ header nav .nav-list.is-drilled > li:not(.is-open) {
   display: none;
 }
 
+header nav .nav-list.is-drilled .nav-drop.is-open {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
 header nav .nav-list.is-drilled .nav-drop.is-open > .nav-back {
   display: block;
+  order: -1;
 }
 
 header nav .nav-drop.is-open > .nav-menu::after {
